@@ -6,15 +6,22 @@ Goal: one boss guide per session, made without the operator. The operator judges
 - Ignore `Claude session map draft.png`: wrong scale.
 - Output per boss in `Barrows Deeps/<Boss>/`: `<boss>_guide.md` (what the raid reads), `<boss>.md` (research), `<boss>_map.png`.
 
+## Sessions (operator 2026-12-24)
+- **Main agent = router.** It starts one session per boss, passes the operator's corrections to the right boss session, and keeps Status below current. It does not research, verify or redo a boss. This keeps its context small.
+- **Boss session = one boss, start to finish.** It tests its own patterns on fresh kills. It writes only in its own boss folder, plus new files in `tools/` named after the boss, and commits only those.
+- A boss session does not edit `_RAID_GUIDE_ARCH.md` or this file. It ends its report with the lines it would add. The main agent adds the ones that pass the entry gates.
+- One boss at a time, so each boss starts with the lessons of the one before.
+- A session that reaches 200k tokens saves its state to files and finishes in a fresh one.
+
 ## Run
 - `tools/wcl_replay.js`: paste into the built-in browser on a Warcraft Logs page. Set the encounter id at the top.
-- `tools/wcl_analyze.js`: paste after it. Spawn corners and real splash distance.
+- `tools/wcl_analyze.js`: paste after it. Spawn corners and real splash distance. Match spawns by npc id, not by name: some logs are not in English.
 - `node tools/formation.mjs run`: does the formation fit? `node tools/boss_stops.mjs`: boss stops. Both hold Chillhowl's arena.
 - `node tools/draw_chillhowl.mjs out.html` or `draw_tangleclaw.mjs`, then a headless Edge screenshot at 1740x900.
 - Python is not installed here. Use Node.
 
 ## Status
 - Chillhowl: approved by the operator 2026-12-24. Not tested in game.
-- Elder Tangleclaw: made without the operator 2026-12-24. Waiting for the operator's judgement, not tested in game.
-- Next: Khalith the Dreadspinner (3489), once the operator says yes to Tangleclaw. Then Well of Sorrow 3483, Amethrax 3484.
+- Elder Tangleclaw: made without the operator, approved by the operator 2026-12-24. Not tested in game.
+- Next, in this order: Khalith the Dreadspinner (3489), Well of Sorrow (3483), Amethrax (3484).
 - The speed ranking (page 1-20) shows kill date and raid setup per row. The progress ranking shows release-week kill times. Neither needs a login.

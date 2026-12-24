@@ -1,0 +1,8 @@
+{
+  "name": "raid-guides",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-24",
+  "assets": { "directory": "./public" },
+  // Discord Developer Portal > General Information > Public Key. Not a secret.
+  "vars": { "DISCORD_PUBLIC_KEY": "" }
+}

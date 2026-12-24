@@ -42,6 +42,7 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
    **Split per role.** For each mechanic: what does the tank, healer, melee and range have to do about it? Empty is an answer.
    **Map the phases.** One timeline from pull to kill. A phase that changes the fight gets its own positions and its own picture.
    **How long does the fight last now?** Compare kill times today with release week, and check nerf dates. A mechanic that comes after the kill gets one line, not a plan. Use only kills after the last nerf.
+   **Test every pattern on fresh kills.** Find it in about 10, then check it on 5 or more kills you have not looked at. Tangleclaw: 32 of 38 totems and 33 of 33 bolts held.
 3. **Frames.** The first one is always "kill it before the mechanic matters". Write at least 3 different ways to handle the fight before optimizing one. Always include "ignore the mechanic and heal it" and "move with the boss".
 4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd.
    Pick the frame yourself. The rejected ones go in the boss file with slack and failure.
@@ -51,12 +52,13 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
 Stop rule: two operator corrections on the same layout = the frame is wrong. Go back to step 3, don't patch.
 
 ## OUTPUT CONTRACT
-- Raw Discord markdown in one code block, under 2,000 characters.
+- **Two files per boss (op 2026-12-24).** `<boss>_guide.md` is the presentation: what to do, plus a short reason where people need one. It never shows the work: no sources, no sample sizes, no rejected ideas. `<boss>.md` is the research: numbers, sources, reasons, what is not verified.
+- The guide file is raw Discord markdown, ready to paste, under 2,000 characters.
 - Order: Everyone → main mechanic → Tanks → Melee → Range → Healers. A fight with phases gets one block per phase.
 - The one thing that matters about a mechanic is visible in bold. Detail sits in `||spoilers||`, tags after the bullet dash.
 - Say why when people usually ignore the rule. Keep the operator's voice.
 - One picture with two halves. Left: the formation around the boss, by role name. Right: the boss stops on the real map.
-- Unverified numbers go in the reply to the operator, not in the raid's guide.
+- Unverified numbers go in the research file and the reply to the operator, not in the raid's guide.
 
 ## REJECTED: PATTERN GRAVEYARD
 Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillhowl)
@@ -91,6 +93,10 @@ Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillho
 
 **Claiming a log agrees without checking the setup.** The 3 fastest kills had 1 healer and 1 tank, so they proved nothing for 2 healers. Compare the same setup.
 
+**Copying a guide's yard number.** Two guides said Chain Lightning jumps 5 yd. The logs show about 12, so 5 yd of spread does nothing. Measure how far people stood apart when they were hit, and when they were not.
+
+**Missing where things spawn.** Measure spawns from the direction the boss faces, not from the map. Tangleclaw's totems have fixed corners and no guide says so. (WCL x/y is not mirrored: positive angle = the boss's left.)
+
 **Trusting one guide for a number.** Guides disagreed on slows, spike damage and rotation. Two sources, or mark it `[pending]`.
 
 ## MEASURING FROM LOGS
@@ -106,4 +112,4 @@ Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillho
 - **Real range is longer than the tooltip.** Ranged minimum is 8 yd on the tooltip, 10.5 measured (game, RangeProbe). `[pending]` whether max range gets the same +2.5, and how much a boss-sized hitbox adds.
 
 ## NOT PROVEN YET
-Built from one boss. Chillhowl went through the process twice, the second time from logs (2026-12-24). The process is untested until a second boss goes through it. The Chillhowl order of people is untested in game.
+Two bosses went through the process, Chillhowl with the operator and Tangleclaw without. No layout is tested in game yet.

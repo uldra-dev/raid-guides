@@ -39,6 +39,7 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
 1. **Facts.** Each ability: reach, damage, timer, what it forces. One line and one source tag each. Keep spells that fire together as separate entries.
 2. **Logs.** Fast kills (rankings page 1) and slower ones (page 15-20). The ranking holds only the top 1,000, so none of them is a normal raid. Measure timers, boss stops, distance to boss, distance to the nearest person, who gets hit by what. Before proposing any trick, not after.
    **Start from rank 1 (op 2026-12-24).** Copy where the top kills stand, then change only what breaks a constraint above. Name each change.
+   **Read the casts per player (op 2026-12-24).** The abilities people use give the strategy away: who slows, who taunts and when, who cures, who uses a defensive or a speed boost. Positions alone miss this.
    **Split per role.** For each mechanic: what does the tank, healer, melee and range have to do about it? Empty is an answer.
    **Map the phases.** One timeline from pull to kill. A phase that changes the fight gets its own positions and its own picture.
    **How long does the fight last now?** Compare kill times today with release week, and check nerf dates. A mechanic that comes after the kill gets one line, not a plan. Use only kills after the last nerf.
@@ -48,6 +49,7 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
    Pick the frame yourself. The rejected ones go in the boss file with slack and failure.
 5. **Fail check.** One person is late, one stands wrong, one is dead. Does it wipe or just cost healing?
 6. **Write.** Output contract below. The boss file is part of the output: save it, then check that it exists. (Chillhowl was called done, but `chillhowl.md` never existed.)
+7. **Done gate (op 2026-12-24).** List what is not proven. Anything logs, guides or a calculation can still settle is unfinished work: send subagents to find it, then fix the guide. A layout that breaks a core constraint is not done either. Only "not tested in game" may be left when the operator sees it. (Khalith was handed over with a taunt plan seen in 1 kill and 1.4 yd of slack.)
 
 Stop rule: two operator corrections on the same layout = the frame is wrong. Go back to step 3, don't patch.
 

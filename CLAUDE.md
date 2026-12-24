@@ -8,6 +8,7 @@ Goal: one boss guide per session, made without the operator. The operator judges
 
 ## Sessions (operator 2026-12-24)
 - **Main agent = router.** It starts one session per boss, passes the operator's corrections to the right boss session, and keeps Status below current. It does not research, verify or redo a boss. This keeps its context small.
+- **The main agent sends unfinished work back.** If a boss report lists a gap that research can still close, it goes back to the boss session before the operator sees it (done gate, `_RAID_GUIDE_ARCH.md` step 7).
 - **Boss session = one boss, start to finish.** It tests its own patterns on fresh kills. It writes only in its own boss folder, plus new files in `tools/` named after the boss, and commits only those.
 - A boss session does not edit `_RAID_GUIDE_ARCH.md` or this file. It ends its report with the lines it would add. The main agent adds the ones that pass the entry gates.
 - One boss at a time, so each boss starts with the lessons of the one before.
@@ -26,6 +27,6 @@ Goal: one boss guide per session, made without the operator. The operator judges
 ## Status
 - Chillhowl: approved by the operator 2026-12-24. Not tested in game.
 - Elder Tangleclaw: made without the operator, approved by the operator 2026-12-24. Not tested in game.
-- Khalith the Dreadspinner: made without the operator 2026-12-24. Waiting for the operator's judgement. Not tested in game.
+- Khalith the Dreadspinner: not done. Sent back 2026-12-24 to close its open gaps (tank taunt, slack at the start of a run, who slows, last nerf date).
 - Next, in this order, after Khalith is approved: Well of Sorrow (3483), Amethrax (3484).
 - The speed ranking (page 1-20) shows kill date and raid setup per row. The progress ranking shows release-week kill times. Neither needs a login.

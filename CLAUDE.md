@@ -13,5 +13,5 @@ Goal: one boss guide per session, made without the operator. The operator judges
 - Python is not installed here. Use Node.
 
 ## Status
-- Chillhowl: remade from 9 logs 2026-12-24. Not yet judged by the operator, not tested in game.
-- Elder Tangleclaw: next. Log data confirmed readable (encounter 3486).
+- Chillhowl: remade from logs, corrected by the operator 2026-12-24 (roles, second tank at the side, healers at the sides). Waiting for approval, not tested in game.
+- Elder Tangleclaw: starts after the Chillhowl approval. Log data confirmed readable (encounter 3486).

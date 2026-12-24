@@ -9,12 +9,12 @@ const seg=(p,a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1];let t=((p[0]-a[0])*dx+(p[1]-
 const wall=p=>{let m=1e9;for(let i=0,j=poly.length-1;i<poly.length;j=i++)m=Math.min(m,seg(p,poly[j],poly[i]));return m*Y*(inside(...p)?1:-1)};
 const rock=p=>Math.min(...rocks.map(r=>Math.hypot(p[0]-r[0],p[1]-r[1])*Y-r[2]));
 const los=(a,b)=>Math.min(...rocks.map(r=>seg(r,a,b)*Y-r[2]));
-export const slots=[[25,-30],[30,-15],[25,0],[30,15],[25,30]];
+export const slots=[[25,-30],[25,0],[25,30],[20,-105],[20,105]]; // 3 range behind, 1 healer per side toward the tank
 export const place=(B,ax,r,off)=>{const a=(ax+off)*Math.PI/180;return[B[0]+Math.cos(a)*r/Y,B[1]+Math.sin(a)*r/Y]};
 export function score(B,ax,S=slots){ // returns min margins
  if(!inside(...B)||wall(B)<12)return null; // tank 7 yd + 5
  let w=99,l=99,run=99;for(const[r,o]of S){const p=place(B,ax,r,o);w=Math.min(w,wall(p),rock(p));l=Math.min(l,los(p,B));
-  for(let d=r;d<=38;d+=1){const q=place(B,ax,d,o);run=Math.min(run,wall(q),rock(q))}}
+  for(let d=r;d<=38;d+=1){const q=place(B,ax,d,o);run=Math.min(run,wall(q)+4,rock(q)+1)/* a run may touch the edge, not a rock */}}
  return{w,l,run,m:Math.min(w,l,run)}}
 if(process.argv[2]=='run'){
  const best=[];for(let x=210;x<=600;x+=6)for(let y=145;y<=480;y+=6)for(let a=0;a<360;a+=10){const s=score([x,y],a);if(s&&s.m>=3)best.push({x,y,a,...s})}

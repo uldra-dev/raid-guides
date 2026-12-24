@@ -14,10 +14,13 @@ Preference: game > log > db > sim > guide. (calc) is never better than its weake
 `[pending]` = decided or assumed, not tested in game yet.
 
 ## CORE CONSTRAINTS
-0. **Standard raid (op 2026-12-24).** 10 people: 2 tanks, 2 healers, 3 melee, 3 ranged. Melee go with the tanks, on the back half of the boss. Every guide places all 10.
+0. **Standard raid (op 2026-12-24).** 10 people: 2 tanks, 2 healers, 3 melee, 3 ranged. Every guide places all 10.
+   - **Role names, not class names (op 2026-12-24).** "Range", "Healer", "Melee", "Tank".
+   - **Tanks never stand next to each other (op 2026-12-24).** One in front, the other at the side of the boss, ready to swap.
+   - **Healers: one on each side of the boss, toward the tank, outside any frontal (op 2026-12-24).** The 3 range stand behind the boss. The tank must be in reach.
 1. **Slack.** Every position survives a 3 yd mistake in any direction (operator range: 2-5). Below 3 = rejected, even if the math works. State the slack in the guide. (op)
 2. **Rule over spot.** A position is a relation ("5 yd inside max range, spread around the boss"), not a coordinate. Test: can the raid lead say it in one breath? (op)
-   - **Relation to people, not to the map (op 2026-12-24).** Nobody has a live map in game. Give each ranged and healer a neighbor: "Warlock: left of the Priest, right of the Hunter". Healers stand between the ranged, slightly behind. "Stand in this area" is rejected.
+   - **Relation to people, not to the map (op 2026-12-24).** Nobody has a live map in game. Say where someone stands next to whom: "12 yards left of the middle range", "at his side, across from the second tank". "Stand in this area" is rejected.
    - Left and right always mean "when you look at the boss". One person is the anchor and goes first.
    - **Ranged at least 5 yd apart, always (op 2026-12-24).** With a splash mechanic: splash radius + 3.
 3. **30 yd is max range for everyone.** Never assume range talents. No per-class min-maxing. Healers reach 40: spare room, not a plan. (op)
@@ -31,9 +34,13 @@ Preference: game > log > db > sim > guide. (calc) is never better than its weake
 
 ## PROCESS (in order)
 Runs without the operator from start to finish. The operator judges the finished guide.
+The order in short (op 2026-12-24): list the mechanics, split them into concerns per role, map the whole fight with its phases, go from there.
 0. **Arena.** Replay positions from about 10 kills (`tools/wcl_replay.js`) show the floor raids really use, in yards. The replay `maps` entry gives the map bounds, so also the scale. Checked on Chillhowl: 98.6% of 7,465 positions were inside the operator's red line. An operator boundary still wins when there is one.
 1. **Facts.** Each ability: reach, damage, timer, what it forces. One line and one source tag each. Keep spells that fire together as separate entries.
 2. **Logs.** Fast kills and ordinary kills (rankings page 1 and page 15). Measure timers, boss stops, distance to boss, distance to the nearest person, who gets hit by what. Before proposing any trick, not after.
+   **Start from rank 1 (op 2026-12-24).** Copy where the top kills stand, then change only what breaks a constraint above. Name each change.
+   **Split per role.** For each mechanic: what does the tank, healer, melee and range have to do about it? Empty is an answer.
+   **Map the phases.** One timeline from pull to kill. A phase that changes the fight gets its own positions and its own picture.
 3. **Frames.** Write at least 3 different ways to handle the fight before optimizing one. Always include "ignore the mechanic and heal it" and "move with the boss".
 4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd.
    Pick the frame yourself. The rejected ones go in the boss file with slack and failure.
@@ -44,10 +51,10 @@ Stop rule: two operator corrections on the same layout = the frame is wrong. Go 
 
 ## OUTPUT CONTRACT
 - Raw Discord markdown in one code block, under 2,000 characters.
-- Order: Everyone → main mechanic → Tanks → Range & Healers → Healers.
+- Order: Everyone → main mechanic → Tanks → Melee → Range → Healers. A fight with phases gets one block per phase.
 - The one thing that matters about a mechanic is visible in bold. Detail sits in `||spoilers||`, tags after the bullet dash.
 - Say why when people usually ignore the rule. Keep the operator's voice.
-- One picture with two halves. Left: the formation around the boss, by class name. Right: the boss stops on the real map.
+- One picture with two halves. Left: the formation around the boss, by role name. Right: the boss stops on the real map.
 - Unverified numbers go in the reply to the operator, not in the raid's guide.
 
 ## REJECTED: PATTERN GRAVEYARD

@@ -1,0 +1,79 @@
+# RAID GUIDE ARCHITECTURE MAP
+
+## READ FIRST
+For the LLM, not the operator. It says how a boss guide gets made and what has already been rejected.
+Boss facts (damage, timers, positions) never live here. They live in that boss's own file.
+
+## Entry gates (all three)
+1. Decision, constraint or rejection? (not a boss fact)
+2. Applies to 2+ bosses?
+3. Absence → wrong guide or a reopened settled question?
+
+Source tag per claim: (log) Warcraft Logs, (db) spell database, (game) operator tested, (sim), (guide) written guide, (calc) derived, (op) operator call.
+Preference: game > log > db > sim > guide. (calc) is never better than its weakest input.
+`[pending]` = decided or assumed, not tested in game yet.
+
+## CORE CONSTRAINTS
+1. **Slack.** Every position survives a 3 yd mistake in any direction (operator range: 2-5). Below 3 = rejected, even if the math works. State the slack in the guide. (op)
+2. **Rule over spot.** A position is a relation ("5 yd inside max range, spread around the boss"), not a coordinate. Maps show zones. Test: can the raid lead say it in one breath? (op)
+3. **30 yd is max range for everyone.** Never assume range talents. No per-class min-maxing. Healers reach 40: spare room, not a plan. (op)
+4. **A constraint only counts when it fires.** A blast every 51 s limits where people are at that second, not where they stand for the other 50.
+5. **Forced movement is free movement.** Put repositioning inside a mechanic that already makes people move.
+6. **Standing still is the default for ranged dps.** Extra walking has to beat the damage it costs per second. (sim)
+7. **Unknown number → formula plus a test.** Never a confident timing built on a guess.
+8. **An unscaled map gives directions, not yards.** Rerun any layout at ±15% scale before trusting it.
+9. **Clearance.** Standing zones keep 5 yd from rocks and line-of-sight blockers. Boss stops keep 6 yd from walls, so melee fit behind him. (op, calc)
+10. **Operator facts override research.** If a source contradicts one, say so once, then use the operator's.
+
+## PROCESS (in order)
+0. **Arena.** Get the usable boundary from the operator before drawing anything. The map shows walkable floor, not where he wants to fight.
+1. **Facts.** Each ability: reach, damage, timer, what it forces. One line and one source tag each. Keep spells that fire together as separate entries.
+2. **Logs.** What do the top 10 for the role actually do? Before proposing any trick, not after.
+3. **Frames.** Write at least 3 different ways to handle the fight before optimizing one. Always include "ignore the mechanic and heal it" and "move with the boss".
+4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd.
+5. **Fail check.** One person is late, one stands wrong, one is dead. Does it wipe or just cost healing?
+6. **Write.** Output contract below.
+
+Stop rule: two operator corrections on the same layout = the frame is wrong. Go back to step 3, don't patch.
+
+## OUTPUT CONTRACT
+- Raw Discord markdown in one code block, under 2,000 characters.
+- Order: Everyone → main mechanic → Tanks → Range & Healers → Healers.
+- The one thing that matters about a mechanic is visible in bold. Detail sits in `||spoilers||`, tags after the bullet dash.
+- Say why when people usually ignore the rule. Keep the operator's voice.
+- One map, zones only. Players by number, floor markers by symbol, never the same symbol for both.
+- Unverified numbers go in the reply to the operator, not in the raid's guide.
+
+## REJECTED: PATTERN GRAVEYARD
+Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillhowl)
+
+**One perfect spot for the whole fight.** Everyone inside range and outside the blast at every boss stop. Works on paper with 0 to 0.5 yd of slack, so one step wrong gets hit.
+
+**Exact dots per player.** Precise to the yard on a map with no known scale. Nobody can find the spot, and the map can't prove it.
+
+**Patching a frame instead of dropping it.** Several maps in a row improved the same "range spot" idea. Each was better, all shared the flaw.
+
+**Treating a once-per-minute blast as a permanent wall.** Forced people into a thin ring all fight and created most of the difficulty.
+
+**Guessing the arena edge from the map.** Put a boss stop on a line the operator never wanted to cross.
+
+**A zone squeezed between a hazard and a rock.** Passed every distance check, still unusable: one step back loses line of sight.
+
+**Positioning built on a talent nobody takes.** Standing outside the pull needed Hawk Eye. Check what raiders really run first.
+
+**Trap weaving for ranged hunters.** About 800 damage per trap vs about 650 lost per second of walking (sim). Top 10 hunters: one used a trap, once (log). Allowed: one before the pull.
+
+**Planning around a short self-buff.** Sniper Shot's +10 yd covers 3 shots at most. Not a position.
+
+**Late exit from a pull with unknown strength.** "Stay 5 sec, then run" needs a pull of 4.4 yd/s or less (calc). Default is run at the start until measured.
+
+**Trusting one guide for a number.** Guides disagreed on slows, spike damage and rotation. Two sources, or mark it `[pending]`.
+
+## MEASURING IN GAME
+- **Yards:** `UnitPosition("player")` gives real yards in the open world (game, RangeProbe). `[pending]` inside raids: retail blocks it there. Test once with `/rp pos`.
+  - If it works: stand on two landmarks and every raid map gets a scale. Stand still in a pull for 3 sec and you get its speed.
+  - If not: use spell range checks between two players.
+- **Real range is longer than the tooltip.** Ranged minimum is 8 yd on the tooltip, 10.5 measured (game, RangeProbe). `[pending]` whether max range gets the same +2.5, and how much a boss-sized hitbox adds.
+
+## NOT PROVEN YET
+Built from one boss. The constraints are operator calls or came from failures. The process order is untested until a second boss goes through it.

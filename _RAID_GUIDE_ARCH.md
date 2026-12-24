@@ -104,6 +104,8 @@ Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillho
 - Keep it to about 10 kills per boss, with pauses. More than that: the official API, which needs the operator to make a key.
 - Match spells by id. Some logs have no spell names.
 - Never save player names.
+- **A "death" in a log can be a hunter's Feign Death.** Check if they act again later before you count it. (Khalith: 3 of 3 were fake.)
+- **Pick two-tank kills on purpose.** The ranking rows show the setup as tank-healer-melee-range, and two tanks are rare. (Khalith: 12 of 250.)
 
 ## MEASURING IN GAME (only what logs can't show)
 - **Yards:** `UnitPosition("player")` gives real yards in the open world (game, RangeProbe). `[pending]` inside raids: retail blocks it there. Test once with `/rp pos`.
@@ -112,4 +114,4 @@ Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillho
 - **Real range is longer than the tooltip.** Ranged minimum is 8 yd on the tooltip, 10.5 measured (game, RangeProbe). `[pending]` whether max range gets the same +2.5, and how much a boss-sized hitbox adds.
 
 ## NOT PROVEN YET
-Two bosses went through the process, Chillhowl with the operator and Tangleclaw without. No layout is tested in game yet.
+Three bosses went through the process, Chillhowl with the operator, Tangleclaw and Khalith without. No layout is tested in game yet.

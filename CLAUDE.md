@@ -18,10 +18,14 @@ Goal: one boss guide per session, made without the operator. The operator judges
 - `tools/wcl_analyze.js`: paste after it. Spawn corners and real splash distance. Match spawns by npc id, not by name: some logs are not in English.
 - `node tools/formation.mjs run`: does the formation fit? `node tools/boss_stops.mjs`: boss stops. Both hold Chillhowl's arena.
 - `node tools/draw_chillhowl.mjs out.html` or `draw_tangleclaw.mjs`, then a headless Edge screenshot at 1740x900.
+- `tools/khalith_logs.js`: paste after the two `wcl_` tools. `rank()` lists kills with date, setup and time. `load()` reads one kill. Encounter id 3489 is fixed in the code.
+- `node tools/draw_khalith.mjs out.html` and `node tools/khalith_check.mjs`: Khalith's map and layout check.
+- Room picture: `assets.rpglogs.com/img/warcraft/maps/<mapID>-map.png`, 600x400. The replay `maps` entry gives the mapID and the bounds, so also the scale.
 - Python is not installed here. Use Node.
 
 ## Status
 - Chillhowl: approved by the operator 2026-12-24. Not tested in game.
 - Elder Tangleclaw: made without the operator, approved by the operator 2026-12-24. Not tested in game.
-- Next, in this order: Khalith the Dreadspinner (3489), Well of Sorrow (3483), Amethrax (3484).
+- Khalith the Dreadspinner: made without the operator 2026-12-24. Waiting for the operator's judgement. Not tested in game.
+- Next, in this order, after Khalith is approved: Well of Sorrow (3483), Amethrax (3484).
 - The speed ranking (page 1-20) shows kill date and raid setup per row. The progress ranking shows release-week kill times. Neither needs a login.

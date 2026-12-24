@@ -9,7 +9,7 @@ const seg=(p,a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1];let t=((p[0]-a[0])*dx+(p[1]-
 const wall=p=>{let m=1e9;for(let i=0,j=poly.length-1;i<poly.length;j=i++)m=Math.min(m,seg(p,poly[j],poly[i]));return m*Y*(inside(...p)?1:-1)};
 const rock=p=>Math.min(...rocks.map(r=>Math.hypot(p[0]-r[0],p[1]-r[1])*Y-r[2]));
 const los=(a,b)=>Math.min(...rocks.map(r=>seg(r,a,b)*Y-r[2]));
-export const slots=[[25,-30],[25,0],[25,30],[20,-105],[20,105]]; // 3 range behind, 1 healer per side toward the tank
+export const slots=[[25,-25],[25,0],[25,25],[22,-70],[22,70]]; // 3 range behind, 1 healer per side; 0 = straight behind the boss
 export const place=(B,ax,r,off)=>{const a=(ax+off)*Math.PI/180;return[B[0]+Math.cos(a)*r/Y,B[1]+Math.sin(a)*r/Y]};
 export function score(B,ax,S=slots){ // returns min margins
  if(!inside(...B)||wall(B)<12)return null; // tank 7 yd + 5

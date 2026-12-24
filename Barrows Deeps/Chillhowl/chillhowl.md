@@ -4,40 +4,34 @@ Post this block in Discord together with `chillhowl_map.png`.
 
 ```
 # CHILLHOWL
-Left and right = when you look at the boss.
+**Kill him fast.** Under 1:40 you only see one smash.
 
-## EVERYONE
-- **Stay 8 yards from the next person.** ||Ice spikes hit 2 random players every 10 sec, plus everyone within 5 yards of them. 8 means one wrong step is still safe.||
-- **Snowball on you: step straight back.** Never sideways into your neighbor.
-- **Snow on the ground never goes away.** Don't stand in it.
-
-## THE PULL (around 0:40, then every 51 sec)
+## THE PULL (around 0:40)
 He pulls you in for 10 sec, then smashes everyone within 20 yards.
-- **Finish your cast, then run straight away from him. Everybody is running by 3 sec.** ||You are faster than the pull. Leave at 5 sec and one slow step gets you hit.||
-- Keep running until the smash is over. Tanks too.
+- **Finish your cast, then run straight away from him. Everybody is running by 3 sec.** ||You are faster than the pull. Keep running until the smash is over.||
+- **The snow it leaves never goes away.** Don't stand in it, move with the boss.
+- Slow kill: the next pull comes 51 sec later. Same thing again.
 
 ## TANKS
-- **Only one tank in front of him.** ||He hits in a cone.|| Second tank stands at his side.
-- **Swap at 10 stacks.** New tank steps to the front, old tank goes to the side.
-- **After every smash: drag him 35-40 yards, out of the snow.** B1 > B2 > B3 on the map.
+- **Only one tank in front of him**, on the fence side. ||He hits in a cone.||
+- Second tank stands at his side and does damage. **Swap at 10 stacks.**
+- **After the smash: drag him 35 yards, out of the snow.** B1 > B2 on the map. B3 only if he lives that long.
 
 ## MELEE
-- **Two behind him, left and right. One at his side, across from the second tank.** ||Don't stack. Stacked melee eats most of the extra spikes.||
+- Behind him. Stacking is fine.
 
 ## RANGE
-- **Middle range goes first:** straight behind the boss, max range, then 5 yards in.
-- **The other two:** 12 yards to the left and right of the middle one.
-- Boss moved: middle range goes first again.
+- Lake side, behind the boss, max range. **Stay at least 5 yards apart.** ||Ice spikes hit everyone within 5 yards of the target.||
+- Snowball on you: step straight back.
 
 ## HEALERS
-- **One on each side of the boss, 20 yards out, a bit toward the tank.** ||You reach the tank and your half of the range.||
-- **Run first when the pull starts**, heal while moving. ||The storm hits everyone near him every 2 sec.||
-- Tank topped up before every slam, every 10 sec.
+- **One on each side, about 22 yards out.** ||You reach the tank and your half of the range.||
+- **Run first when the pull starts**, heal while moving.
 ```
 
 ## Facts
 
-(log) = 9 kills on Warcraft Logs, read 2026-12-24, 66 to 97 sec long. All are 10-man.
+(log) = 11 kills on Warcraft Logs, read 2026-12-24, 66 to 97 sec long. All are 10-man, killed 2026-12-18 to 12-24, after the last nerf (12-16/17). Most numbers below use 7 to 9 of them.
 
 | Ability | Reach | Damage | Timer | Forces | Source |
 |---|---|---|---|---|---|
@@ -62,21 +56,26 @@ Sources that disagree:
 
 Guides read: Method, Warcraft Tavern, Timesaver, warcraft.wiki.gg. Icy Veins and Conquest Capped blocked the reader.
 
-## Why this layout
+## Why it is this simple
 
-- **Distance to neighbors.** In the logs ranged and healers stand 25-26 yd from the boss (median), about 9-11 yd from the nearest person. Layout: range at 25 yd, 12.9 yd apart. Closest pair in the whole raid: 8.3 yd. Slack over the 5 yd spike: 3.3 yd.
-- **Healers toward the front.** The 3 fastest kills all had their healer in the front half, 19-66 degrees from the tank. The layout uses 75 degrees, outside the cone. Healer to tank 19 yd, to the farthest range they cover 36 yd.
-- **Melee.** In the logs they stand about 2 yd from each other, 7.6 yd from the boss center. 120 spikes caused 274 hits, so 154 were extra. At least 128 of those landed on melee and tanks.
-- **Room.** Every standing spot keeps 4 yd or more from the red line, the rocks and old snow at B1, B2 and B3. Running out may touch the red line (calc).
+The fight changed (log). The nerfs since release: health -20% and -14%, spikes, storm and melee damage also down (Timesaver).
 
-| Way to handle the pull | Distance at the smash | Fails how | Verdict |
-|---|---|---|---|
-| Everyone runs at once | 35+ yd, slack 15 | hard to fail | healers do this |
-| Finish the cast, running by 3 s | ranged 36, melee 24, slack 16 and 4 | 5-6 s late = one smash, about 2,400 | **picked** |
-| Stay in and heal it | 0 | smash, full storm and snow on everyone | the fastest kill's casters did this; needs a raid that far ahead |
-| Permanent spot outside 20 yd | pulled in anyway | the pull reaches 35 yd | rejected |
+| | Kill time | Smashes |
+|---|---|---|
+| First guild kills, 2026-12-09/10 (76 kills) | median 3:57, half between 3:38 and 4:32 | about 4 |
+| Top 1,000 kills now, 2026-12-17 or later | 1:06 to 1:41 | 1 |
+
+- **Setup:** 232 of 250 sampled top-1,000 kills use one tank. 227 of 250 use two healers. So the usual raid is 1 tank, 2 healers, 7 damage.
+- **Stacked melee is fine.** They stand about 2 yd apart in the logs. That causes most of the extra spike hits, and raids live through it.
+- **Range and healers do stand apart:** about 9 to 11 yd to the nearest person (median). So range keeps the 5 yd rule.
+- **Healers:** in the 3 two-healer kills measured, all 6 healers stood level with the boss or behind him. The layout puts one on each side, 70 degrees from straight behind. Healer to tank 26 yd, to the farthest range 35 yd.
+- **Stops:** the boss moves 34 yd, then 33 yd. The raid stays on the lake side every time. Every standing spot keeps 4 yd or more from the red line, the rocks and old snow (calc).
+- **Running by 3 s:** range is 36 yd away at the smash, melee 24 yd. Leaving at 5-6 s means one smash, about 2,400 damage (calc).
+
+The exact angles and stops are designed, not copied from one kill.
 
 ## Not verified
-- No kill longer than 97 s was in the sample. The third pull (about 2:24) and B3 are extrapolated from the 51 s timer.
-- Nobody has tested this exact order in game.
+- How long a normal raid takes now. Warcraft Logs shows only the fastest 1,000. A raid that needed 3:30 at release needs about 2:25 now from the health nerf alone (estimate), so it would see 2 smashes, maybe a third pull.
+- The third pull (about 2:24) and B3 are extrapolated from the 51 s timer.
+- Nobody has tested this exact layout in game.
 - The old `Claude session map draft.png` is wrong. Its scale was off: the "20 yard" circles are about 28 real yards.

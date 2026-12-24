@@ -17,7 +17,7 @@ Preference: game > log > db > sim > guide. (calc) is never better than its weake
 0. **Standard raid (op 2026-12-24).** 10 people: 2 tanks, 2 healers, 3 melee, 3 ranged. Every guide places all 10.
    - **Role names, not class names (op 2026-12-24).** "Range", "Healer", "Melee", "Tank".
    - **Tanks never stand next to each other (op 2026-12-24).** One in front, the other at the side of the boss, ready to swap.
-   - **Healers: one on each side of the boss, toward the tank, outside any frontal (op 2026-12-24).** The 3 range stand behind the boss. The tank must be in reach.
+   - **Healers: one on each side of the boss, outside any frontal (op 2026-12-24).** Toward the tank or slightly behind the boss: whichever the two-healer logs show. The 3 range stand behind the boss. The tank must be in reach.
 1. **Slack.** Every position survives a 3 yd mistake in any direction (operator range: 2-5). Below 3 = rejected, even if the math works. State the slack in the guide. (op)
 2. **Rule over spot.** A position is a relation ("5 yd inside max range, spread around the boss"), not a coordinate. Test: can the raid lead say it in one breath? (op)
    - **Relation to people, not to the map (op 2026-12-24).** Nobody has a live map in game. Say where someone stands next to whom: "12 yards left of the middle range", "at his side, across from the second tank". "Stand in this area" is rejected.
@@ -37,11 +37,12 @@ Runs without the operator from start to finish. The operator judges the finished
 The order in short (op 2026-12-24): list the mechanics, split them into concerns per role, map the whole fight with its phases, go from there.
 0. **Arena.** Replay positions from about 10 kills (`tools/wcl_replay.js`) show the floor raids really use, in yards. The replay `maps` entry gives the map bounds, so also the scale. Checked on Chillhowl: 98.6% of 7,465 positions were inside the operator's red line. An operator boundary still wins when there is one.
 1. **Facts.** Each ability: reach, damage, timer, what it forces. One line and one source tag each. Keep spells that fire together as separate entries.
-2. **Logs.** Fast kills and ordinary kills (rankings page 1 and page 15). Measure timers, boss stops, distance to boss, distance to the nearest person, who gets hit by what. Before proposing any trick, not after.
+2. **Logs.** Fast kills (rankings page 1) and slower ones (page 15-20). The ranking holds only the top 1,000, so none of them is a normal raid. Measure timers, boss stops, distance to boss, distance to the nearest person, who gets hit by what. Before proposing any trick, not after.
    **Start from rank 1 (op 2026-12-24).** Copy where the top kills stand, then change only what breaks a constraint above. Name each change.
    **Split per role.** For each mechanic: what does the tank, healer, melee and range have to do about it? Empty is an answer.
    **Map the phases.** One timeline from pull to kill. A phase that changes the fight gets its own positions and its own picture.
-3. **Frames.** Write at least 3 different ways to handle the fight before optimizing one. Always include "ignore the mechanic and heal it" and "move with the boss".
+   **How long does the fight last now?** Compare kill times today with release week, and check nerf dates. A mechanic that comes after the kill gets one line, not a plan. Use only kills after the last nerf.
+3. **Frames.** The first one is always "kill it before the mechanic matters". Write at least 3 different ways to handle the fight before optimizing one. Always include "ignore the mechanic and heal it" and "move with the boss".
 4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd.
    Pick the frame yourself. The rejected ones go in the boss file with slack and failure.
 5. **Fail check.** One person is late, one stands wrong, one is dead. Does it wipe or just cost healing?
@@ -84,7 +85,11 @@ Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillho
 
 **"Stand in this zone" for ranged.** The zone was too small for 5 people at 5 yd, and nobody could find it in game (op 2026-12-24).
 
-**Melee stacked behind the boss.** They take most of the avoidable splash (log). Left side, right side, tail.
+**Spreading melee because it looks better on paper.** Stacked melee take most of the extra splash, but no top kill spreads them and the raid lives (log, op). Check first whether the damage kills anyone.
+
+**A guide for the release version.** Chillhowl took about 4 minutes in release week and 1:06 to 1:41 in top kills two weeks later (log). The first guide planned stops nobody reaches (op 2026-12-24).
+
+**Claiming a log agrees without checking the setup.** The 3 fastest kills had 1 healer and 1 tank, so they proved nothing for 2 healers. Compare the same setup.
 
 **Trusting one guide for a number.** Guides disagreed on slows, spike damage and rotation. Two sources, or mark it `[pending]`.
 

@@ -14,25 +14,31 @@ Preference: game > log > db > sim > guide. (calc) is never better than its weake
 `[pending]` = decided or assumed, not tested in game yet.
 
 ## CORE CONSTRAINTS
+0. **Standard raid (op 2026-12-24).** 10 people: 2 tanks, 2 healers, 3 melee, 3 ranged. Melee go with the tanks, on the back half of the boss. Every guide places all 10.
 1. **Slack.** Every position survives a 3 yd mistake in any direction (operator range: 2-5). Below 3 = rejected, even if the math works. State the slack in the guide. (op)
-2. **Rule over spot.** A position is a relation ("5 yd inside max range, spread around the boss"), not a coordinate. Maps show zones. Test: can the raid lead say it in one breath? (op)
+2. **Rule over spot.** A position is a relation ("5 yd inside max range, spread around the boss"), not a coordinate. Test: can the raid lead say it in one breath? (op)
+   - **Relation to people, not to the map (op 2026-12-24).** Nobody has a live map in game. Give each ranged and healer a neighbor: "Warlock: left of the Priest, right of the Hunter". Healers stand between the ranged, slightly behind. "Stand in this area" is rejected.
+   - Left and right always mean "when you look at the boss". One person is the anchor and goes first.
+   - **Ranged at least 5 yd apart, always (op 2026-12-24).** With a splash mechanic: splash radius + 3.
 3. **30 yd is max range for everyone.** Never assume range talents. No per-class min-maxing. Healers reach 40: spare room, not a plan. (op)
 4. **A constraint only counts when it fires.** A blast every 51 s limits where people are at that second, not where they stand for the other 50.
 5. **Forced movement is free movement.** Put repositioning inside a mechanic that already makes people move.
 6. **Standing still is the default for ranged dps.** Extra walking has to beat the damage it costs per second. (sim)
 7. **Unknown number → formula plus a test.** Never a confident timing built on a guess.
-8. **An unscaled map gives directions, not yards.** Rerun any layout at ±15% scale before trusting it.
+8. **An unscaled map gives directions, not yards.** Get the scale from the Warcraft Logs map bounds (step 0). No scale: rerun the layout at ±15%.
 9. **Clearance.** Standing zones keep 5 yd from rocks and line-of-sight blockers. Boss stops keep 6 yd from walls, so melee fit behind him. (op, calc)
 10. **Operator facts override research.** If a source contradicts one, say so once, then use the operator's.
 
 ## PROCESS (in order)
-0. **Arena.** Get the usable boundary from the operator before drawing anything. The map shows walkable floor, not where he wants to fight.
+Runs without the operator from start to finish. The operator judges the finished guide.
+0. **Arena.** Replay positions from about 10 kills (`tools/wcl_replay.js`) show the floor raids really use, in yards. The replay `maps` entry gives the map bounds, so also the scale. Checked on Chillhowl: 98.6% of 7,465 positions were inside the operator's red line. An operator boundary still wins when there is one.
 1. **Facts.** Each ability: reach, damage, timer, what it forces. One line and one source tag each. Keep spells that fire together as separate entries.
-2. **Logs.** What do the top 10 for the role actually do? Before proposing any trick, not after.
+2. **Logs.** Fast kills and ordinary kills (rankings page 1 and page 15). Measure timers, boss stops, distance to boss, distance to the nearest person, who gets hit by what. Before proposing any trick, not after.
 3. **Frames.** Write at least 3 different ways to handle the fight before optimizing one. Always include "ignore the mechanic and heal it" and "move with the boss".
 4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd.
+   Pick the frame yourself. The rejected ones go in the boss file with slack and failure.
 5. **Fail check.** One person is late, one stands wrong, one is dead. Does it wipe or just cost healing?
-6. **Write.** Output contract below.
+6. **Write.** Output contract below. The boss file is part of the output: save it, then check that it exists. (Chillhowl was called done, but `chillhowl.md` never existed.)
 
 Stop rule: two operator corrections on the same layout = the frame is wrong. Go back to step 3, don't patch.
 
@@ -41,7 +47,7 @@ Stop rule: two operator corrections on the same layout = the frame is wrong. Go 
 - Order: Everyone → main mechanic → Tanks → Range & Healers → Healers.
 - The one thing that matters about a mechanic is visible in bold. Detail sits in `||spoilers||`, tags after the bullet dash.
 - Say why when people usually ignore the rule. Keep the operator's voice.
-- One map, zones only. Players by number, floor markers by symbol, never the same symbol for both.
+- One picture with two halves. Left: the formation around the boss, by class name. Right: the boss stops on the real map.
 - Unverified numbers go in the reply to the operator, not in the raid's guide.
 
 ## REJECTED: PATTERN GRAVEYARD
@@ -65,15 +71,27 @@ Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillho
 
 **Planning around a short self-buff.** Sniper Shot's +10 yd covers 3 shots at most. Not a position.
 
-**Late exit from a pull with unknown strength.** "Stay 5 sec, then run" needs a pull of 4.4 yd/s or less (calc). Default is run at the start until measured.
+**Late exit from a pull with unknown strength.** Measure the pull first: distance to the boss over time in the replay. Chillhowl: 4.5 yd/s (log), so 5 sec was too late and 3 sec is safe.
+
+**A map scale guessed by eye.** The first Chillhowl map drew "20 yard" circles that were 28.5 real yards. Every zone on it was wrong.
+
+**"Stand in this zone" for ranged.** The zone was too small for 5 people at 5 yd, and nobody could find it in game (op 2026-12-24).
+
+**Melee stacked behind the boss.** They take most of the avoidable splash (log). Left side, right side, tail.
 
 **Trusting one guide for a number.** Guides disagreed on slows, spike damage and rotation. Two sources, or mark it `[pending]`.
 
-## MEASURING IN GAME
+## MEASURING FROM LOGS
+- Use the built-in browser on public Warcraft Logs pages. Downloads from a script get a bot check: don't work around it.
+- Keep it to about 10 kills per boss, with pauses. More than that: the official API, which needs the operator to make a key.
+- Match spells by id. Some logs have no spell names.
+- Never save player names.
+
+## MEASURING IN GAME (only what logs can't show)
 - **Yards:** `UnitPosition("player")` gives real yards in the open world (game, RangeProbe). `[pending]` inside raids: retail blocks it there. Test once with `/rp pos`.
   - If it works: stand on two landmarks and every raid map gets a scale. Stand still in a pull for 3 sec and you get its speed.
   - If not: use spell range checks between two players.
 - **Real range is longer than the tooltip.** Ranged minimum is 8 yd on the tooltip, 10.5 measured (game, RangeProbe). `[pending]` whether max range gets the same +2.5, and how much a boss-sized hitbox adds.
 
 ## NOT PROVEN YET
-Built from one boss. The constraints are operator calls or came from failures. The process order is untested until a second boss goes through it.
+Built from one boss. Chillhowl went through the process twice, the second time from logs (2026-12-24). The process is untested until a second boss goes through it. The Chillhowl order of people is untested in game.

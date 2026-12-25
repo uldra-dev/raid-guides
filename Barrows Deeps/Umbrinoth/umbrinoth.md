@@ -2,7 +2,7 @@
 
 Research only: numbers, sources, reasons. What the raid reads is `umbrinoth_guide.md` with `umbrinoth_map.png`.
 
-**No nerf ever touched him.** Blizzard, 2026-12-16: he "will not be adjusted" (US forum topic 2452302). The hotfix thread (2403040) ends with post 29 of 12-18 and never names him. Raid-wide change before that: melee damage of all enemies -25% on 12-10 (post 23; that it includes him is a guess). An unannounced change after 12-18 can't be excluded. All kills used are from 12-18 to 12-24. He has 2,257,202 health.
+**No nerf ever touched him.** Blizzard, 2026-12-16: he "will not be adjusted" (US forum topic 2452302). The hotfix thread (2403040) ends with post 29 of 12-18 and never names him. Raid-wide change before that: melee damage of all enemies -25% on 12-10 (post 23; that it includes him is a guess). Two change lists that do show the unannounced Sonya nerf of 12-21 (foreverchanges.pro, azerothguide.com) show only new loot for him after 12-17. All kills used are from 12-18 to 12-24. He has 2,257,202 health.
 
 ## The sample
 

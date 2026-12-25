@@ -26,6 +26,8 @@ Goal: one boss guide per session, made without the operator. The operator judges
 - `tools/sorrow_logs.js`: paste after the two `wcl_` tools. Kills by server, stacks, washes, adds, first deaths, wipes. The saved file passed a syntax check only. Map and check: `node tools/draw_sorrow.mjs out.html`, `node tools/sorrow_check.mjs`.
 - `tools/dellynar_logs.js`: paste it alone. Orbs, sweeps, image jumps, first deaths. The saved file passed a syntax check only. Map and check: `node tools/draw_dellynar.mjs out.html`, `node tools/dellynar_check.mjs` (positions in `tools/dellynar_layout.mjs`).
 - `tools/ravus_logs.js`: paste it alone. Kills, charms, marks, damage taken, wipes. The saved file passed a syntax check only. Map and check: `node tools/draw_ravus.mjs out.html`, `node tools/ravus_check.mjs` (positions in `tools/ravus_layout.mjs`).
+- `tools/sonya_logs.js`: paste it alone. Timers, pattern test, totem, beams, tank swaps, first deaths. The saved file passed a syntax check only. Map and check: `node tools/draw_sonya.mjs out.html`, `node tools/sonya_check.mjs` (positions in `tools/sonya_layout.mjs`).
+- `tools/umbrinoth_logs.js`: paste it alone. Slashes, marks, adds, explosions, first deaths. The saved file passed a syntax check only. Map and check: `node tools/draw_umbrinoth.mjs out.html` (screenshot 1740x920), `node tools/umbrinoth_check.mjs` (positions in `tools/umbrinoth_layout.mjs`).
 - Room picture: `assets.rpglogs.com/img/warcraft/maps/<mapID>-map.png`, 600x400. The replay `maps` entry gives the mapID and the bounds, so also the scale.
 - Python is not installed here. Use Node.
 
@@ -38,5 +40,8 @@ Goal: one boss guide per session, made without the operator. The operator judges
 - The raid has 9 bosses (Warcraft Logs zone 3003). The last four are locked: Del'lynar Songwood (3487), Ravus and Darlissa (3485), Sonya Darkhallow (3490), and the secret boss Umbrinoth (3488).
 - Del'lynar Songwood: made without the operator 2026-12-24. Waiting for the operator's judgement. Not tested in game.
 - Ravus and Darlissa: made without the operator 2026-12-24. Waiting for the operator's judgement. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/Ravus and Darlissa/handover.md`.
-- Sonya Darkhallow and Umbrinoth: proposed as session cards 2026-12-24, not started until the operator clicks or says go. Two at a time on the logs, because all sessions read Warcraft Logs over one connection.
+- Sonya Darkhallow: made without the operator 2026-12-24. Waiting for the operator's judgement. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/Sonya Darkhallow/handover.md`.
+- Umbrinoth: made without the operator 2026-12-24. Needs 1 tank and 3 healers. Waiting for the operator's judgement. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/Umbrinoth/handover.md`.
+- No boss except Sonya changed after the 12-16 nerf (checked 2026-12-24: foreverchanges.pro, azerothguide.com).
+- At most two boss sessions at a time on the logs, because all sessions read Warcraft Logs over one connection.
 - The speed ranking (page 1-20) shows kill date and raid setup per row. The progress ranking shows release-week kill times. Neither needs a login.

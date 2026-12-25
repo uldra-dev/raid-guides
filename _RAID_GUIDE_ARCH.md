@@ -30,7 +30,7 @@ Preference: game > log > db > sim > guide. (calc) is never better than its weake
 6. **Standing still is the default for ranged dps.** Extra walking has to beat the damage it costs per second. (sim)
 7. **Unknown number → formula plus a test.** Never a confident timing built on a guess.
 8. **An unscaled map gives directions, not yards.** Get the scale from the Warcraft Logs map bounds (step 0). No scale: rerun the layout at ±15%.
-9. **Clearance.** Standing zones keep 5 yd from rocks and line-of-sight blockers. Boss stops keep 6 yd from walls, so melee fit behind him. (op, calc) The tank spot must be on floor that players used in the logs: check it at every boss stop. (Amethrax: 3 of 7 tank spots were off the floor, and the distance checks did not see it.)
+9. **Clearance.** Standing zones keep 5 yd from rocks and line-of-sight blockers. Boss stops keep 6 yd from walls, so melee fit behind him. (op, calc) The tank spot must be on floor that players used in the logs: check it at every boss stop. (Amethrax: 3 of 7 tank spots were off the floor, and the distance checks did not see it.) Check the floor in each direction: the map picture can look round when the floor is not. (Sonya: 52 yards on one side, 36 on the other.)
 10. **Operator facts override research.** If a source contradicts one, say so once, then use the operator's.
 
 ## PROCESS (in order)
@@ -47,13 +47,16 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
    **Raid damage: check resistances (op 2026-12-24).** When the whole raid takes heavy magic or poison damage, name the resistance potion and the raid buffs that lower it. Look for them in the kills' casts and buffs. (Khalith: the operator had to add this.) Compare players with and without the buff before the guide promises that it helps. (Amethrax: Mark of the Wild made no visible difference.)
    **Split per role.** For each mechanic: what does the tank, healer, melee and range have to do about it? Empty is an answer.
    **Map the phases.** One timeline from pull to kill. A phase that changes the fight gets its own positions and its own picture.
-   **How long does the fight last now?** Compare kill times today with release week, and check nerf dates. A mechanic that comes after the kill gets one line, not a plan. Use only kills after the last nerf.
+   **How long does the fight last now?** Compare kill times today with release week, and check nerf dates. A mechanic that comes after the kill gets one line, not a plan. Use only kills after the last nerf. Blizzard's notes can miss a hotfix: also check foreverchanges.pro and azerothguide.com, and compare one ability's damage by date. (Sonya: -25% on 12-21, in none of Blizzard's posts.) If phases start at a health percent, count timers from the phase start, not from the pull.
    **Test every pattern on fresh kills.** Find it in about 10, then check it on 5 or more kills you have not looked at. Tangleclaw: 32 of 38 totems and 33 of 33 bolts held.
    **Test the reason, not only the pattern.** Compare raid damage with and without the trick, and split it by the classes that gain from it. An average over all raids hides a gain only some have. (Khalith: no gain from keeping the spiders together over 37 kills, but raids with and without a cleaving warrior were mixed.)
+   **Compare whole formations, not only positions.** Sort the kills by formation and count the failures in each. Kill time alone hides the difference. (Umbrinoth: same kill times, but too few people in the shared hit 3 of 194 times against 52 of 269.)
+   **Split a trick by phase before the guide promises it.** (Sonya: Grounding Totem worked 39 of 39 times in the light, 7 of 13 in the last phase.)
+   **Look for the odd raid.** An attack that never lands, or one raid that takes much less damage: find what they do or which buffs they have at the pull. (Sonya: the totem. Umbrinoth: a Resist Fire buff. No written guide had the totem.)
    **Random target: count who never gets picked.** (Khalith: her own melee, 2 of 107 picks.)
    **A mechanic picks "someone far away": rank it.** Rank all players by distance at that second. Then place the groups so that the right people are always the farthest. (Ravus: 313 of 327 charms took one of the 3 farthest.)
 3. **Frames.** The first one is always "kill it before the mechanic matters". Write at least 3 different ways to handle the fight before optimizing one. Always include "ignore the mechanic and heal it" and "move with the boss".
-4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd. Check it at the moment a mechanic starts, with a 2 sec reaction, not only once people are in place. Check it again after each forced move, not only at the start. (Ravus: the first check said "all fine" while moved people stood in pools.)
+4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd. Check it at the moment a mechanic starts, with a 2 sec reaction, not only once people are in place. Check it again after each forced move, not only at the start. (Ravus: the first check said "all fine" while moved people stood in pools.) Test the running paths too: does the straight way cross old bad ground?
    Pick the frame yourself. The rejected ones go in the boss file with slack and failure.
 5. **Fail check.** One person is late, one stands wrong, one is dead. Does it wipe or just cost healing?
    **Walk one full round and the start of the next with all 10 people, second by second.** Who has the boss, who taunts, where does everybody go back to? (Del'lynar: the first version said nothing about the time after the sweep, and the second tank stood too close to the orb line.)
@@ -67,7 +70,7 @@ Stop rule: two operator corrections on the same layout = the frame is wrong. Go 
 
 ## OUTPUT CONTRACT
 - **Two files per boss (op 2026-12-24).** `<boss>_guide.md` is the presentation: what to do, plus a short reason where people need one. It never shows the work: no sources, no sample sizes, no rejected ideas. `<boss>.md` is the research: numbers, sources, reasons, what is not verified.
-- The guide file is raw Discord markdown, ready to paste. Over 2,000 characters: two messages, the second starts at `## TANKS`. Never cut content to fit (op 2026-12-24).
+- The guide file is raw Discord markdown, ready to paste. Over 2,000 characters: two messages, the second starts at `## TANKS`. A long fight can need three, split by phase. Never cut content to fit (op 2026-12-24).
 - Order: Everyone → main mechanic → Tanks → Melee → Range → Healers. A fight with phases gets one block per phase.
 - The one thing that matters about a mechanic is visible in bold. Detail sits in `||spoilers||`, tags after the bullet dash.
 - Say why when people usually ignore the rule. Keep the operator's voice.

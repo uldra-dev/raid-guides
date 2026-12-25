@@ -6,6 +6,8 @@ Research only: numbers, sources, reasons. What the raid reads is `sonya_darkhall
 
 ## Facts
 
+All times "after the dark" count from the start of her 3 s cast, not from the moment it gets dark.
+
 (log) = Warcraft Logs, encounter 3490, read 2026-12-24. **44 kills**, 231 to 373 s long, median 278. 43 of them from 12-22 to 12-25 (UTC), one from 12-20 (used for the nerf check, its timers are the same). **35 have our exact setup.** 25 were used to find the patterns, 19 fresh ones to test them. 21 are ordinary raids (Korea, Taiwan, US roleplay rankings, median 5:13). Plus **16 wipes**. There is no shortage: 386 of the top 950 kills have our setup. (guide) = written guides, list at the end.
 
 | Ability | Reach | Damage | Timer | Forces | Source |
@@ -63,11 +65,21 @@ Research only: numbers, sources, reasons. What the raid reads is `sonya_darkhall
 
 **The walk.** 28 of 35 stacked raids go the same way in all three darks. The boss is 37 yd from the middle of the room in the light (median, 27 to 46). At least 8 kills do exactly our route: start left of the statues, past both, end on the far side. At least 5 do the same in the other direction.
 
-**The room.** Middle at 447.7, 1043.2. On the statue side players stood up to 52 yd from the middle. On the other side nobody ever got further than 37, not even tanks who were kicked that way (36 kicks). The map picture does not show this.
+**The room.** Middle at 447.7, 1043.2. On the statue side players stood up to 52 yd from the middle. On the other side nobody ever got further than 37, not even tanks who were kicked that way (36 kicks). Something stops people there, it is not a hole. The map picture does not show this.
 
 **Kick.** With a wall behind him the tank flies 4 yd (median), in the open 18.
 
-**Beams.** One until the second dark, two after it. They follow any role: 87 range, 68 tank, 66 healer, 50 melee. Marked people walk 50 yd in 14 s (median). Under 50 yd they take 1.2 hits, over 60 yd 0.3. The ones without a hit started immediately (6 yd in the first 3 s, the others 1). A marked melee costs other people 2.3 hits, a marked range 0.6, because the beam sweeps through the group. That is why the guide says "away from the group".
+**Beams.** One until the second dark, two after it. They follow any role: 87 range, 68 tank, 66 healer, 50 melee. Marked people walk 50 yd in 14 s (median). Under 50 yd they take 1.2 hits, over 60 yd 0.3. The ones without a hit started immediately (6 yd in the first 3 s, the others 1). The beam fires 3 s after the mark, so there is time to get out. A marked melee costs other people 2.3 hits, a marked range 0.6, because the beam sweeps through the group. That is why the guide says "nobody between you and the statue". Near a statue (she is under 20 yd away) others take 1.10 hits per beam, farther away 0.7 to 0.85.
+
+**Beam on a tank who has a boss.** In the light: 0.5 hits on him when the other tank took over (11 cases), 1.4 when he kept her (17). In the Avatar phase, kills and wipes: a tank died within 16 s in 3 of 22 cases with a handover, in 8 of 28 (3 more had both bosses) without. Small numbers, both point the same way.
+
+**After the Fan she comes back alone.** 25 yd away after 1 s, 4 yd from her old place after 3 s. The tank moves 2 yd (medians, light phases). So nobody follows her.
+
+**Running in for the dark.** Range and healers are 21 yd away when she starts the cast, 8 yd when the first blast cast starts (medians). Nobody needs to come early.
+
+**Stunning the Avatar works.** 76 stuns in the 60 fights (Hammer of Justice, Kidney Shot, Concussion Blow, Bash, Cheap Shot), 353 s together, and he did not swing once in that time.
+
+**Trap roots.** 142 roots in kills and wipes, 46 ended early, 14 of them at the moment of a Blessing of Freedom.
 
 **Light formation.** Tank 3 yd further out than the boss, back to the wall. Melee behind her (161 degrees from the tank), range 143 degrees and 23 yd, healers 146 degrees and 20 yd. Nearest person to a range player: 12 yd (medians, 82 light phases).
 
@@ -95,7 +107,7 @@ Guides say the same: most wipes end in the Avatar phase, the blast is the most c
 
 | Mechanic | Tank with her | Other tank | Melee | Range | Healers |
 |---|---|---|---|---|---|
-| Beam on you | run, she follows | run | run, out of the group first | run | run |
+| Beam on you | run, other tank takes over | run | run, out of the group first | run | run |
 | Kick, Strike | wall behind you | taunt | shaman: totem | - | tank healing |
 | Fan | - | - | - | 13 yd apart | 13 yd apart, heal the target |
 | Dark | lead the walk | stack | stack | stack | stack, heal between the runs |
@@ -118,28 +130,30 @@ Guides say the same: most wipes end in the Avatar phase, the blast is the most c
 | Stand in the middle all fight | none | 9 pools of 8 yd in the middle, tank flies 18 yd | rejected |
 | Ignore the blast, heal it | none | 3 x 3,541 + 3,117 on 5,800 health | rejected |
 | All range and healers inside 10 yd, one player far out for the Fan | 3+ yd | that one takes 7,800 every time, and range lose their distance to the spirits | rejected |
-| **Walk along the wall, stacked in the dark, spread in the light** | see below | one person late: one hit of 3,541, lives if full | **picked** |
+| **Walk along the wall, stacked in the dark, spread in the light** | see below | one person late: one hit of 3,541. With the 3,117 of the dark that is more than 5,800 health, so healers must heal between the runs | **picked** |
 
 Slack from `node tools/sonya_check.mjs`, for runs of 15, 16 and 17 yards:
 - Fan: nearest person 13.0 yd away, 3 yd slack. Range to her 26.5 yd at most.
 - Everybody 3.5 yd or more from every old pool, healers and range 5+ yd from the edge of the floor.
 - Every healer reaches both tanks (24 yd), and one healer reaches everybody (21 yd).
-- **Blast: the weak point.** Start 1 s after the cast begins: 4 yd slack. After 1.5 s: 0.5 yd. After 2 s: hit once. So people move on the timer, not on the cast bar. One hit is 3,541 of 5,800 health.
+- **Blast: the weak point.** Start 1 s after the cast begins: 4 yd slack. After 1.5 s: 0.5 yd. After 2 s: hit once. So people move on the timer, not on the cast bar. The raid lead counts down. One hit is 3,541 of 5,800 health.
+- Beams: 1 s reaction and 2 s of running are enough for every person at every stop to find a place where the line from the statue misses everybody else by 3 yd.
 - A run of 18+ yd puts stop 3 on the corner where the outer ring ends. Then the tank stops a few yards earlier.
 
 **Supply against need.** Three darks need about 61 yd of wall each, 183 in total. After the walk the first pool is still more than 55 yd away from the Avatar fight.
 
-**One full round, second by second** (dark starts at 0): stacked, full. 3 dark. 7 run, 10 blast. 13 run, 16 blast. 19 run, 22 blast. 25 light, tank walks 13 yd on, everybody to their spot (12 s time). 37 beam, marked person runs until 50. 38 totem, 40 Kick, 41 Strike (no totem: taunt). 47 Fan, heal the target. 62 Kick, 63 beams, 77 Fan if the raid is slow. About 3% before the next dark everybody runs in.
+**One full round, second by second** (dark starts at 0): she casts, everybody runs in. 3 dark. 7 run, 10 blast. 13 run, 16 blast. 19 run, 22 blast. 25 light, tank walks 13 yd on, everybody to their spot (12 s time). 37 mark, 40 beam, marked person runs until 50. 38 totem, 40 Kick, 41 Strike (no totem: taunt). 47 Fan, heal the target. 61 Kick, 63 beams, 77 Fan if the raid is slow.
 
 **Fail check.** One late in the blast: one hit. A tank dead in the Avatar phase: the other has both and gets every Strike, a wipe most of the time, so defensives go there. One healer dead: the dark still works, the Fan target is in danger.
 
 **Different from the operator's standard, and why**
 - Everybody stacks for 25 s in each dark. Range spread rule (5 yd) does not count there: nothing splashes except her blast.
 - Healers and range stand 13 yd apart instead of 5, because of the Fan.
+- **The blast has less than 3 yd of slack for anyone who reacts 2 s late.** No way to stand fixes that, because she jumps onto a person. The answer is the countdown.
 
 **Mine, not from the logs**
 - The exact route and the numbers 16 and 13. Logs: 18 yd median between blasts, any start point.
-- "3% before the dark, run to her."
+- The countdown for the blasts, and changing places after a taunt.
 - Grounding Totem as part of the plan. The effect is from the logs, but only 13 of 60 fights use it.
 
 ### Where sources disagree

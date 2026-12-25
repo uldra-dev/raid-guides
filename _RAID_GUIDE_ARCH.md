@@ -39,13 +39,16 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
 1. **Facts.** Each ability: reach, damage, timer, what it forces. One line and one source tag each. Keep spells that fire together as separate entries.
 2. **Logs.** Fast kills (rankings page 1) and slower ones (page 15-20). The ranking holds only the top 1,000, so none of them is a normal raid. Measure timers, boss stops, distance to boss, distance to the nearest person, who gets hit by what. Before proposing any trick, not after.
    **Start from rank 1 (op 2026-12-24).** Copy where the top kills stand, then change only what breaks a constraint above. Name each change.
+   **Read every kill with our exact setup first.** That is 2-2-3-3 in the ranking rows. Khalith had 17 in the top 1,000, and they showed a plan the one-tank kills hid.
    **Read the casts per player (op 2026-12-24).** The abilities people use give the strategy away: who slows, who taunts and when, who cures, who uses a defensive or a speed boost. Positions alone miss this.
    **Split per role.** For each mechanic: what does the tank, healer, melee and range have to do about it? Empty is an answer.
    **Map the phases.** One timeline from pull to kill. A phase that changes the fight gets its own positions and its own picture.
    **How long does the fight last now?** Compare kill times today with release week, and check nerf dates. A mechanic that comes after the kill gets one line, not a plan. Use only kills after the last nerf.
    **Test every pattern on fresh kills.** Find it in about 10, then check it on 5 or more kills you have not looked at. Tangleclaw: 32 of 38 totems and 33 of 33 bolts held.
+   **Test the reason, not only the pattern.** Compare raid damage with and without the trick. (Khalith: "keep the spiders together for more damage" was false.)
+   **Random target: count who never gets picked.** (Khalith: her own melee, 2 of 107 picks.)
 3. **Frames.** The first one is always "kill it before the mechanic matters". Write at least 3 different ways to handle the fight before optimizing one. Always include "ignore the mechanic and heal it" and "move with the boss".
-4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd.
+4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd. Check it at the moment a mechanic starts, with a 2 sec reaction, not only once people are in place.
    Pick the frame yourself. The rejected ones go in the boss file with slack and failure.
 5. **Fail check.** One person is late, one stands wrong, one is dead. Does it wipe or just cost healing?
 6. **Write.** Output contract below. The boss file is part of the output: save it, then check that it exists. (Chillhowl was called done, but `chillhowl.md` never existed.)
@@ -103,11 +106,10 @@ Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillho
 
 ## MEASURING FROM LOGS
 - Use the built-in browser on public Warcraft Logs pages. Downloads from a script get a bot check: don't work around it.
-- Keep it to about 10 kills per boss, with pauses. More than that: the official API, which needs the operator to make a key.
+- About 16 kills per boss, with pauses, plus any other kills with our exact setup (Khalith: 37 in total, no bot check). More than that: the official API, which needs the operator to make a key.
 - Match spells by id. Some logs have no spell names.
 - Never save player names.
 - **A "death" in a log can be a hunter's Feign Death.** Check if they act again later before you count it. (Khalith: 3 of 3 were fake.)
-- **Pick two-tank kills on purpose.** The ranking rows show the setup as tank-healer-melee-range, and two tanks are rare. (Khalith: 12 of 250.)
 
 ## MEASURING IN GAME (only what logs can't show)
 - **Yards:** `UnitPosition("player")` gives real yards in the open world (game, RangeProbe). `[pending]` inside raids: retail blocks it there. Test once with `/rp pos`.

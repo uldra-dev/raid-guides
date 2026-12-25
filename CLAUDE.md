@@ -27,6 +27,6 @@ Goal: one boss guide per session, made without the operator. The operator judges
 ## Status
 - Chillhowl: approved by the operator 2026-12-24. Not tested in game.
 - Elder Tangleclaw: made without the operator, approved by the operator 2026-12-24. Not tested in game.
-- Khalith the Dreadspinner: not done. Sent back 2026-12-24 to close its open gaps (tank taunt, slack at the start of a run, who slows, last nerf date).
+- Khalith the Dreadspinner: made without the operator, rebuilt from the casts in 37 kills 2026-12-24. Waiting for the operator's judgement. Not tested in game. Corrections go to a fresh session (the first one is over 300k tokens).
 - Next, in this order, after Khalith is approved: Well of Sorrow (3483), Amethrax (3484).
 - The speed ranking (page 1-20) shows kill date and raid setup per row. The progress ranking shows release-week kill times. Neither needs a login.

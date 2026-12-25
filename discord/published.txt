@@ -1,0 +1,3 @@
+# Bosses that may go to Discord: only guides the operator verified in game.
+# One per line, the folder path. Example without the #:
+# Barrows Deeps/Chillhowl

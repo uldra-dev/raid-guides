@@ -18,6 +18,7 @@ Preference: game > log > db > sim > guide. (calc) is never better than its weake
    - **Role names, not class names (op 2026-12-24).** "Range", "Healer", "Melee", "Tank".
    - **Tanks never stand next to each other (op 2026-12-24).** One in front, the other at the side of the boss, ready to swap.
    - **Healers: one on each side of the boss, outside any frontal (op 2026-12-24).** Toward the tank or slightly behind the boss: whichever the two-healer logs show. The 3 range stand behind the boss. The tank must be in reach.
+     Exception: one side is covered by bad ground. Then both healers stand on the clean side, with the range between them. (Amethrax, approved by the operator 2026-12-24; 73 of 77 cases in the logs.)
 1. **Slack.** Every position survives a 3 yd mistake in any direction (operator range: 2-5). Below 3 = rejected, even if the math works. State the slack in the guide. (op)
 2. **Rule over spot.** A position is a relation ("5 yd inside max range, spread around the boss"), not a coordinate. Test: can the raid lead say it in one breath? (op)
    - **Relation to people, not to the map (op 2026-12-24).** Nobody has a live map in game. Say where someone stands next to whom: "12 yards left of the middle range", "at his side, across from the second tank". "Stand in this area" is rejected.
@@ -54,6 +55,7 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
 4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd. Check it at the moment a mechanic starts, with a 2 sec reaction, not only once people are in place.
    Pick the frame yourself. The rejected ones go in the boss file with slack and failure.
 5. **Fail check.** One person is late, one stands wrong, one is dead. Does it wipe or just cost healing?
+   **Walk one full round and the start of the next with all 10 people, second by second.** Who has the boss, who taunts, where does everybody go back to? (Del'lynar: the first version said nothing about the time after the sweep, and the second tank stood too close to the orb line.)
    **Count shared resources.** If a mechanic gives a limited number of cures, soaks or puddles, calculate supply against need for the whole fight, also with one wasted each time. (Well of Sorrow: 3 puddles every 40 sec.)
 6. **Write.** Output contract below. The boss file is part of the output: save it, then check that it exists. (Chillhowl was called done, but `chillhowl.md` never existed.)
 7. **Done gate (op 2026-12-24).** List what is not proven. Anything logs, guides or a calculation can still settle is unfinished work: send subagents to find it, then fix the guide. A layout that breaks a core constraint is not done either. Only "not tested in game" may be left when the operator sees it. (Khalith was handed over with a taunt plan seen in 1 kill and 1.4 yd of slack.)
@@ -113,6 +115,7 @@ Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillho
 - About 16 kills per boss, with pauses, plus any other kills with our exact setup (Khalith: 37 in total, no bot check). More than that: the official API, which needs the operator to make a key.
 - Match spells by id. Some logs have no spell names.
 - Never save player names.
+- **Damage before reductions hides debuffs.** To find hits that a debuff made bigger, use the damage people really took. (Del'lynar: the first check found no double hits, the real count in kills was 6.)
 - **A "death" in a log can be a hunter's Feign Death.** Check if they act again later before you count it. (Khalith: 3 of 3 were fake.)
 
 ## MEASURING IN GAME (only what logs can't show)
@@ -122,4 +125,4 @@ Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillho
 - **Real range is longer than the tooltip.** Ranged minimum is 8 yd on the tooltip, 10.5 measured (game, RangeProbe). `[pending]` whether max range gets the same +2.5, and how much a boss-sized hitbox adds.
 
 ## NOT PROVEN YET
-Five bosses went through the process, Chillhowl with the operator, the other four without. No layout is tested in game yet.
+Every boss after Chillhowl went through the process without the operator. No layout is tested in game yet.

@@ -1,6 +1,7 @@
 # KHALITH & ARRAX
 Two spiders. **Arrax** gets tanked. **Khalith** can't be taunted, she hunts one of you.
 **Kill both within 8 sec of each other.** ||After that the last one goes berserk.||
+**Buffs: resistance potion (+50), Aspect of the Wild, Mark of the Wild.** ||Much less raid damage.||
 
 ## THE SLOW
 **One melee stays on Khalith the whole fight and never lets the slow drop.** ||Best is a 70% slow like Crippling Poison. Only a 50% slow? Then 15 yards becomes 18, and the circle is 23 yards.||
@@ -9,7 +10,7 @@ Two spiders. **Arrax** gets tanked. **Khalith** can't be taunted, she hunts one 
 ## KHALITH HUNTS
 New target at the pull, then **every 21 sec: 0:22, 0:43, 1:04...** Never the same person twice in a row.
 - **Before each new pick: everybody except her melee is 15 yards away from her.** ||If she picks you within 8 yards, you get stunned and webbed.||
-- **Picked? Run immediately. First away from her, until she is 15 yards behind you. Then circle around Arrax, 20 yards out.** ||Pick the direction that leads away from her. In a circle she stays near the middle.||
+- **Picked? Run immediately. First away from her, until she is 15 yards behind you. Then circle around Arrax, 20 yards out.** ||In a circle she stays near the middle.||
 - **Don't stop to cast.** ||That is how people far away still got webbed. After a web she picks again 2 sec later.||
 - Stay off the webs at the edge. ||30% slow.||
 - **Someone webbed: melee and range break it.**

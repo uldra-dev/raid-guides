@@ -41,6 +41,7 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
    **Start from rank 1 (op 2026-12-24).** Copy where the top kills stand, then change only what breaks a constraint above. Name each change.
    **Read every kill with our exact setup first.** That is 2-2-3-3 in the ranking rows. Khalith had 17 in the top 1,000, and they showed a plan the one-tank kills hid.
    **Read the casts per player (op 2026-12-24).** The abilities people use give the strategy away: who slows, who taunts and when, who cures, who uses a defensive or a speed boost. Positions alone miss this.
+   **Raid damage: check resistances (op 2026-12-24).** When the whole raid takes heavy magic or poison damage, name the resistance potion and the raid buffs that lower it. Look for them in the kills' casts and buffs. (Khalith: the operator had to add this.)
    **Split per role.** For each mechanic: what does the tank, healer, melee and range have to do about it? Empty is an answer.
    **Map the phases.** One timeline from pull to kill. A phase that changes the fight gets its own positions and its own picture.
    **How long does the fight last now?** Compare kill times today with release week, and check nerf dates. A mechanic that comes after the kill gets one line, not a plan. Use only kills after the last nerf.

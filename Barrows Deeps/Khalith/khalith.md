@@ -26,6 +26,9 @@ Research only: numbers, sources, reasons. What the raid reads is `khalith_guide.
 - Berserk delay: three guides say 10 s. In the logs Arrax does not hit faster in the first 8.5 s after Khalith dies, and no kill took longer. The guide says 8 s, so it holds either way.
 - Nobody died in 37 kills. The 5 "deaths" in the logs are hunters who used Feign Death. That and Vanish make Khalith pick a new target.
 
+- **Resistance makes the fight much easier (op 2026-12-24).** The raid damage is what makes this boss hard. Resistance potions (+50), Aspect of the Wild and Mark of the Wild. Operator experience in game, not measured in the logs.
+- **Hunter traps are the wrong way to slow her (op 2026-12-24).**
+
 ## What the casts show
 
 **Who slows.** In 10 of the 17 kills with our setup, one melee does over 80% of their damage on Khalith and stays about 6 yd from her all fight. 9 of these 10 use a 70% poison slow (up 82-98% of the fight), one uses Hamstring (81%). In the other 7 kills the main slow is a hunter's (2), a warrior's who hits both spiders (2), a shaman's (1), a totem (1), or none (1).

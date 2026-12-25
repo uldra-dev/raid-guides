@@ -10,7 +10,7 @@ Every 30 sec crystals grow where he stood, 25 yards around. They burn you and **
 
 **Walk when the cast STARTS, tank first.** ||The floor burns 4 sec after the cast. When the tank leaves late, most melee burn.||
 **Pulses too hard?** Everybody drinks a **Greater Arcane Protection Potion** at 1:05. ||It eats one full Pulse. It shares the cooldown with damage potions.||
-**After every punch: stop damage until the other tank has him.** ||Without a fast taunt he goes for one of you, 1 time in 3. The next punch then hits people 40 yards away.||
+**After every punch: stop damage until the other tank has him.** ||Without a fast taunt he goes for one of you, 1 time in 3. The next punch can then hit people 40 yards away.||
 
 ## TANKS
 - Pull him to number 1 on the map. Back to the wall.

@@ -26,7 +26,7 @@ Research only: numbers, sources, reasons. What the raid reads is `amethrax_guide
 - **The circle never goes away.** Everybody inside an old circle burned at every age the logs show (up to 29 s). Guides: all fight. Nobody in the logs walks back in, so the guide just says never go there.
 - Only these four things hurt anyone: melee, Pulse, circle, Breaker. The small floor crystals that guides mention did no damage in the logs.
 - No adds, no interrupt, no dispel, no phase change (log, guides).
-- One player died in 40 kills (a mage at 1:44). The 8 other "deaths" are hunters who used Feign Death, most of them right after the second Breaker.
+- One player died in 40 kills (a mage at 1:44). The 9 other "deaths" are hunters who used Feign Death, most of them right after the second Breaker.
 - Raids pull him in different places: north, west and south side (log).
 
 ## What the casts and positions show
@@ -42,7 +42,7 @@ Research only: numbers, sources, reasons. What the raid reads is `amethrax_guide
 
 Most of these are warriors and mages. The median taunt comes 0.7 s after the Breaker. In one kill nobody got him back: the next Breaker went at a melee and also hit a range player 41 yd away.
 
-**The walk.** 39 of 40 kills always walk him the same way along the outer wall. A step is about 35 yd (median 32 to 36 in the three groups). 21 go counter-clockwise, 19 clockwise.
+**The walk.** 39 of 40 kills always walk him the same way along the outer wall. A step is about 33 yd (medians 32, 35 and 31 in three groups of kills). 21 go counter-clockwise, 19 clockwise.
 
 **Leaving early works.** People who stood within 13 yd of him when the cast began:
 
@@ -106,7 +106,7 @@ Slack from `node tools/amethrax_check.mjs`, at all 7 stops:
 - Edge of the floor players really used: 3.8 yd or more behind the tank spot, 13 yd or more behind the boss.
 - Pillars: 6.5 yd or more. Range 8.1 yd apart. A healer reaches everybody within 31 yd.
 - Cone: 5.9 yd for the second tank, 8 yd for the nearest melee.
-- Walking out takes 4.6 s at 6 yd/s for the slowest person. There are 7.1 s from the start of the cast. From the end of the cast there are only 4.1 s. That is the reason for "walk when the cast starts".
+- Walking out takes 4.9 s at 6 yd/s for the slowest person. There are 7.1 s from the start of the cast. From the end of the cast there are only 4.1 s. That is the reason for "walk when the cast starts".
 
 **Fail check.** One late person: 2 to 4 ticks of about 450, the healers fix it. Taunt missed: the same tank takes a second Breaker, 5,344 median, max 7,138, so a defensive. A dead tank: the other one takes all three with defensives (rank 1 did the whole fight with one tank).
 

@@ -2,7 +2,7 @@
 // log_map.png = browser view of the Warcraft Logs map 3052003 (bounds x -654.17..-535.42, y 970.83..1050 yd), 456x304 px, 3.84 px per yard. Boss at -579, 1004.
 import fs from 'fs';
 import {P as L0, SPOT2} from './sorrow_check.mjs';
-const img='data:image/png;base64,'+fs.readFileSync('Barrows Deeps/Well of Sorrow/log_map.png').toString('base64');
+const img='data:image/png;base64,'+fs.readFileSync('Barrows Deeps/5_Well of Sorrow/log_map.png').toString('base64');
 const col={T:'#4a90ff',M:'#ff9f43',R:'#c77dff',H:'#3ddc84'},rad=d=>d*Math.PI/180;
 // left picture: the raid at the bottom looks up at the boss. Right picture: like the game map (raid on the left)
 const up=(B,k)=>([r,a])=>[B[0]-r*k*Math.sin(rad(a)),B[1]-r*k*Math.cos(rad(a))];

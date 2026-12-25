@@ -2,7 +2,7 @@
 // log_map.png = Warcraft Logs map 3052005 (bounds x 351.04..541.67, y 1270.83..1397.92 yd), 600x400 px, 3.147 px per yard. Entrance at the bottom.
 import fs from 'fs';
 import {PL,STOPS,INF,place} from './umbrinoth_layout.mjs';
-const img='data:image/png;base64,'+fs.readFileSync('Barrows Deeps/Umbrinoth/log_map.png').toString('base64');
+const img='data:image/png;base64,'+fs.readFileSync('Barrows Deeps/9_Umbrinoth/log_map.png').toString('base64');
 const col={T:'#4a90ff',M:'#ff9f43',R:'#c77dff',H:'#3ddc84'};
 const t=(x,y,s,k='n',a='middle',fill='#fff')=>`<text x="${x}" y="${y}" class="${k}" text-anchor="${a}" style="fill:${fill}">${s}</text>`;
 const c=(p,r,fill,s='#111',w=3,x='')=>`<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="${fill}" stroke="${s}" stroke-width="${w}" ${x}/>`;

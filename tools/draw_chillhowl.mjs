@@ -1,5 +1,5 @@
 import fs from 'fs';
-const img='data:image/png;base64,'+fs.readFileSync('Barrows Deeps/Chillhowl/operator arena boundry.png').toString('base64');
+const img='data:image/png;base64,'+fs.readFileSync('Barrows Deeps/1_Chillhowl/operator arena boundry.png').toString('base64');
 const col={T:'#4a90ff',M:'#ff9f43',R:'#c77dff',H:'#3ddc84'};
 const rad=d=>d*Math.PI/180;
 // LEFT: formation, 1 yd = 13 px, boss at (430,270), ranged side down

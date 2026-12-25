@@ -4,9 +4,9 @@ Goal: one boss guide per session, made without the operator. The done gate decid
 
 **The evidence decides (operator 2026-12-25).** Ask two things: what does the evidence say, and does it agree with itself? If sources disagree, settle that first. A raid boss is a closed system with logs, so evidence works well here. It can still miss deep player tricks: those come from raid feedback.
 
-- Read `_RAID_GUIDE_ARCH.md` in full, then `chillhowl_guide.md`, `chillhowl.md` and `chillhowl_map.png` in `Barrows Deeps/Chillhowl/` as the example.
+- Read `_RAID_GUIDE_ARCH.md` in full, then `chillhowl_guide.md`, `chillhowl.md` and `chillhowl_map.png` in `Barrows Deeps/1_Chillhowl/` as the example.
 - Ignore `Claude session map draft.png`: wrong scale.
-- Output per boss in `Barrows Deeps/<Boss>/`: `<boss>_guide.md` (what the raid reads), `<boss>.md` (research), `<boss>_map.png`.
+- Output per boss in `Barrows Deeps/<number>_<Boss>/` (numbered by the operator 2026-12-25, bosses in raid order): `<boss>_guide.md` (what the raid reads), `<boss>.md` (research), `<boss>_map.png`.
 
 ## Sessions (operator 2026-12-24)
 - **Main agent = router.** It starts one session per boss, passes the operator's corrections to the right boss session, and keeps Status below current. It does not research, verify or redo a boss. This keeps its context small.
@@ -19,7 +19,7 @@ Goal: one boss guide per session, made without the operator. The done gate decid
 
 ## Git (operator 2026-12-25)
 - Public repo: github.com/uldra-dev/raid-guides. Push after every commit. Everything here is public: no player names, no secrets.
-- Untested guides may be on GitHub, marked "not tested in game". Discord (`discord/published.txt`) waits for the operator's raid logs.
+- Untested guides may be on GitHub, marked "not tested in game". The operator posted them in the guild's Discord by hand (2026-12-25). The bot (`discord/published.txt`) waits for the raid logs.
 
 ## Run
 - `tools/wcl_replay.js`: paste into the built-in browser on a Warcraft Logs page. Set the encounter id at the top.
@@ -44,12 +44,12 @@ Ready for raid = passed the done gate. Verified = it worked in the operator's ra
 - Elder Tangleclaw: made without the operator, approved by the operator 2026-12-24. Not tested in game.
 - Khalith the Dreadspinner: made without the operator, rebuilt from the casts in 37 kills 2026-12-24. Approved by the operator 2026-12-24. Not tested in game. Corrections go to a fresh session (the first one is over 300k tokens).
 - Amethrax: made without the operator from 40 kills, approved by the operator 2026-12-24. Not tested in game.
-- Well of Sorrow: made without the operator 2026-12-24. The operator does not know the fight and takes it "with a grain of salt". Ready for raid. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/Well of Sorrow/handover.md`.
+- Well of Sorrow: made without the operator 2026-12-24. The operator does not know the fight and takes it "with a grain of salt". Ready for raid. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/5_Well of Sorrow/handover.md`.
 - The raid has 9 bosses (Warcraft Logs zone 3003). The last four are locked: Del'lynar Songwood (3487), Ravus and Darlissa (3485), Sonya Darkhallow (3490), and the secret boss Umbrinoth (3488).
 - Del'lynar Songwood: made without the operator 2026-12-24. Ready for raid. Not tested in game.
-- Ravus and Darlissa: made without the operator 2026-12-24. Ready for raid. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/Ravus and Darlissa/handover.md`.
-- Sonya Darkhallow: made without the operator 2026-12-24. Ready for raid. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/Sonya Darkhallow/handover.md`.
-- Umbrinoth: made without the operator 2026-12-24. Needs 1 tank and 3 healers. Ready for raid. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/Umbrinoth/handover.md`.
+- Ravus and Darlissa: made without the operator 2026-12-24. Ready for raid. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/7_Ravus and Darlissa/handover.md`.
+- Sonya Darkhallow: made without the operator 2026-12-24. Ready for raid. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/8_Sonya Darkhallow/handover.md`.
+- Umbrinoth: made without the operator 2026-12-24. Needs 1 tank and 3 healers. Ready for raid. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/9_Umbrinoth/handover.md`.
 - No boss except Sonya changed after the 12-16 nerf (checked 2026-12-24: foreverchanges.pro, azerothguide.com).
 - At most two boss sessions at a time on the logs, because all sessions read Warcraft Logs over one connection.
 - The speed ranking (page 1-20) shows kill date and raid setup per row. The progress ranking shows release-week kill times. Neither needs a login.

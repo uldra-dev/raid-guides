@@ -8,15 +8,15 @@ The standard raid is 2 tanks, 2 healers, 3 melee and 3 range. Umbrinoth needs 1 
 
 | Boss | Guide | Map | Research |
 |---|---|---|---|
-| Chillhowl | [guide](Barrows%20Deeps/Chillhowl/chillhowl_guide.md) | [map](Barrows%20Deeps/Chillhowl/chillhowl_map.png) | [research](Barrows%20Deeps/Chillhowl/chillhowl.md) |
-| Elder Tangleclaw | [guide](Barrows%20Deeps/Elder%20Tangleclaw/tangleclaw_guide.md) | [map](Barrows%20Deeps/Elder%20Tangleclaw/tangleclaw_map.png) | [research](Barrows%20Deeps/Elder%20Tangleclaw/tangleclaw.md) |
-| Khalith the Dreadspinner | [guide](Barrows%20Deeps/Khalith/khalith_guide.md) | [map](Barrows%20Deeps/Khalith/khalith_map.png) | [research](Barrows%20Deeps/Khalith/khalith.md) |
-| Amethrax | [guide](Barrows%20Deeps/Amethrax/amethrax_guide.md) | [map](Barrows%20Deeps/Amethrax/amethrax_map.png) | [research](Barrows%20Deeps/Amethrax/amethrax.md) |
-| Well of Sorrow | [guide](Barrows%20Deeps/Well%20of%20Sorrow/well_of_sorrow_guide.md) | [map](Barrows%20Deeps/Well%20of%20Sorrow/well_of_sorrow_map.png) | [research](Barrows%20Deeps/Well%20of%20Sorrow/well_of_sorrow.md) |
-| Del'lynar Songwood | [guide](Barrows%20Deeps/Dellynar%20Songwood/dellynar_songwood_guide.md) | [map](Barrows%20Deeps/Dellynar%20Songwood/dellynar_songwood_map.png) | [research](Barrows%20Deeps/Dellynar%20Songwood/dellynar_songwood.md) |
-| Ravus and Darlissa | [guide](Barrows%20Deeps/Ravus%20and%20Darlissa/ravus_guide.md) | [map](Barrows%20Deeps/Ravus%20and%20Darlissa/ravus_map.png) | [research](Barrows%20Deeps/Ravus%20and%20Darlissa/ravus.md) |
-| Sonya Darkhallow | [guide](Barrows%20Deeps/Sonya%20Darkhallow/sonya_darkhallow_guide.md) | [map](Barrows%20Deeps/Sonya%20Darkhallow/sonya_darkhallow_map.png) | [research](Barrows%20Deeps/Sonya%20Darkhallow/sonya_darkhallow.md) |
-| Umbrinoth (secret boss) | [guide](Barrows%20Deeps/Umbrinoth/umbrinoth_guide.md) | [map](Barrows%20Deeps/Umbrinoth/umbrinoth_map.png) | [research](Barrows%20Deeps/Umbrinoth/umbrinoth.md) |
+| Chillhowl | [guide](Barrows%20Deeps/1_Chillhowl/chillhowl_guide.md) | [map](Barrows%20Deeps/1_Chillhowl/chillhowl_map.png) | [research](Barrows%20Deeps/1_Chillhowl/chillhowl.md) |
+| Elder Tangleclaw | [guide](Barrows%20Deeps/2_Elder%20Tangleclaw/tangleclaw_guide.md) | [map](Barrows%20Deeps/2_Elder%20Tangleclaw/tangleclaw_map.png) | [research](Barrows%20Deeps/2_Elder%20Tangleclaw/tangleclaw.md) |
+| Khalith the Dreadspinner | [guide](Barrows%20Deeps/4_Khalith/khalith_guide.md) | [map](Barrows%20Deeps/4_Khalith/khalith_map.png) | [research](Barrows%20Deeps/4_Khalith/khalith.md) |
+| Amethrax | [guide](Barrows%20Deeps/3_Amethrax/amethrax_guide.md) | [map](Barrows%20Deeps/3_Amethrax/amethrax_map.png) | [research](Barrows%20Deeps/3_Amethrax/amethrax.md) |
+| Well of Sorrow | [guide](Barrows%20Deeps/5_Well%20of%20Sorrow/well_of_sorrow_guide.md) | [map](Barrows%20Deeps/5_Well%20of%20Sorrow/well_of_sorrow_map.png) | [research](Barrows%20Deeps/5_Well%20of%20Sorrow/well_of_sorrow.md) |
+| Del'lynar Songwood | [guide](Barrows%20Deeps/6_Dellynar%20Songwood/dellynar_songwood_guide.md) | [map](Barrows%20Deeps/6_Dellynar%20Songwood/dellynar_songwood_map.png) | [research](Barrows%20Deeps/6_Dellynar%20Songwood/dellynar_songwood.md) |
+| Ravus and Darlissa | [guide](Barrows%20Deeps/7_Ravus%20and%20Darlissa/ravus_guide.md) | [map](Barrows%20Deeps/7_Ravus%20and%20Darlissa/ravus_map.png) | [research](Barrows%20Deeps/7_Ravus%20and%20Darlissa/ravus.md) |
+| Sonya Darkhallow | [guide](Barrows%20Deeps/8_Sonya%20Darkhallow/sonya_darkhallow_guide.md) | [map](Barrows%20Deeps/8_Sonya%20Darkhallow/sonya_darkhallow_map.png) | [research](Barrows%20Deeps/8_Sonya%20Darkhallow/sonya_darkhallow.md) |
+| Umbrinoth (secret boss) | [guide](Barrows%20Deeps/9_Umbrinoth/umbrinoth_guide.md) | [map](Barrows%20Deeps/9_Umbrinoth/umbrinoth_map.png) | [research](Barrows%20Deeps/9_Umbrinoth/umbrinoth.md) |
 
 The guides are written for Discord. Text between `||` is a spoiler there: click to read the detail.
 

@@ -2,7 +2,7 @@
 // log_map.png = Warcraft Logs map 3052007 (bounds x 42.71..186.46, y 527.08..622.92 yd), 552x368 px, 3.84 px per yard. The door is on the right.
 import fs from 'fs';
 import {RAV,DAR,STEP,PL,POOLS} from './ravus_layout.mjs';
-const img='data:image/png;base64,'+fs.readFileSync('Barrows Deeps/Ravus and Darlissa/log_map.png').toString('base64');
+const img='data:image/png;base64,'+fs.readFileSync('Barrows Deeps/7_Ravus and Darlissa/log_map.png').toString('base64');
 const col={T:'#4a90ff',M:'#ff9f43',R:'#c77dff',H:'#3ddc84'};
 const W=860,H=660,z=8.1,X0=61,Y1=615.5;
 const defs=`<defs>${[['y','#facc15'],['p','#f472b6'],['g','#a3e635']].map(([i,c])=>`<marker id="${i}" markerWidth="5" markerHeight="5" refX="3.5" refY="2.5" orient="auto"><path d="M0,0 L5,2.5 L0,5z" fill="${c}"/></marker>`).join('')}</defs>`;

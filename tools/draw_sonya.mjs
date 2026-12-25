@@ -2,7 +2,7 @@
 // log_map.png = Warcraft Logs map 3052008 (bounds x 366.67..535.42, y 994.79..1107.29 yd), 648x432 px, 3.84 px per yard. Statues at the top.
 import fs from 'fs';
 import {C,PL,STATUES,POOL,at,walk} from './sonya_layout.mjs';
-const img='data:image/png;base64,'+fs.readFileSync('Barrows Deeps/Sonya Darkhallow/log_map.png').toString('base64');
+const img='data:image/png;base64,'+fs.readFileSync('Barrows Deeps/8_Sonya Darkhallow/log_map.png').toString('base64');
 const col={T:'#4a90ff',M:'#ff9f43',R:'#c77dff',H:'#3ddc84'},dk=['#facc15','#38bdf8','#f472b6'];
 const c=(p,r,fill,s='#111',w=3,x='')=>`<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="${fill}" stroke="${s}" stroke-width="${w}" ${x}/>`;
 const t=(x,y,s,k='n',a='middle',fill='#fff')=>`<text x="${x}" y="${y}" class="${k}" text-anchor="${a}" style="fill:${fill}">${s}</text>`;

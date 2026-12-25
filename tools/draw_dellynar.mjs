@@ -2,7 +2,7 @@
 // log_map.jpg = browser view of the Warcraft Logs map 3052006 (bounds x 5.21..198.96, y 918.75..1047.92 yd). Map starts at px 165.5,161, 4.542 px per yard.
 import fs from 'fs';
 import {PL,OUT,ROWS,BLAST,SAFE,ROOM} from './dellynar_layout.mjs';
-const img='data:image/jpeg;base64,'+fs.readFileSync('Barrows Deeps/Dellynar Songwood/log_map.jpg').toString('base64');
+const img='data:image/jpeg;base64,'+fs.readFileSync('Barrows Deeps/6_Dellynar Songwood/log_map.jpg').toString('base64');
 const col={T:'#4a90ff',M:'#ff9f43',R:'#c77dff',H:'#3ddc84'};
 const defs=`<defs><marker id="a" markerWidth="7" markerHeight="7" refX="4" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7z" fill="#facc15"/></marker><marker id="b" markerWidth="7" markerHeight="7" refX="4" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7z" fill="#4a90ff"/></marker></defs>`;
 const circ=(p,r,f,s,w=2,x='')=>`<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}" ${x}/>`;

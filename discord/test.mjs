@@ -27,7 +27,7 @@ try {
   const guides = findGuides();
   const all = Object.keys(guides);
   assert.ok(all.length > 0, 'at least one guide');
-  const names = (raids) => Object.values(raids).flatMap((r) => Object.values(r.bosses).map((b) => `${r.name}/${b.name}`));
+  const names = (raids) => Object.values(raids).flatMap((r) => Object.values(r.bosses).map((b) => b.path));
   assert.deepEqual(names(build({ outDir: out, published: [] })), []);
   assert.deepEqual(names(build({ outDir: out, published: [all[0]] })), [all[0]]);
   assert.equal(readdirSync(join(out, 'public', 'maps')).length, 1, 'only the map of the published boss');
@@ -82,7 +82,7 @@ try {
       assert.ok(shown.every((t) => t.length <= 4096), `${b.label}: under Discord's limit`);
       // Every line of the guide file must show up in some view.
       const lines = new Set(shown.join('\n').split('\n').map((l) => l.trim()));
-      const guide = readFileSync(guides[`${raid.name}/${b.label}`], 'utf8').split(/\r?\n/).slice(1).map((l) => l.trim());
+      const guide = readFileSync(guides[Object.values(raid.bosses).find((x) => x.name === b.label).path], 'utf8').split(/\r?\n/).slice(1).map((l) => l.trim());
       assert.deepEqual(guide.filter((l) => l && !lines.has(l)), [], `${b.label}: lost lines`);
       console.log(`${b.label}: ${sizes.join(', ')}`);
     }

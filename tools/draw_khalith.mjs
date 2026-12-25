@@ -1,7 +1,7 @@
 // Usage: node tools/draw_khalith.mjs out.html, then a headless Edge screenshot at 1740x900
 // log_map.jpg = browser view of the Warcraft Logs map 3052002 (bounds x -362.5..-206.25, y 1160.42..1264.58 yd). Map starts at px 250,217, 4.544 px per yard.
 import fs from 'fs';
-const img='data:image/jpeg;base64,'+fs.readFileSync('Barrows Deeps/Khalith/log_map.jpg').toString('base64');
+const img='data:image/jpeg;base64,'+fs.readFileSync('Barrows Deeps/4_Khalith/log_map.jpg').toString('base64');
 const col={T:'#4a90ff',M:'#ff9f43',R:'#c77dff',H:'#3ddc84'},rad=d=>d*Math.PI/180;
 // angle: 0 = front (tank, up), + = her left = image left when you stand behind her
 const at=(B,k)=>(r,a)=>[B[0]-r*k*Math.sin(rad(a)),B[1]-r*k*Math.cos(rad(a))];

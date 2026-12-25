@@ -2,7 +2,7 @@
 // log_map.jpg = browser view of the Warcraft Logs map 3052004 (bounds x -146.87..115.63, y 680.21..855.21 yd). Map starts at px 9.5,56.8, 4.541 px per yard.
 import fs from 'fs';
 import {STOPS,PL,place} from './amethrax_layout.mjs';
-const img='data:image/jpeg;base64,'+fs.readFileSync('Barrows Deeps/Amethrax/log_map.jpg').toString('base64');
+const img='data:image/jpeg;base64,'+fs.readFileSync('Barrows Deeps/3_Amethrax/log_map.jpg').toString('base64');
 const col={T:'#4a90ff',M:'#ff9f43',R:'#c77dff',H:'#3ddc84'},rad=a=>a*Math.PI/180;
 const defs=`<defs><marker id="a" markerWidth="7" markerHeight="7" refX="4" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7z" fill="#facc15"/></marker></defs>`;
 const circ=(p,r,f,s,w=2,x='')=>`<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}" ${x}/>`;

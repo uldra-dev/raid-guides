@@ -32,7 +32,7 @@ export function parseGuide(md, file) {
   return { title, views };
 }
 
-// Every boss folder that holds a guide: { 'Barrows Deeps/Chillhowl': <path of the guide file> }
+// Every boss folder that holds a guide: { 'Barrows Deeps/1_Chillhowl': <path of the guide file> }
 export function findGuides(root = projectRoot) {
   const found = {};
   for (const r of dirs(root)) for (const b of dirs(join(root, r))) {
@@ -58,15 +58,16 @@ export function build({ root = projectRoot, outDir = here, published = readPubli
     if (!published.includes(path)) continue;
     const [r, b] = path.split('/');
     const { title, views } = parseGuide(readFileSync(file, 'utf8'), file);
-    const id = `${slug(r)}/${slug(b)}`;
+    const name = b.replace(/^\d+_/, ''); // "7_Ravus and Darlissa": the number only sorts the folders
+    const id = `${slug(r)}/${slug(name)}`;
     const png = file.replace(/_guide\.md$/, '_map.png');
     let map = null;
     if (existsSync(png)) {
       // The hash in the name makes Discord load a changed map instead of its cached copy.
-      map = `${slug(r)}-${slug(b)}-${createHash('sha256').update(readFileSync(png)).digest('hex').slice(0, 8)}.png`;
+      map = `${slug(r)}-${slug(name)}-${createHash('sha256').update(readFileSync(png)).digest('hex').slice(0, 8)}.png`;
       copyFileSync(png, join(maps, map));
     }
-    (raids[slug(r)] ??= { name: r, bosses: {} }).bosses[id] = { name: b, title, map, views };
+    (raids[slug(r)] ??= { name: r, bosses: {} }).bosses[id] = { name, path, title, map, views };
   }
   for (const [id, r] of Object.entries(raids)) {
     if (Object.keys(r.bosses).length > 25) throw new Error(`${id}: Discord allows 25 buttons per card`);

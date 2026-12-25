@@ -1,6 +1,6 @@
 // Usage: node tools/draw_tangleclaw.mjs out.html, then a headless Edge screenshot at 1740x900
 import fs from 'fs';
-const img='data:image/png;base64,'+fs.readFileSync('Barrows Deeps/Elder Tangleclaw/log_map.png').toString('base64');
+const img='data:image/png;base64,'+fs.readFileSync('Barrows Deeps/2_Elder Tangleclaw/log_map.png').toString('base64');
 const col={T:'#4a90ff',M:'#ff9f43',R:'#c77dff',H:'#3ddc84'},rad=d=>d*Math.PI/180;
 // angle: 0 = front (tank, up), + = his left = image left when you stand behind him
 const at=(B,k)=>(r,a)=>[B[0]-r*k*Math.sin(rad(a)),B[1]-r*k*Math.cos(rad(a))];

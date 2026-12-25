@@ -6,7 +6,7 @@ Sections named TANKS, HEALERS, MELEE or RANGE go to that role, everything else t
 
 ## Which bosses go out
 Only the bosses in `published.txt`. The list starts empty, so no draft goes out by accident.
-- **Add a boss:** only after the operator verified the guide in game. Write its folder path on a new line, for example `Barrows Deeps/Chillhowl`. Then follow "After a new or changed guide" below.
+- **Add a boss:** only after the operator verified the guide in game. Write its folder path on a new line, for example `Barrows Deeps/1_Chillhowl`. Then follow "After a new or changed guide" below.
 - **Remove a boss:** delete the line and follow the same steps. Was it the last boss of the raid? Then delete the raid card in Discord by hand.
 - A name without a guide stops the build, so a typo shows up right away.
 

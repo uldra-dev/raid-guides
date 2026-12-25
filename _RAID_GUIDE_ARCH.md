@@ -51,8 +51,9 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
    **Test every pattern on fresh kills.** Find it in about 10, then check it on 5 or more kills you have not looked at. Tangleclaw: 32 of 38 totems and 33 of 33 bolts held.
    **Test the reason, not only the pattern.** Compare raid damage with and without the trick, and split it by the classes that gain from it. An average over all raids hides a gain only some have. (Khalith: no gain from keeping the spiders together over 37 kills, but raids with and without a cleaving warrior were mixed.)
    **Random target: count who never gets picked.** (Khalith: her own melee, 2 of 107 picks.)
+   **A mechanic picks "someone far away": rank it.** Rank all players by distance at that second. Then place the groups so that the right people are always the farthest. (Ravus: 313 of 327 charms took one of the 3 farthest.)
 3. **Frames.** The first one is always "kill it before the mechanic matters". Write at least 3 different ways to handle the fight before optimizing one. Always include "ignore the mechanic and heal it" and "move with the boss".
-4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd. Check it at the moment a mechanic starts, with a 2 sec reaction, not only once people are in place.
+4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd. Check it at the moment a mechanic starts, with a 2 sec reaction, not only once people are in place. Check it again after each forced move, not only at the start. (Ravus: the first check said "all fine" while moved people stood in pools.)
    Pick the frame yourself. The rejected ones go in the boss file with slack and failure.
 5. **Fail check.** One person is late, one stands wrong, one is dead. Does it wipe or just cost healing?
    **Walk one full round and the start of the next with all 10 people, second by second.** Who has the boss, who taunts, where does everybody go back to? (Del'lynar: the first version said nothing about the time after the sweep, and the second tank stood too close to the orb line.)
@@ -117,6 +118,7 @@ Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillho
 - About 16 kills per boss, with pauses, plus any other kills with our exact setup (Khalith: 37 in total, no bot check). More than that: the official API, which needs the operator to make a key.
 - Match spells by id. Some logs have no spell names.
 - Never save player names.
+- **Check what a log line counts before you trust it.** (Ravus: a "cast" fired each time someone stepped into a pool, so it did not count pools.)
 - **Damage before reductions hides debuffs.** To find hits that a debuff made bigger, use the damage people really took. (Del'lynar: the first check found no double hits, the real count in kills was 6.)
 - **A "death" in a log can be a hunter's Feign Death.** Check if they act again later before you count it. (Khalith: 3 of 3 were fake.)
 

@@ -19,6 +19,9 @@ Preference: game > log > db > sim > guide. (calc) is never better than its weake
    - **Tanks never stand next to each other (op 2026-12-24).** One in front, the other at the side of the boss, ready to swap.
    - **Healers: one on each side of the boss, outside any frontal (op 2026-12-24).** Toward the tank or slightly behind the boss: whichever the two-healer logs show. The 3 range stand behind the boss. The tank must be in reach.
      Exception: one side is covered by bad ground. Then both healers stand on the clean side, with the range between them. (Amethrax, approved by the operator 2026-12-24; 73 of 77 cases in the logs.)
+     Exception: teams that take turns with an orb need opposite sides, and the boss has no frontal. Then the range stand on the tank's side. (Del'lynar) [pending]
+     Exception: the frontal is shared damage. Then everybody stands in front, inside it. (Umbrinoth) [pending]
+   - **Another setup only when the ranked kills show it.** Say it at the top of the guide. (Umbrinoth: 1 tank and 3 healers in 143 of about 147 kills, none with 2-2-3-3.)
 1. **Slack.** Every position survives a 3 yd mistake in any direction (operator range: 2-5). Below 3 = rejected, even if the math works. State the slack in the guide. (op)
 2. **Rule over spot.** A position is a relation ("5 yd inside max range, spread around the boss"), not a coordinate. Test: can the raid lead say it in one breath? (op)
    - **Relation to people, not to the map (op 2026-12-24).** Nobody has a live map in game. Say where someone stands next to whom: "12 yards left of the middle range", "at his side, across from the second tank". "Stand in this area" is rejected.
@@ -34,7 +37,7 @@ Preference: game > log > db > sim > guide. (calc) is never better than its weake
 10. **Operator facts override research.** If a source contradicts one, say so once, then use the operator's.
 
 ## PROCESS (in order)
-Runs without the operator from start to finish. The operator judges the finished guide.
+Runs without the operator from start to finish. The done gate (step 7) decides, not the operator's approval (op 2026-12-25). The raid is the test.
 The order in short (op 2026-12-24): list the mechanics, split them into concerns per role, map the whole fight with its phases, go from there.
 0. **Arena.** Replay positions from about 10 kills (`tools/wcl_replay.js`) show the floor raids really use, in yards. The replay `maps` entry gives the map bounds, so also the scale. Checked on Chillhowl: 98.6% of 7,465 positions were inside the operator's red line. An operator boundary still wins when there is one.
 1. **Facts.** Each ability: reach, damage, timer, what it forces. One line and one source tag each. Keep spells that fire together as separate entries.

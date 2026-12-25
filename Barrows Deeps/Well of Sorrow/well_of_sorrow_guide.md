@@ -7,16 +7,17 @@ The boss never moves. Enrage at 5:00. **Stacks make you strong, then they kill y
 - They make you faster. ||About +50% damage at 20-30. Healers: free spells.||
 - They also hit everybody within 8 yards. **Always stay 12 yards apart.**
 - **20 stacks (1 minute): walk into a green puddle.** One puddle washes one person. Raid lead calls who goes, most stacks first.
-- **Under 20: stay off the puddles.** ||Only 3 new ones every 40 sec. Waste them and somebody ends up at 45. People start dying at 25.||
+- **Under 20: stay off the puddles.** ||Only 3 new ones every 40 sec. Waste them and somebody ends up at 45.|| No puddle at 20? Wait 10 sec.
 - **Boss under 25%: burn him.** Only 25+ still washes.
 
 ## TEARS
 **0:31, then every 40 sec: 3 adds, on the range side.** A dead one leaves a puddle.
-- **Range kills them right away.** Boss under 25%: range stays on the boss.
+- **Range: give the second tank 5 sec, then kill them one by one.** Boss under 25%: stay on the boss.
+- **Tear on you? Run to the second tank.** ||Loose Tears on healers and range are how raids wipe.||
 
 ## TANKS
 - **Boss tank never leaves the pool edge.** ||Or the boss hits a melee.|| Walk along the edge to a puddle.
-- **Second tank: grab all 3 Tears immediately, always.** ||Loose Tears kill healers.|| Hold them at the edge, range side.
+- **Second tank: grab all 3 Tears and keep hitting all 3.** Hold them at the edge, range side.
 - **First Tear dead: walk 11 yards along the edge, away from the boss tank.** ||The puddle works after 2 sec. Don't waste it.|| Next set: walk back.
 - **Hydraulic Press:** 0:17, then about every 18 sec, 3,300 damage.
 - Boss tank dead: second tank takes the boss.

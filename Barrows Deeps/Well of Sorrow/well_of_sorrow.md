@@ -62,6 +62,20 @@ Part of this is cooldowns and Execute at the end of the fight, so the real effec
 - Frost Resistance Aura (paladin) and Totem (shaman): +60. Mark or Gift of the Wild: +27. Magic Resistance Potion: +50, all schools, 3 min. Greater Frost Protection Potion: absorbs 1,950-3,250 frost, 2 min (Wowhead item and spell pages).
 - Potions share one cooldown with damage potions. Not found for Forever: whether the +50 potion stacks with the aura. In Classic it did not, by player posts. So the guide names the potion only for raids without the aura or totem.
 
+## Two questions, answered from the logs
+
+Read again on 2026-12-24: the 16 ordinary kills, 7 of the fast ones, 8 wipes from 5 reports.
+
+**Does the second tank get all 3 Tears right away? No, and that is normal.**
+- A Tear hits somebody the moment it appears, most often a melee. All 3 are on a tank after 6 s (median), within 10 s in 51 of 68 sets (ordinary kills). In wipes it is just as fast (5 s).
+- **The difference is keeping them.** Tears that left the tank again, counted only before the first death: 29 of 247 in kills (12%), 28 of 66 in wipes (42%). They went to healers and range most of the time.
+- So the guide now says: 5 s head start for the tank, hit all 3, and a Tear on you means run to him. The 5 s are mine (about the median pick-up time), not a rule seen in the logs.
+
+**Are there enough puddles at 20 stacks? Mostly, and the wait is short.**
+- Ordinary kills: a free puddle was there in 104 of 160 cases. In the second minute 54 of 66, in the third 39 of 72.
+- No free puddle: the next one came after 9 s (median, 15 s in the slow tenth). That is 3 to 5 more stacks, so about 25. Survivable.
+- Wipes had free puddles too (54 of 59), and people washed as late as in kills. So puddles were not what separated a kill from a wipe. Loose Tears were.
+
 ## Patterns, and the test on fresh kills
 
 | Pattern | Found in (24 kills) | Fresh (13 kills) |
@@ -95,7 +109,7 @@ The log positions are 1-2 yd off, so the 8 yd from the spell data fits both spla
 |---|---|---|---|---|---|
 | Stacks | wash at 20, along the edge | wash at 20 | wash at 20 | wash at 20 | wash at 20, spells are free until then |
 | Splash | 12 yd apart | 12 yd apart | 12 yd apart | 12 yd apart | 12 yd apart |
-| Tears | - | hold all 3 | stay on the boss | kill them | - |
+| Tears | - | hold all 3, keep hitting all 3 | stay on the boss | wait 5 s, kill them one by one | Tear on you: run to the second tank |
 | Puddles | - | step off, make room | - | - | - |
 | Flood | - | - | - | - | raid full before it |
 | Press | be healthy | - | - | - | boss tank first |

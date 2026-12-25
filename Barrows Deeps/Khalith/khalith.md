@@ -52,6 +52,57 @@ Research only: numbers, sources, reasons. What the raid reads is `khalith_guide.
 
 **Pierce:** tanks press a short shield skill for it. Big defensives are rare (5 Shield Walls in 321 Pierces).
 
+## Cleaving both spiders
+
+Question from the raid lead (op 2026-12-24): keep Khalith close to Arrax so melee can cleave, if a warrior is in the raid. **Yes for a damage warrior, and the 20 yd circle is close enough.** The old melee rule was the problem: it always sent them to the far side of Arrax.
+
+(log) 24 kills (some of our setup are also in the 37 above), 12-18 to 12-24, 1:55 to 2:25 long, picked by setup and kill time. 17 with a damage warrior (16 Fury, one of them with two, and 1 Arms), 7 without. Pattern from 10 of the 17, test on the other 7. Reader: `tools/khalith_cleave.js`.
+
+**Who cleaves.**
+- 289 of 453 top-1,000 kills after the nerf have a damage warrior (64%, a little more in truth: the Fury list stops at 2:22).
+- Fury: 25-55 double hits per kill, about 10% of their damage (6-15%). That is 1.4% of raid damage (0.8-2.2%), about 80 damage per second.
+- Retribution paladin (in 15 of 24 kills): 2-7% of their damage, from Consecration. Enhancement shaman (18 of 24): 1-9%, from Fire Nova, their totem not counted. Rogue and feral druid: nothing.
+
+**How close.** Whirlwind and Cleave that hit both, by distance between the spiders:
+
+| Distance | Pattern kills | Fresh kills |
+|---|---|---|
+| up to 15 yd | 184 of 194 | 136 of 139 |
+| 15-20 yd | 27 of 36 | 9 of 14 |
+| 20-26 yd | 13 of 19 | 5 of 9 |
+| over 26 yd | 0 of 9 | 0 of 4 |
+
+- What counts is how far the warrior stands from Khalith: within 15 yd 353 of 376 hit both, farther out 21 of 48.
+- Closer than 15 yd between the spiders gives nothing extra. So "as close as possible" is not needed.
+
+**Damage per second, spiders within 15 yd against farther apart** (same kill, same third of the fight, median of the kills):
+
+| | Warrior | Other melee | Raid |
+|---|---|---|---|
+| 17 kills with a warrior | +19%, up in 13 of 17 (8 of 10 pattern, 5 of 7 fresh) | +6%, up in 10 of 17 | +4%, up in 10 of 17 |
+| 7 kills without | - | +6%, up in 5 of 7 | 0%, up in 3 of 7 |
+
+The warrior's gain is fairly sure. The +4% for the raid is not proven: single kills run from -15% to +39%. The safe number is the counted one, 1.4% of raid damage, about 2 s of a 2:15 kill.
+
+**Where they stand.** With the spiders within 15 yd: 83% of the time on Khalith's half of Arrax, 8.4 yd from Khalith and 10.6 from Arrax (medians).
+
+**How the hunted run.** Not tighter for a warrior. Runner to Arrax: median 22.6 yd with a warrior, 25 without. Khalith to Arrax: 11.2 and 10.7. She is within 15 yd 71% and 65% of the time.
+
+**Cost.** Warriors do not step away before a pick: 9.7 yd from her (median). Webs by distance at the pick, whole raid: under 11 yd 7 of 13, 11-15 yd 2 of 17, 15 yd or more 4 of 104. Warriors picked within 11 yd: 3 of 4 webbed. A web takes a player out for 8-28 s, so one web eats the whole cleave gain (calc). Webs per hunt: 12 of 110 with a warrior, 4 of 47 without, too few to compare.
+- So: cleave between picks, step away before each one. The 3 s before a pick hold 12% of the extra damage, so stepping out costs little (calc).
+
+**Can the circle be tighter?** (calc, `node tools/khalith_check.mjs`, 70% slow, 15 yd at the pick)
+
+| Circle | Closest she gets | Slack to 8 yd | She sits from Arrax |
+|---|---|---|---|
+| **20 yd** | 11.2 | 3.2 | 5.8 yd |
+| 18 yd | 9.5 | 1.5 | 5.2 yd |
+| 15 yd | 6.8 | none | 4.8 yd |
+| 20, then 18 once she is 18 behind | 9.7 | 1.7 | 5.2 yd |
+| 20, then 15 once she is 15 behind | 6.7 | none | 4.7 yd |
+
+A tighter circle brings her 1 yd closer and adds no double hits. 20 yd stays. With a 50% slow (23 yd circle) she sits about 11.5 yd out, still in reach.
+
 ## Patterns, and the test on fresh kills
 
 | Pattern | Found in | Fresh kills |
@@ -72,6 +123,7 @@ Fixate comes early only after a web, a Feign Death or a Vanish.
 |---|---|---|---|---|---|---|
 | Slow | - | - | always | backup | help | - |
 | Before each pick | 15 yd from her | 15 yd from her | - | 15 yd from her | already there | already there |
+| Between picks | Arrax | Arrax | on her | Arrax. Warrior: where both can be hit | - | - |
 | Hunted | run | run | run, someone else slows | run | run | run, heal while running |
 | Arrax tank hunted | run | take Arrax | - | - | - | watch the new tank |
 | Web | - | help | - | break it | break it | - |
@@ -95,7 +147,7 @@ One phase from pull to kill, so one layout.
 - **Exception:** her own melee can't keep 15 yd. That is fine because she almost never picks them.
 - **Why melee can do it for free:** they hit Arrax from about 10 yd away from her middle (log). Straight across from Khalith is 14 to 20 yd.
 - **Is the 15 yd rule from the logs?** No, raids are sloppy: 39% of the melee and 47% of second tanks stand within 11 yd at the pick. They pay for it: 4 of 11 hunts that started within 8 yd ended in a web, against 4 of 162 that started at 11 yd or more. One guide (classicwowforever) says to step away before the pick.
-- **Why a circle:** she runs straight at you and is slower, so she cuts the corner and stays 6 to 8 yd from Arrax (calc). It is not for more damage: raid damage was the same (99-104%) at every distance between the spiders. It keeps her near the middle and the runner off the edge webs. Range stand 25 yd out, so on the far side of Arrax she is 31-33 yd away. For those seconds they hit Arrax.
+- **Why a circle:** she runs straight at you and is slower, so she cuts the corner and stays 6 to 8 yd from Arrax (calc). It keeps her in cleave reach of Arrax (see "Cleaving both spiders"), near the middle, and the runner off the edge webs. The first count found the same raid damage (99-104%) at every distance between the spiders. That mixed raids with and without a cleaving warrior, so it says nothing about cleave. Range stand 25 yd out, so on the far side of Arrax she is 31-33 yd away. For those seconds they hit Arrax.
 - **From the operator's rules:** second tank at the side, one healer on each side, 3 range behind.
 - **Mine (calc):** healers 24 yd out, so the circle passes in front of them. Healer to tank 28 yd, to the farthest range 37 yd.
 
@@ -116,5 +168,7 @@ A slower raid sees the same thing for longer. There is no second phase.
 
 ## Not verified
 - Nobody has tested this layout in game.
+- No kill in the logs shows a warrior who cleaves and steps out before every pick. The cost of stepping out is a calculation.
+- One Arms warrior only (3.6% of their damage), so the numbers are for Fury.
 
 Guides read: Method, Warcraft Tavern, Timesaver, warcraft.wiki.gg, classicwowforever, umbralmarket, swingtimer, Wowhead spell pages. Icy Veins, Mobalytics and Conquest Capped blocked the reader. The map picture is a browser view of the public Warcraft Logs map (`log_map.jpg`).

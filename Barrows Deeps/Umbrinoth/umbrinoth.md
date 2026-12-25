@@ -10,7 +10,7 @@ Research only: numbers, sources, reasons. What the raid reads is `umbrinoth_guid
 - **Only about 147 ranked kills exist.** The speed ranking ends on page 3. 143 of them have 1 tank and 3 healers. **None has our setup (2-2-3-3).** 73 have 1 tank, 3 healers, 3 melee, 3 range.
 - **26 kills read:** 16 to find the patterns (the fastest ones, plus 3 of the 4 with another setup), 10 fresh ones, spread down to the slowest.
 - **32 wipes** of 10 raids, all raids that killed him later.
-- Kill times: 6:56 to 8:45, median 8:11.
+- Kill times of all ranked kills: 6:56 to 8:45, median 8:11. Of the 26 read: 6:57 to 8:34.
 
 ## How to start him
 
@@ -38,7 +38,7 @@ How sure: high for the resurrection, good for the rest. One guide says that it i
 | 4 Felhunters, 33,283 health each | west door | bite the tank | at 40% | stun, cleave | log |
 | Fel Infusion 1296695 | on the boss | boss takes 15% less (guide) | once per Felhunter, on arrival | stun | log, guide |
 | All of them again, Might of the Legion | - | he hits 15% faster (guide) | at 20% | burn him | log, guide |
-| Cave In 1295983 | whole raid | 2 s stun, no real damage | cast starts 19 to 32 s after the 20% portals (median 22) | full health before | log |
+| Cave In 1295983 | whole raid | 2 s stun after a 4 s cast, no real damage | cast starts 19 to 32 s after the 20% portals (median 22) | full health before | log |
 | Berserk 1289125 | - | people without a shield die in 1 or 2 hits | 8:30 to 8:36 | dead before | log |
 
 - Slash and Rain never overlap (3 of 225).
@@ -75,6 +75,8 @@ The last 20% take 81 to 127 s, mostly about 90. So 20% must come before 6:55. In
 
 Kill times are the same: 6:57 to 8:22, 7:23 to 8:32, 7:12 to 8:34. All three work. All in front has by far the most room for mistakes, and it is one short rule.
 
+**Do melee lose damage in front of him?** No. They miss more normal hits (15% against 8%, median), but their damage on him is the same: 788 per second in front (27 players), 787 behind (37 players).
+
 **Rain and fire resistance.** In 25 of 26 kills the raid resisted 17 to 30% of the Rain. One raid (kill in 7:36) had the buff **Resist Fire (15123)** on all 10 people and resisted **64%**: 1,950 instead of 4,100 per Rain. One raid only, but over 14 Rains and 10 people. How to get it (games.gg, 2026-09-19; the old mechanic is also in the Warcraft wiki): a priest mind-controls a Scarshield Spellbinder in lower Blackrock Spire and casts it on each person. +83 fire resistance, 60 minutes, lost on death. Fire Resistance Aura or Totem: 25 of 26 kills had one, so its effect can't be compared. The guide promises nothing for it.
 
 **Where he stands.** In 10 of the first 13 kills he starts within 15 yd of 450, 1371, close to the north wall. That is where the imps come from. 15 of 16 have left it when the 60% portal opens. 12 of 16 are on the west side before the 40% portal, where the Felhunters come from.
@@ -82,6 +84,12 @@ Kill times are the same: 6:57 to 8:22, 7:23 to 8:32, 7:12 to 8:34. All three wor
 **Who runs from the Felguard.** In the last phase: hunter 8, warlock 8, druid 2, mage 1, shaman 1 (20 kills). He stays about 23 yd from the boss (median). There he almost never hits anybody and gets 7,000 to 31,000 damage: nobody tries to kill him.
 
 **Felhunters.** Every one casts Fel Infusion into the boss once per portal, mostly 6 s after the portal. Left alone it runs for at least 10 s. In 26 kills 191 of 195 casts ended at the moment of a stun, a fear or a Blast Wave, after 2.8 s (median). Thorium Grenades did it 41 times, warriors, paladins and tauren the rest.
+
+**How imps die.** In kills the first one dies 44 s after the portal, the others are then at 22% health. The last one dies 31 s later. In wipes the others are at 19%, and the last one dies 24 s later. So: all together first, then one by one. When one explodes near the raid, the tank stands 14 yd from the boss instead of 7, healers and range are 23 yd from the imp, and the imp is 10 yd from the boss. So everybody steps straight back and stays in the Slash: 10 people in it (median) while the imps die.
+
+**Adds in the last 20%.** In 26 kills 1 imp and no Felhunter died. 3,360 of 4,416 add hits went to the tank. Only 1 Phase Explosion. 98 casts of Fel Infusion, stunned after 2.9 s.
+
+**Number of marks.** Two marks are cast 9 to 12 times per kill (median 11). Chaos then really hits a person 8 times (median, 11 at most), Doom 9 times. The rest hits nobody that the log shows.
 
 **Chaos runs.** 27 yd (median), ends 36 yd from the boss. 74 of 121 were dispelled, after 6.2 s (median).
 
@@ -127,7 +135,7 @@ Kill times are the same: 6:57 to 8:22, 7:23 to 8:32, 7:12 to 8:34. All three wor
 
 - **Tank** 7 yd from the middle of the boss (log median of these raids: 6.9). Closest, so he gets Doom.
 - **Melee** 12.5 to 13 yd (log 12.5). They reach him from there, because he is big. 6 yd from the tank: outside the 3 yd burst with 3 yd to spare.
-- **Healers** 18 yd (log 16.8), one left, one right, one in the middle. The tank is 11 yd away, a runner at the walls 30 to 45.
+- **Healers** 18 yd (log 16.8), one left, one right, one in the middle. The tank is 11 yd away, a Chaos runner at his spot 25 to 30 from the closest healer.
 - **Range** 23 yd (log 20.9), 5.5 yd apart. Farthest from the imps.
 - **Stop 1** at the imps' door: they are on him at once and get hit together with him.
 - **Stop 2** at the Felhunters' door: they arrive after about 6 s and get hit together with him. The Felguard has the longest way (85 yd), which gives the runner time. Fresh floor for the Infernals.
@@ -138,18 +146,26 @@ Kill times are the same: 6:57 to 8:22, 7:23 to 8:32, 7:12 to 8:34. All three wor
 | Two tanks, two healers | - | 0 of about 147 kills | rejected |
 | Two groups take turns in the Slash | small | the debuff adds only 10%, half the people means double damage | rejected |
 | Melee behind him | good for melee | one marked, one running, one dead: 4 people share 10,048 | works, 12 of 26 kills, less room |
+| Ignore the marks and heal it | none | Doom kills after 10 s, an Infernal inside the raid burns for 1,718 every 3 s | rejected |
 | One stop all fight | - | 12 Infernals fill the floor around him | rejected, no kill does it |
 | **All in front, two stops** | see below | 8 people in it: 1,260 each | **picked** |
 
 Slack from `node tools/umbrinoth_check.mjs` ("all fine"):
-- Edge of the cone 3.9 yd. Nobody is closer to him than the tank by 6 yd. Doom burst 3 yd to spare. Infernals 20 yd or more from everybody.
-- Every Infernal spot can be reached in 10 s, also with 1.5 s reaction and from the worst place (9.6 s).
+- Edge of the cone 3.9 yd. Nobody is closer to him than the tank by 6 yd. Doom burst 3 yd to spare. Infernals: everybody has 13 yd or more to spare.
+- Every Infernal spot can be reached in 10 s, also with 2 s reaction and from the worst place (7.6 s). No straight path goes through an old Infernal. They are 13 yd apart, so 3 yd to spare.
 - The walk from stop 1 to stop 2 takes 7.3 s. Slashes are 21 s apart.
-- **Weak point: dispel range.** The runner ends 30 to 45 yd from the closest healer. The healer takes some steps toward them, or nobody dispels: then the mark simply ends after 10 s (47 of 121 cases).
+- Dispel: 25 to 30 yd from the closest healer. Nobody dispels? Then the mark simply ends after 10 s (47 of 121 cases).
+- Floor: 18 or more of 26 kills had a player within 2 yd of every single spot of the formation, at both stops, tank spots included.
 
-**Supply against need.** 12 marks in 8:30, 12 spots on the map with 12 yd between them. In the Slash 10 people minus one runner and one Felguard runner: 8. With 2 dead: 6, then 1,675 each.
+**Supply against need.** At most 11 Infernals in any kill, 11 spots on the map. In the Slash 10 people minus one runner and one Felguard runner: 8. With 2 dead: 6, then 1,675 each.
 
 **One round with all 10 (0:12 to 0:56).** 0:12 Slash, all in it. 0:16 marks: a healer removes the tank's curse, the Chaos person runs, 6 s later the dispel, back at about 0:30. The second Slash comes at 0:30, just before the Rain, or at 0:39, just after it. The runner may miss the early one: 9 share it. 0:31 to 0:37 Rain, then heal up. About 0:50 to 1:00 the third Slash. 0:56 next marks.
+
+**The imps (1:25 to 2:45).** The raid stands as always, the imps run to the tank. About 45 s: all are hit together. Then the first one casts: everybody 10 yd straight back, 1.5 s later forward. This repeats for about 30 s. In between the marks at 1:41 and 2:22 as always. Last imp dead, next Slash taken: the tank walks 51 yd to stop 2 (7 s), the raid takes the short way over the middle and stands behind him long before the next Slash.
+
+**The Felguard (3:10 to 3:50).** He needs 85 yd to stop 2. The runner shoots first and moves behind the range group, about 23 yd or more from the boss, so healers reach them. Stuns and slows. Melee hit him when he is close. Dead before the Felhunters come at 4:50.
+
+**The last 20% (6:20 to 7:50).** All three doors. The runner takes the Felguard again. Imps and Felhunters run to the tank and are hit only by what hits the boss anyway. Felhunters are stunned on arrival (6 s). After about 22 s the 4 s cast: everybody full. Three marks, two or three Rains, four Slashes. Then he is dead.
 
 **Fail check.** One late or dead: nothing. Tank dead: the wipe, because there is no second one. A bear druid or a warrior among the melee can taunt, but no log shows that it saves a pull. Runner from the Felguard dead: another range takes him at once.
 
@@ -158,11 +174,13 @@ Slack from `node tools/umbrinoth_check.mjs` ("all fine"):
 - **1 tank and 3 healers instead of 2 and 2.** 143 of about 147 kills. Nothing forces a tank swap. The second tank plays damage or healer here.
 - **Everybody in front of him**, not melee and range behind. The Slash must be shared.
 - Third healer in the middle, because left and right are taken.
+- The guide is three messages: the second starts at the portals, the third at the tank. The fight has phases, and two messages were too short.
+- "Hunter or warlock" instead of "range" for the runner: 16 of 20 kills use one of these two.
 
 ## Mine, not from the logs
 
 - Only two stops. Many raids stop one more time in the middle of the room.
-- The order of the Infernal spots. In the logs they lie everywhere, in the first phase mostly in the north-east (20 of 24).
+- The order of the Infernal spots and the 30 yd. In the logs they lie everywhere, in the first phase mostly in the north-east (20 of 24).
 - Exact yards for healers and range: 1 to 2 yd farther out than the median, so they stand 5 yd apart.
 
 ## Where sources disagree
@@ -172,6 +190,13 @@ Slack from `node tools/umbrinoth_check.mjs` ("all fine"):
 - **Doom burst:** 3 yd (6 guides) or 5 yd (1). In 9 raids that stood like this nobody was ever hit by it.
 - **Felguard at 20%:** kill or ignore. Logs: ignore.
 - **Rain:** one guide says step out. Logs: everybody gets all 12 ticks.
+
+## First pull: what I would have told you to watch
+
+- **Do people leave the Slash when they step back from an imp?** No: 10 in it (median) during the imps.
+- **Does the tank hold 12 imps, 4 Felhunters and the boss in the last 20%?** Yes. In 17 of 26 kills nobody died in the last 20%. In the other 9 the Felguard was the most common killer (8 of 24 deaths), before the Slash (5) and the Rain (3). That is why the guide says to run from him until the end. Before the last 20%, somebody died in only 1 of 26 kills.
+- **Is the damage enough?** Be at 60% at 3:30, at 40% at 5:20, at 20% at 6:55 at the latest.
+- **Do melee lose damage in front?** No, see above.
 
 ## Not verified
 

@@ -14,8 +14,11 @@ for(const s of STOPS){const P=PL.map(p=>place(s,p)),I=INF[s.n];
  say(`stop ${s.n}: Hellfire (10 yd) to the nearest person, spare`,Math.min(...all.flatMap(i=>P.map(p=>d(i,p))))-10,5);
  say(`stop ${s.n}: Hellfire to the boss, spare`,Math.min(...all.map(i=>d(i,[s.x,s.y])))-10,5);
  const H=PL.map((p,j)=>[p[0],P[j]]).filter(x=>x[0]=='H').map(x=>x[1]);
- I.forEach((i,j)=>{const run=Math.min(...P.map(p=>d(p,i))),mx=Math.max(...P.map(p=>d(p,i))),h=Math.min(...H.map(q=>d(q,i)));console.log(`  Infernal ${s.n}.${j+1}: run ${run.toFixed(0)} to ${mx.toFixed(0)} yd, ${(mx/7+1.5).toFixed(1)} s with 1.5 s reaction, nearest healer ${h.toFixed(0)} yd`);if(mx/7+1.5>10)bad.push(`Infernal ${s.n}.${j+1} too far`)});
- for(let i=1;i<I.length;i++)if(Math.min(...I.slice(0,i).map(q=>d(q,I[i])))<11.9)bad.push('Infernals too close at stop '+s.n);
+ I.forEach((i,j)=>{const old=s.n==1?I.slice(0,j):[...INF[1],...I.slice(0,j)],mx=Math.max(...P.map(p=>d(p,i))),h=Math.min(...H.map(q=>d(q,i)));
+  // straight path of each person to the spot: does it cross an older Infernal?
+  const cut=P.filter(p=>old.some(o=>{const L=d(p,i),k=Math.max(0,Math.min(1,((o[0]-p[0])*(i[0]-p[0])+(o[1]-p[1])*(i[1]-p[1]))/L/L));return d(o,[p[0]+k*(i[0]-p[0]),p[1]+k*(i[1]-p[1])])<10})).length,gap=old.length?Math.min(...old.map(o=>d(o,i))):99,w=Math.min(i[0]-ROOM.x0,ROOM.x1-i[0],i[1]-ROOM.y0,ROOM.y1-i[1]);
+  console.log(`  Infernal ${s.n}.${j+1}: farthest run ${mx.toFixed(0)} yd = ${(mx/7+2).toFixed(1)} s with 2 s reaction, nearest healer ${h.toFixed(0)}, next Infernal ${gap.toFixed(0)}, wall ${w.toFixed(0)}, straight path through fire for ${cut}`);
+  if(mx/7+2>10)bad.push(`Infernal ${s.n}.${j+1} too far`);if(gap<13)bad.push(`Infernal ${s.n}.${j+1} too close to another`);if(cut)bad.push(`Infernal ${s.n}.${j+1} path through fire`);if(h>30)bad.push(`Infernal ${s.n}.${j+1} out of dispel range`);if(w<3)bad.push(`Infernal ${s.n}.${j+1} in the wall`)});
 }
 say('walk from stop 1 to stop 2, seconds left of 20 between Slashes',20-d([STOPS[0].x,STOPS[0].y],[STOPS[1].x,STOPS[1].y])/7,3);
 for(const k in DOORS)console.log('door',k,'to stop 1/2:',STOPS.map(s=>d([s.x,s.y],DOORS[k]).toFixed(0)).join(' / '));

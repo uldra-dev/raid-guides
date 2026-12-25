@@ -23,6 +23,7 @@ Research only: numbers, sources, reasons. What the raid reads is `khalith_guide.
 - Players run about 6 yd/s and react 2 s after the pick (median). The slow quarter needs 3.5 s or more (log).
 - Khalith never hit anyone with melee. Nobody even tried to taunt her in 37 kills, and a guide says it does not work.
 - **Arrax has no cone.** 704 of her hits came while someone else stood in front of her too. None hit two people. So turning her is fine.
+- Berserk delay: three guides say 10 s. In the logs Arrax does not hit faster in the first 8.5 s after Khalith dies, and no kill took longer. The guide says 8 s, so it holds either way.
 - Nobody died in 37 kills. The 5 "deaths" in the logs are hunters who used Feign Death. That and Vanish make Khalith pick a new target.
 
 ## What the casts show
@@ -30,7 +31,7 @@ Research only: numbers, sources, reasons. What the raid reads is `khalith_guide.
 **Who slows.** In 10 of the 17 kills with our setup, one melee does over 80% of their damage on Khalith and stays about 6 yd from her all fight. 9 of these 10 use a 70% poison slow (up 82-98% of the fight), one uses Hamstring (81%). In the other 7 kills the main slow is a hunter's (2), a warrior's who hits both spiders (2), a shaman's (1), a totem (1), or none (1).
 - The glued melee does 18-41% of all damage Khalith takes. Range splits about evenly, the other melee mostly hit Arrax.
 - 9 of the 17 kills have her at 1.6 yd/s, so the 70% slow. That is the most common plan, and the one the guide picks.
-- **Khalith almost never hunts the glued melee: 2 of 107 picks after the pull.** The first pick at the pull can hit them like anyone (1 of 17). Chance alone would give about 12. Why is a guess: probably threat. The guide has a backup if it happens.
+- **Khalith almost never hunts the glued melee: 2 of 107 picks after the pull.** The first pick at the pull can hit them like anyone (1 of 17). Chance alone would give about 12. The logs hold no threat numbers, so the reason can't be read. Damage rank does not explain it. The guide only uses the fact, and has a backup if she picks them.
 
 **The tank on Arrax gets hunted (22 cases in 26 kills).**
 
@@ -91,7 +92,7 @@ One phase from pull to kill, so one layout.
 - **Exception:** her own melee can't keep 15 yd. That is fine because she almost never picks them.
 - **Why melee can do it for free:** they hit Arrax from about 10 yd away from her middle (log). Straight across from Khalith is 14 to 20 yd.
 - **Is the 15 yd rule from the logs?** No, raids are sloppy: 39% of the melee and 47% of second tanks stand within 11 yd at the pick. They pay for it: 4 of 11 hunts that started within 8 yd ended in a web, against 4 of 162 that started at 11 yd or more. One guide (classicwowforever) says to step away before the pick.
-- **Why a circle:** she runs straight at you and is slower, so she cuts the corner and stays 6 to 8 yd from Arrax (calc). It is not for more damage: raid damage was the same (99-104%) at every distance between the spiders. It keeps her in reach of all and keeps the runner off the edge webs.
+- **Why a circle:** she runs straight at you and is slower, so she cuts the corner and stays 6 to 8 yd from Arrax (calc). It is not for more damage: raid damage was the same (99-104%) at every distance between the spiders. It keeps her near the middle and the runner off the edge webs. Range stand 25 yd out, so on the far side of Arrax she is 31-33 yd away. For those seconds they hit Arrax.
 - **From the operator's rules:** second tank at the side, one healer on each side, 3 range behind.
 - **Mine (calc):** healers 24 yd out, so the circle passes in front of them. Healer to tank 28 yd, to the farthest range 37 yd.
 

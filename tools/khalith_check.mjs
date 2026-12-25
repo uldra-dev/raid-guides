@@ -15,6 +15,7 @@ const far=['RL','RM','RR','HL','HR'],mid=['Tank','Tank2','Melee1','Melee2'];
 // everybody keeps "keep" yd from her at the pick (guide: 15; 18 with a 50% slow)
 for(const[v,kxs,keeps]of[[1.6,[4,7,10],[0,12,15]],[2.7,[4,8,12],[0,15,18]]])for(const keep of keeps)for(const late of[1,2]){console.log(`speed ${v}, ${keep||'any'} yd from her at the pick, reacts after ${late} s`);console.log('  range+healers:',worst(far,v,late,kxs,0,keep));console.log('  tanks+melee:  ',worst(mid,v,late,kxs,0,keep||8))}
 const k=Object.keys(P);for(const h of['HL','HR'])console.log(h,k.filter(x=>x!=h).map(x=>x+' '+d(P[h],P[x]).toFixed(0)).join(', '));
+for(const kx of[6,8])console.log('range to Khalith when she is',kx,'yd out on the far side:',d(P.RM,pol(kx,0)).toFixed(0),'yd (over 30: hit Arrax)');
 console.log('range apart',d(P.RL,P.RM).toFixed(1),'| healer to range',d(P.HL,P.RL).toFixed(1));
 // on the other side of Arrax from her: gap at the pick
 for(const kx of[4,7,10])console.log('she is',kx,'yd from Arrax. You at 10 yd, straight across:',10+kx,'| a quarter circle away:',Math.hypot(10,kx).toFixed(1),'| 135 degrees:',Math.hypot(10+kx*.707,kx*.707).toFixed(1));

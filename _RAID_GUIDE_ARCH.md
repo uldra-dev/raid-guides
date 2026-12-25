@@ -46,7 +46,7 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
    **Map the phases.** One timeline from pull to kill. A phase that changes the fight gets its own positions and its own picture.
    **How long does the fight last now?** Compare kill times today with release week, and check nerf dates. A mechanic that comes after the kill gets one line, not a plan. Use only kills after the last nerf.
    **Test every pattern on fresh kills.** Find it in about 10, then check it on 5 or more kills you have not looked at. Tangleclaw: 32 of 38 totems and 33 of 33 bolts held.
-   **Test the reason, not only the pattern.** Compare raid damage with and without the trick. (Khalith: "keep the spiders together for more damage" was false.)
+   **Test the reason, not only the pattern.** Compare raid damage with and without the trick, and split it by the classes that gain from it. An average over all raids hides a gain only some have. (Khalith: no gain from keeping the spiders together over 37 kills, but raids with and without a cleaving warrior were mixed.)
    **Random target: count who never gets picked.** (Khalith: her own melee, 2 of 107 picks.)
 3. **Frames.** The first one is always "kill it before the mechanic matters". Write at least 3 different ways to handle the fight before optimizing one. Always include "ignore the mechanic and heal it" and "move with the boss".
 4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd. Check it at the moment a mechanic starts, with a 2 sec reaction, not only once people are in place.

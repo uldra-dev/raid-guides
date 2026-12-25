@@ -17,6 +17,10 @@ Goal: one boss guide per session, made without the operator. The done gate decid
 - A session that reaches 200k tokens saves its state to files and finishes in a fresh one.
 - **Raid feedback** (operator 2026-12-25): the operator raids with a guide and sends the Warcraft Logs link. It goes to a fresh session for that boss, which reads the log first. What worked becomes (game) in the research file. What failed gets fixed in the guide and the map.
 
+## Git (operator 2026-12-25)
+- Public repo: github.com/uldra-dev/raid-guides. Push after every commit. Everything here is public: no player names, no secrets.
+- Untested guides may be on GitHub, marked "not tested in game". Discord (`discord/published.txt`) waits for the operator's raid logs.
+
 ## Run
 - `tools/wcl_replay.js`: paste into the built-in browser on a Warcraft Logs page. Set the encounter id at the top.
 - `tools/wcl_analyze.js`: paste after it. Spawn corners and real splash distance. Match spawns by npc id, not by name: some logs are not in English.

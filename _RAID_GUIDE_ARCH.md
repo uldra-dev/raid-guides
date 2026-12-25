@@ -67,7 +67,7 @@ Stop rule: two operator corrections on the same layout = the frame is wrong. Go 
 
 ## OUTPUT CONTRACT
 - **Two files per boss (op 2026-12-24).** `<boss>_guide.md` is the presentation: what to do, plus a short reason where people need one. It never shows the work: no sources, no sample sizes, no rejected ideas. `<boss>.md` is the research: numbers, sources, reasons, what is not verified.
-- The guide file is raw Discord markdown, ready to paste, under 2,000 characters.
+- The guide file is raw Discord markdown, ready to paste. Over 2,000 characters: two messages, the second starts at `## TANKS`. Never cut content to fit (op 2026-12-24).
 - Order: Everyone → main mechanic → Tanks → Melee → Range → Healers. A fight with phases gets one block per phase.
 - The one thing that matters about a mechanic is visible in bold. Detail sits in `||spoilers||`, tags after the bullet dash.
 - Say why when people usually ignore the rule. Keep the operator's voice.

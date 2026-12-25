@@ -36,5 +36,5 @@ Goal: one boss guide per session, made without the operator. The operator judges
 - Well of Sorrow: made without the operator 2026-12-24. The operator does not know the fight and takes it "with a grain of salt": usable, not approved. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/Well of Sorrow/handover.md`.
 - The raid has 9 bosses (Warcraft Logs zone 3003). The last four are locked: Del'lynar Songwood (3487), Ravus and Darlissa (3485), Sonya Darkhallow (3490), and the secret boss Umbrinoth (3488).
 - Del'lynar Songwood: made without the operator 2026-12-24. Waiting for the operator's judgement. Not tested in game.
-- Ravus and Darlissa: last review running. Sonya Darkhallow and Umbrinoth: in progress side by side since 2026-12-24. Two at a time on the logs, because all sessions read Warcraft Logs over one connection.
+- Ravus and Darlissa: last review running. Sonya Darkhallow and Umbrinoth: proposed as session cards 2026-12-24, not started until the operator clicks or says go. Two at a time on the logs, because all sessions read Warcraft Logs over one connection.
 - The speed ranking (page 1-20) shows kill date and raid setup per row. The progress ranking shows release-week kill times. Neither needs a login.

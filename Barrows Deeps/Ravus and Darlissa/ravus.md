@@ -6,7 +6,7 @@ Research only: numbers, sources, reasons. What the raid reads is `ravus_guide.md
 
 ## Facts
 
-(log) = 49 kills on Warcraft Logs, read 2026-12-24, killed 2026-12-17 to 12-24, 79 to 286 s long, plus 12 wipes. 46 of the 49 kills have exactly our setup (2 tanks, 2 healers, 3 melee, 3 range). The other 3 are the fastest kills of all (1 tank). The top 1,000 holds 377 kills with our setup after the nerf. 29 kills were used to find the patterns, 20 fresh ones to test them. 12 of the fresh ones are ordinary raids (2:31 to 4:46). The timers, damage numbers and the pool radius come from the first 45.
+(log) = 49 kills on Warcraft Logs, read 2026-12-24, killed 2026-12-17 to 12-24, 79 to 286 s long, plus 12 wipes. 46 of the 49 kills have exactly our setup (2 tanks, 2 healers, 3 melee, 3 range). The other 3 are the fastest kills of all (1 tank). The top 1,000 holds 377 kills with our setup after the nerf. 29 kills were used to find the patterns, 20 fresh ones to test them. 12 of the fresh ones are ordinary raids (2:31 to 4:46, from a list that runs to 4:48). The timers, damage numbers and the pool radius come from the first 45.
 
 | Ability | Reach | Damage | Timer | Forces | Source |
 |---|---|---|---|---|---|
@@ -44,7 +44,7 @@ Research only: numbers, sources, reasons. What the raid reads is `ravus_guide.md
 ## Who gets charmed, and who survives
 
 - 313 of 327 charms took one of the 3 non-tanks farthest from the charming boss (160 of 166 in 29 kills, then 153 of 161 in 20 fresh kills).
-- The distance at the start decides (charms cut off by the end of the fight are left out, so 293 of 328):
+- The distance at the start decides (charms cut off by the end of the fight are left out, so 293 of all 328, one of them a tank):
 
 | Yards to the charming boss | Kills used to find it | Fresh kills |
 |---|---|---|
@@ -72,7 +72,7 @@ Research only: numbers, sources, reasons. What the raid reads is `ravus_guide.md
 
 ## Patterns, and the test on fresh kills
 
-| Pattern | Found in (29 kills) | Fresh (16 kills) |
+| Pattern | Found in (29 kills) | Fresh (timers 16 kills, the rest 20) |
 |---|---|---|
 | Marks at 0:16 + 30.4 s steps (±1.5) | medians 15.7, 46.2, 76.6, 107.0, 137.2 | 15.7, 46.1, 76.5, 107.2, 137.5, 167.9 |
 | Charms at 0:25 + 40.2 s steps (±1.5) | 25.4, 65.7, 105.9 | 25.4, 65.6, 106.0, 146.2, 186.1 |
@@ -96,7 +96,7 @@ One phase from pull to kill, so one layout. The time to be careful is 1:46: char
 | Way to handle it | Slack | Fails how | Verdict |
 |---|---|---|---|
 | Kill them before the first charm | - | charm at 0:25, fastest kill 1:19 | impossible |
-| Stack them, heal it, cleave | charms start at 20-30 yd | 1 of 8 charmed players dies, tanks take 35% more, raid 63% more | rejected |
+| Stack them, heal it, cleave | charms start at 20-30 yd | 1 of 7 charmed players dies, tanks take 35% more, raid 63% more | rejected |
 | Apart, whole raid on one boss, someone runs out as bait before each charm | small | one late bait and a healer is taken from 30 yd | most common, not picked: 3 people must be on time |
 | Move with the bosses | - | the distance changes with every step | rejected |
 | **Apart, melee at Ravus, range at Darlissa** | 4 yd or more to the 40 yd line | someone is out of place: one risky charm | **picked** |
@@ -109,9 +109,9 @@ Slack from `node tools/ravus_check.mjs`. It tests the start, both bosses moved o
 - Running out: 14 to 26 yd to the first pool of the group. There are 6 s, and people start after 1.5 s (median), so about 27 yd at 6 yd/s. In the logs they run 24 yd and the burst is 26 yd sideways from the line between the bosses (medians).
 - A marked range stays 41 yd or more from Ravus, a marked melee 45 from Darlissa. That matters at 0:22, when the charm comes 3 s after the burst.
 
-**Count of pools.** Two per mark. A 2:20 kill makes 10, a 3:00 kill 12. About 2 of them lie at a boss (1 in 5 marks hits a tank). That leaves about 3 for the melee group, 2 for the range group, 1 for the door healer, 2 for the far side in a 2:20 kill. A third pool of a group does not fit within 27 yd without crossing an old one. Then it goes on top of the edge of an old pool, or the person takes one or two ticks (813 each).
+**Count of pools.** Two per mark. A 2:20 kill makes 10, a 3:00 kill 12. About 2 of them lie at a boss (1 in 5 marks hits a tank). That leaves about 3 for the melee group, 2 for the range group, 1 for the door healer, 2 for the far side in a 2:20 kill. Melee and door-side range have room for two pools each without touching an old one. The second pool of the door healer and of the far side, and the third of any group, goes through the edge of an old pool (10 to 25 yd) or on top of it. That costs one to four ticks of 813, so better drop it at the near edge than run through.
 
-**Fail check.** Someone charmed is ignored: that person dies. A mark is not carried out: 1,823 on people within 10 yd and a pool in the group. Somebody died: the next farthest is a healer at 31 yd. Range dead: a healer steps to Darlissa before the charm. Melee dead: a healer steps to Ravus. The guide has this. A tank is dead: both bosses go to the other tank, Love Crazed starts, call a wipe.
+**Fail check.** Someone charmed is ignored: that person dies. A mark is not carried out: 1,823 on people within 10 yd and a pool in the group. Somebody died: the next farthest is a healer at 31 yd. Range dead: the far healer steps to Darlissa before the charm. Melee dead: the far healer steps to Ravus. The door-side healer stays in the middle and still reaches both tanks at 36 yd. The guide has this. A tank is dead: both bosses go to the other tank, Love Crazed starts, call a wipe.
 
 **The pull (30 kills with the bosses apart).** They start about 22 yd apart near the far wall, Ravus on the left seen from the door. They are 40 yd apart after 5 s (median, slowest tenth 9 s). The tanks stand on the wall side of their boss in 74 of 119 checks, on the room side in 27.
 

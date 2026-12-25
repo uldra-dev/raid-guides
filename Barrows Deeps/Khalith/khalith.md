@@ -2,54 +2,77 @@
 
 Research only: numbers, sources, reasons. What the raid reads is `khalith_guide.md` with `khalith_map.png`.
 
-**Last nerf: 2026-12-16** (live 12-17). Source: Blizzard forum hotfix thread 2403040, post 27, and Warcraft Tavern. Both spiders -10% health, Khalith slower, Arrax melee -30%, Pierce -30%, Blight -15% and its poison -25%. Searches found no later change to this boss. The 12-17 hotfix only fixed raid bugs. A post for 12-18 could not be opened.
+**Last nerf: 2026-12-16** (live 12-17). Source: Blizzard forum thread 2403040, post 27. Both spiders -10% health, Khalith slower, Arrax melee -30%, Pierce -30%, Blight -15%, its poison -25%. The posts for 12-17 and 12-18 (posts 28 and 29, the last ones) do not touch this boss. The logs agree: health of both spiders and the poison tick are the same in all 37 kills from 12-18 to 12-24.
 
 ## Facts
 
-(log) = 17 kills on Warcraft Logs, read 2026-12-24, 98 to 146 sec long, killed 2026-12-18 to 12-24. The first 10 were used to find the patterns. The last 7 were fresh kills, used only to test them. 6 of the 17 have 2 tanks.
+(log) = 37 kills on Warcraft Logs, read 2026-12-24, 98 to 146 sec long, killed 2026-12-18 to 12-24. 26 have two tanks. 17 have exactly our setup (2 tanks, 2 healers, 3 melee, 3 range): every such kill in the top 1,000 after the nerf. (spell) = Wowhead spell data.
 
 | Ability | Reach | Damage | Timer | Forces | Source |
 |---|---|---|---|---|---|
-| Fixate (Khalith) | 1 random player, tanks and healers too | none | 0:01, then every 21 s | run | log |
-| Coiled Gallows (Khalith) | starts when she is within about 8 yd of her target | none, player is webbed | 4 s cast; new Fixate about 2 s later | keep away, break the web | log, guide |
-| Ruinous Blight (Arrax) | whole raid | 1,730 before resists, then 237 every 3 s for 15 s | 0:21, then every 25.7 s | heal, cure poison | log |
-| Dreadful Pierce (Arrax) | current target only | median 2,382, max 4,275 | 0:13, then every 12-18 s, median 15-16; 2 s cast | tank defensive | log |
-| Arrax melee | tank | median 812, max 2,192 | constant | tank healing | log |
-| Berserk | the spider that lives | Arrax +150% attack speed, Khalith +500% | when the other dies | kill both together | guide |
-| Webs at the room edge | outside about 33 yd | none | always there | stay inside | guide, log map |
+| Fixate (Khalith) | 1 player, any role, never the same twice in a row | none | 0:01, then every 21 s | run | log |
+| Paralyzing Venom, then Coiled Gallows (Khalith) | 8 yd from her target | none: 10 s stun, then a web | at once when she is that close; web cast 4 s; new Fixate 2 s later | stay away, break the web | spell, log |
+| Ruinous Blight (Arrax) | whole raid | 1,730 before resists, then 263 every 3 s for 15 s | 0:21, then every 25.7 s | heal, cure poison | log |
+| Dreadful Pierce (Arrax) | current target only | median 2,382, max 4,275 | 0:13, then every 12-18 s, median 15-16; 2 s cast | defensive | log |
+| Arrax melee | current target only | median 812, max 2,192 | constant | tank healing | log |
+| Berserk | the spider that lives | Arrax +150% attack speed, Khalith +500% | about 10 s after the first one dies | kill both together | guides |
+| Binding Webs | edge of the room | none, 30% slow | always | stay inside | spell, guide, map |
 
 - Health: Khalith 308,642. Arrax 462,964 (log).
-- Khalith never hit anyone with melee in 17 kills. Her only danger is the web.
-- Speed: 5.2 yd/s with no slow, 2.7 with Hamstring (50%), 1.6 with Crippling Poison (70%). Runners really do about 6 yd/s (log).
-- Player health: median 6,208. After a Blight hit the lowest player was at 24%.
-- **Nobody died in 17 kills.** The log shows 3 deaths, all hunters who used Feign Death: they acted again later. Feign Death also makes Khalith pick a new target at once.
+- Khalith's speed: 5.2 yd/s with no slow, 2.7 with a 50% slow, 1.6 with a 70% slow (log).
+- Players run about 6 yd/s and react 2 s after the pick (median). The slow quarter needs 3.5 s or more (log).
+- Khalith never hit anyone with melee. Nobody even tried to taunt her in 37 kills, and a guide says it does not work.
+- **Arrax has no cone.** 704 of her hits came while someone else stood in front of her too. None hit two people. So turning her is fine.
+- Nobody died in 37 kills. The 5 "deaths" in the logs are hunters who used Feign Death. That and Vanish make Khalith pick a new target.
+
+## What the casts show
+
+**Who slows.** In 10 of the 17 kills with our setup, one melee does over 80% of their damage on Khalith and stays about 6 yd from her all fight. 9 of these 10 use a 70% poison slow (up 82-98% of the fight), one uses Hamstring (81%). In the other 7 kills the main slow is a hunter's (2), a warrior's who hits both spiders (2), a shaman's (1), a totem (1), or none (1).
+- The glued melee does 18-41% of all damage Khalith takes. Range splits about evenly, the other melee mostly hit Arrax.
+- 9 of the 17 kills have her at 1.6 yd/s, so the 70% slow. That is the most common plan, and the one the guide picks.
+- **Khalith almost never hunts the glued melee: 2 of 107 picks after the pull.** The first pick at the pull can hit them like anyone (1 of 17). Chance alone would give about 12. Why is a guess: probably threat. The guide has a backup if it happens.
+
+**The tank on Arrax gets hunted (22 cases in 26 kills).**
+
+| | Cases | Raid damage in those 20 s, against the kill's own average | Damage the hunted tank takes per second | Arrax moves |
+|---|---|---|---|---|
+| Other tank takes Arrax, median 5 s after the pick | 14 | 95% (11 usable) | 185 | 1 yd |
+| Tank keeps her and drags her along | 8 | 106% (5 usable) | 642 | 31 yd |
+
+- Picked: the swap. It is what most two-tank raids do. It costs about 2 s of raid damage per case. Arrax and the raid stay in place.
+- With one tank, dragging works too.
+
+**Webs: 14 in 259 hunts.** About half hit someone who was next to her when she picked them. The rest hit people who started far away; in 4 of 6 measured cases they had hardly moved. A web takes 8 to 28 s to break. Melee and range break it.
+
+**Who cures Blight:** healers 61%, paladin tanks 23%, melee 15%.
+
+**Pierce:** tanks press a short shield skill for it. Big defensives are rare (5 Shield Walls in 321 Pierces).
 
 ## Patterns, and the test on fresh kills
 
-| Pattern | First 10 kills | 7 fresh kills |
+| Pattern | Found in | Fresh kills |
 |---|---|---|
 | Next Fixate 21 s after the last (±1) | 51 of 56 | 39 of 43 |
 | Blight on 0:21 + 25.7 s steps (±2) | 45 of 45 | 34 of 34 |
-| Runner under 20 yd from Arrax: Khalith within 12 yd of Arrax | 13 of 17 | 7 of 10 |
-| Runner 20-26 yd out: same | 8 of 10 | 8 of 13 |
-| Runner over 32 yd out: same | 2 of 10 | 1 of 8 |
-| Second spider dead within 9 s of the first | 10 of 10 | 7 of 7 |
+| Never the same target twice in a row | 137 of 137 | 85 of 85 |
+| Glued melee is not hunted | 69 of 70 | 36 of 37 |
+| One melee glued to Khalith, our setup | 7 of 11 | 3 of 6 |
+| Hunted tank: the other tank takes Arrax | 6 of 12 cases | 8 of 10 cases |
+| Second spider dead within 9 s of the first | 23 of 23 | 13 of 13 (one kill logged no death) |
 
-- Fixate comes early only after a web or a Feign Death.
-- Webs: 8 started in 116 Fixates, 6 finished. Each started with Khalith 4 to 8 yd from her target. 3 of the 8 started at once, because she picked someone standing next to her.
-- Khalith died first in 11 of 17 kills, Arrax in 6. Both work.
-- Slow: one melee slow covers over 75% of the fight in 10 of 17 kills.
+Fixate comes early only after a web, a Feign Death or a Vanish.
 
 ## Per role
 
-| Mechanic | Tank | Second tank | Melee | Range | Healers |
-|---|---|---|---|---|---|
-| Fixate | run the circle | taunt Arrax | run out, then circle | run the circle | run the circle, heal while running |
-| Web | - | hit it | hit it | hit it | - |
-| Slow | - | - | one keeps it up | help | - |
-| Blight | - | - | cure if you can | cure if you can | heal, then cure |
-| Pierce | defensive | defensive if he holds her | - | - | tank first |
-| Both die together | - | - | hit both | hit the one with more health % | - |
+| Mechanic | Tank | Second tank | Khalith's melee | Other melee | Range | Healers |
+|---|---|---|---|---|---|---|
+| Slow | - | - | always | backup | help | - |
+| Before each pick | 15 yd from her | 15 yd from her | - | 15 yd from her | already there | already there |
+| Hunted | run | run | run, someone else slows | run | run | run, heal while running |
+| Arrax tank hunted | run | take Arrax | - | - | - | watch the new tank |
+| Web | - | help | - | break it | break it | - |
+| Blight | cure if you can | cure if you can | - | cure if you can | - | heal, then cure |
+| Pierce | defensive | - | - | - | - | tank first |
 
 One phase from pull to kill, so one layout.
 
@@ -57,22 +80,26 @@ One phase from pull to kill, so one layout.
 
 | Way to handle it | Slack | Walking | Fails how | Verdict |
 |---|---|---|---|---|
-| Kill them before the first Fixate | - | - | she picks someone at 0:01 | impossible |
-| Stand still, let her web people | none | none | about 8-17 s without that player, every time | rejected |
-| Run far away from her | large | a lot | she leaves Arrax, nobody hits both | rejected |
-| Tank drags Arrax after the runner | - | everyone | whole raid moves; range loses casts | only one-tank raids, when the tank is picked |
-| **Runner circles Arrax at 20 yd** | 5 yd (log median), 1.4 in the worst start (calc) | only the runner | she webs one person, the raid breaks it | **picked** |
+| Kill them before the first hunt | - | - | she picks someone at 0:01 | impossible |
+| Stand still, let her web people | none | none | about 10-28 s without that player, every time | rejected |
+| Run far away from her | large | a lot | you end up in the edge webs, range can't reach her | rejected |
+| Tank drags Arrax along | - | whole raid | more damage on the hunted tank | only with one tank |
+| First version: circle at 20 yd, no rule for the pick | 1.4 yd | runner | she is next to you when she picks you | dropped |
+| **15 yd away at the pick, away first, then circle at 20 yd** | 3 yd or more | runner, melee step around Arrax | one web, the raid breaks it | **picked** |
 
-- **Why a circle:** she always runs straight at you and is slower. So she cuts the corner and stays near the middle. With a 50% slow she sits about 9 yd from Arrax (calc). Logs: 10 to 11 yd.
-- **Slack:** in the logs she comes no closer than 13-14 yd (median), so 5 yd to spare. Once you are on the circle, 17 or 23 yd works as well as 20 (calc: 7 yd or more to spare). The tight moment is the start: if she stands right between you and Arrax and you react after 1.5 s, she gets to 9.4 yd. That is only 1.4 yd to spare, under the 3 yd rule. No circle size fixes it, and a mistake there costs one web, not a wipe.
-- **From the logs:** melee behind Arrax, healers 22 yd out, range 26 yd out (medians). Arrax stays in the middle of the clear floor.
+- **Slack (calc, `node tools/khalith_check.mjs`):** she stuns at 8 yd, so 3 yd of slack means never closer than 11. With a 70% slow and 15 yd at the pick she gets no closer than 11.2 yd, for every place she can stand and a reaction of 1 or 2 s. With a 50% slow it takes 18 yd at the pick and a 23 yd circle: 11.4 yd. That is the "+3 yards" in the guide. Someone who reacts after 3.5 s has less: that costs one web.
+- **Exception:** her own melee can't keep 15 yd. That is fine because she almost never picks them.
+- **Why melee can do it for free:** they hit Arrax from about 10 yd away from her middle (log). Straight across from Khalith is 14 to 20 yd.
+- **Is the 15 yd rule from the logs?** No, raids are sloppy: 39% of the melee and 47% of second tanks stand within 11 yd at the pick. They pay for it: 4 of 11 hunts that started within 8 yd ended in a web, against 4 of 162 that started at 11 yd or more. One guide (classicwowforever) says to step away before the pick.
+- **Why a circle:** she runs straight at you and is slower, so she cuts the corner and stays 6 to 8 yd from Arrax (calc). It is not for more damage: raid damage was the same (99-104%) at every distance between the spiders. It keeps her in reach of all and keeps the runner off the edge webs.
 - **From the operator's rules:** second tank at the side, one healer on each side, 3 range behind.
-- **Mine (calc):** range at 25 yd, so the 20 yd circle passes in front of them. Healer to tank 26 yd, healer to the farthest range 35 yd.
-- `node tools/khalith_check.mjs` shows all distances.
+- **Mine (calc):** healers 24 yd out, so the circle passes in front of them. Healer to tank 28 yd, to the farthest range 37 yd.
 
 ### Where sources disagree
-- **Tank picked.** Guides say one tank, no swap. In one-tank raids the tank runs and drags Arrax along, and it works. We have two tanks, so the other one taunts. Only 1 of the 6 two-tank kills did this clearly (twice, 8-9 s after the pick). Taunt does work on Arrax (log).
-- **Which spider first.** Method: Arrax first or both together. Tavern: both together. The logs show both orders.
+- **Tank hunted.** One guide (umbralmarket) says the tank walks Arrax around. Two-tank raids in the logs mostly swap.
+- **Slow.** Guides name Hamstring (50%) most. In our setup the 70% poison slow is more common (log).
+- **Which spider first.** Guides: Arrax first, or both together. Logs: both orders, always within 9 s.
+- **Web cast time.** Spell data 3 s, guides and logs 4 s.
 
 ## Fight length
 
@@ -81,14 +108,9 @@ One phase from pull to kill, so one layout.
 | First 100 guild kills, 2026-12-09/10 | median 4:03, half between 3:38 and 4:35 |
 | Top 1,000 kills now | 1:38 to 2:26 |
 
-Setup of 250 sampled top kills: 238 use one tank, 12 use two.
+A slower raid sees the same thing for longer. There is no second phase.
 
 ## Not verified
 - Nobody has tested this layout in game.
-- The instant taunt when the tank is picked is a plan, see above.
-- How much the edge webs slow. Two guides say they slow. Runners more than 40 yd out moved at about 4 yd/s instead of 6 (log), which fits.
-- Slower raids: the timers should just repeat. No kill longer than 2:26 was read.
-- The berserk numbers come from one guide and the wiki, not from the logs.
-- The map picture is a browser view of the public Warcraft Logs map (`log_map.jpg`).
 
-Guides read: Method, Warcraft Tavern, Timesaver, warcraft.wiki.gg. Mobalytics and Conquest Capped blocked the reader.
+Guides read: Method, Warcraft Tavern, Timesaver, warcraft.wiki.gg, classicwowforever, umbralmarket, swingtimer, Wowhead spell pages. Icy Veins, Mobalytics and Conquest Capped blocked the reader. The map picture is a browser view of the public Warcraft Logs map (`log_map.jpg`).

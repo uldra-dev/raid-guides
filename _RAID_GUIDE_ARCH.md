@@ -29,7 +29,7 @@ Preference: game > log > db > sim > guide. (calc) is never better than its weake
 6. **Standing still is the default for ranged dps.** Extra walking has to beat the damage it costs per second. (sim)
 7. **Unknown number → formula plus a test.** Never a confident timing built on a guess.
 8. **An unscaled map gives directions, not yards.** Get the scale from the Warcraft Logs map bounds (step 0). No scale: rerun the layout at ±15%.
-9. **Clearance.** Standing zones keep 5 yd from rocks and line-of-sight blockers. Boss stops keep 6 yd from walls, so melee fit behind him. (op, calc)
+9. **Clearance.** Standing zones keep 5 yd from rocks and line-of-sight blockers. Boss stops keep 6 yd from walls, so melee fit behind him. (op, calc) The tank spot must be on floor that players used in the logs: check it at every boss stop. (Amethrax: 3 of 7 tank spots were off the floor, and the distance checks did not see it.)
 10. **Operator facts override research.** If a source contradicts one, say so once, then use the operator's.
 
 ## PROCESS (in order)
@@ -40,8 +40,10 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
 2. **Logs.** Fast kills (rankings page 1) and slower ones (page 15-20). The ranking holds only the top 1,000, so none of them is a normal raid. Measure timers, boss stops, distance to boss, distance to the nearest person, who gets hit by what. Before proposing any trick, not after.
    **Start from rank 1 (op 2026-12-24).** Copy where the top kills stand, then change only what breaks a constraint above. Name each change.
    **Read every kill with our exact setup first.** That is 2-2-3-3 in the ranking rows. Khalith had 17 in the top 1,000, and they showed a plan the one-tank kills hid.
+   **Read ordinary raids too.** Filter the ranking to a small server or region (`rank(page, server, region)` in `tools/sorrow_logs.js`): it lists slow kills with our setup. Fast raids skip mechanics that slower raids must do. (Well of Sorrow: in fast raids almost only tanks washed, in ordinary raids everybody.)
+   **Read the wipes.** The same reports hold the failed pulls. The first 4 deaths show what the guide must make bold.
    **Read the casts per player (op 2026-12-24).** The abilities people use give the strategy away: who slows, who taunts and when, who cures, who uses a defensive or a speed boost. Positions alone miss this.
-   **Raid damage: check resistances (op 2026-12-24).** When the whole raid takes heavy magic or poison damage, name the resistance potion and the raid buffs that lower it. Look for them in the kills' casts and buffs. (Khalith: the operator had to add this.)
+   **Raid damage: check resistances (op 2026-12-24).** When the whole raid takes heavy magic or poison damage, name the resistance potion and the raid buffs that lower it. Look for them in the kills' casts and buffs. (Khalith: the operator had to add this.) Compare players with and without the buff before the guide promises that it helps. (Amethrax: Mark of the Wild made no visible difference.)
    **Split per role.** For each mechanic: what does the tank, healer, melee and range have to do about it? Empty is an answer.
    **Map the phases.** One timeline from pull to kill. A phase that changes the fight gets its own positions and its own picture.
    **How long does the fight last now?** Compare kill times today with release week, and check nerf dates. A mechanic that comes after the kill gets one line, not a plan. Use only kills after the last nerf.
@@ -52,6 +54,7 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
 4. **Slack check.** Score each frame on slack first, walking second. Drop everything under 3 yd. Check it at the moment a mechanic starts, with a 2 sec reaction, not only once people are in place.
    Pick the frame yourself. The rejected ones go in the boss file with slack and failure.
 5. **Fail check.** One person is late, one stands wrong, one is dead. Does it wipe or just cost healing?
+   **Count shared resources.** If a mechanic gives a limited number of cures, soaks or puddles, calculate supply against need for the whole fight, also with one wasted each time. (Well of Sorrow: 3 puddles every 40 sec.)
 6. **Write.** Output contract below. The boss file is part of the output: save it, then check that it exists. (Chillhowl was called done, but `chillhowl.md` never existed.)
 7. **Done gate (op 2026-12-24).** List what is not proven. Anything logs, guides or a calculation can still settle is unfinished work: send subagents to find it, then fix the guide. A layout that breaks a core constraint is not done either. Only "not tested in game" may be left when the operator sees it. (Khalith was handed over with a taunt plan seen in 1 kill and 1.4 yd of slack.)
 
@@ -119,4 +122,4 @@ Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillho
 - **Real range is longer than the tooltip.** Ranged minimum is 8 yd on the tooltip, 10.5 measured (game, RangeProbe). `[pending]` whether max range gets the same +2.5, and how much a boss-sized hitbox adds.
 
 ## NOT PROVEN YET
-Three bosses went through the process, Chillhowl with the operator, Tangleclaw and Khalith without. No layout is tested in game yet.
+Five bosses went through the process, Chillhowl with the operator, the other four without. No layout is tested in game yet.

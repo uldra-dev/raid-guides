@@ -21,6 +21,9 @@ Goal: one boss guide per session, made without the operator. The operator judges
 - `node tools/draw_chillhowl.mjs out.html` or `draw_tangleclaw.mjs`, then a headless Edge screenshot at 1740x900.
 - `tools/khalith_logs.js`: paste after the two `wcl_` tools. `rank()` lists kills with date, setup and time. `load()` reads one kill. Encounter id 3489 is fixed in the code.
 - `node tools/draw_khalith.mjs out.html` and `node tools/khalith_check.mjs`: Khalith's map and layout check.
+- `tools/khalith_cleave.js`: paste after `khalith_logs.js`. Damage of a cleaver with the spiders close and apart.
+- `tools/amethrax_logs.js`: paste after the two `wcl_` tools. Lists kills, reads timers, punches and stops. Map and check: `node tools/draw_amethrax.mjs out.html`, `node tools/amethrax_check.mjs` (positions in `tools/amethrax_layout.mjs`).
+- `tools/sorrow_logs.js`: paste after the two `wcl_` tools. Kills by server, stacks, washes, adds, first deaths, wipes. The saved file passed a syntax check only. Map and check: `node tools/draw_sorrow.mjs out.html`, `node tools/sorrow_check.mjs`.
 - Room picture: `assets.rpglogs.com/img/warcraft/maps/<mapID>-map.png`, 600x400. The replay `maps` entry gives the mapID and the bounds, so also the scale.
 - Python is not installed here. Use Node.
 
@@ -28,5 +31,6 @@ Goal: one boss guide per session, made without the operator. The operator judges
 - Chillhowl: approved by the operator 2026-12-24. Not tested in game.
 - Elder Tangleclaw: made without the operator, approved by the operator 2026-12-24. Not tested in game.
 - Khalith the Dreadspinner: made without the operator, rebuilt from the casts in 37 kills 2026-12-24. Approved by the operator 2026-12-24. Not tested in game. Corrections go to a fresh session (the first one is over 300k tokens).
-- Well of Sorrow (3483) and Amethrax (3484): in progress side by side since 2026-12-24.
+- Well of Sorrow: made without the operator 2026-12-24. Waiting for the operator's judgement. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/Well of Sorrow/handover.md`.
+- Amethrax: made without the operator 2026-12-24. Waiting for the operator's judgement. Not tested in game.
 - The speed ranking (page 1-20) shows kill date and raid setup per row. The progress ranking shows release-week kill times. Neither needs a login.

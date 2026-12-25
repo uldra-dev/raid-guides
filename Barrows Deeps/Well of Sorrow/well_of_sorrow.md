@@ -12,8 +12,8 @@ Research only: numbers, sources, reasons. What the raid reads is `well_of_sorrow
 |---|---|---|---|---|---|
 | Power Overwhelming, "stacks" (1293537) | 3 random people without stacks, any role. Hits everybody within 8 yd of them | 28 per stack, every 3 s. +1 stack every 3 s, no limit seen (63 the highest) | 0:14, then every 30.3 s | spread, wash off | log |
 | the same, good side | the carrier | +3% haste per stack, spells cost no mana | - | don't wash too early | spell |
-| Summon Tears (1293400) | 3 adds, 10 yd from the boss middle, 9,999 health each, melee only | up to 1,894 a hit | 0:30, then every 40.1 s | second tank, kill them | log |
-| Green puddle, Fel Drenched (1311670) | about 5 yd, where a Tear died | none: removes all stacks of 1 person | works 2.0 s after the death, stays 100 s or more | walk in | log, guides |
+| Summon Tears (1293400) | 3 adds, about 11 yd from the boss middle, 235 of 283 first seen on the raid side, up to 20 yd apart, 9,999 health each, melee only | up to 1,894 a hit | 0:30, then every 40.1 s | second tank, kill them | log |
+| Green puddle, Fel Drenched (1311670) | 5 yd around the place where a Tear died (nobody came closer than 5.4 yd without being washed) | none: removes all stacks of 1 person | works 2.0 s after the death, stays 100 s or more | walk in | log, guides |
 | Merciless Flood (1293569) | whole raid | about 1,400, max 1,705, 2 s cast | first 0:22-0:28, then every 28 s (23-32) | heal first | log |
 | Hydraulic Press (1293599) | the boss's target | 3,014-3,349, max 3,979 | first 0:15-0:20, then every 18 s (15-24) | tank healing | log |
 | Boss melee | the boss's target | max 2,194 | constant | tank healing | log |
@@ -60,7 +60,7 @@ Part of this is cooldowns and Execute at the end of the fight, so the real effec
 **Frost resistance helps.** Stacks, Flood, Press and Swell are all frost.
 - Kills with Frost Resistance Aura or Totem took 88.9 to 95.0% of the full stack and Flood damage (7 kills). Without: 95% (median, 24 or more kills, most with Gift of the Wild).
 - Frost Resistance Aura (paladin) and Totem (shaman): +60. Mark or Gift of the Wild: +27. Magic Resistance Potion: +50, all schools, 3 min. Greater Frost Protection Potion: absorbs 1,950-3,250 frost, 2 min (Wowhead item and spell pages).
-- Potions share one cooldown with damage potions. Not found for Forever: whether the +50 potion stacks with the aura. In Classic it did not, by player posts. So the guide names the aura and Mark, not the potion.
+- Potions share one cooldown with damage potions. Not found for Forever: whether the +50 potion stacks with the aura. In Classic it did not, by player posts. So the guide names the potion only for raids without the aura or totem.
 
 ## Patterns, and the test on fresh kills
 
@@ -115,13 +115,14 @@ One phase from pull to kill, so one layout. The burn from 25% keeps the same pla
 
 - **Slack (calc, `node tools/sorrow_check.mjs`):** the closest two people stand 11.4 yd apart. Splash is 8.
 - **Puddles are the bottleneck (calc).** 3 puddles every 40 s for 10 people. Wash at 20, none wasted: highest stack in a 4 minute fight is 28, even if Tears live 27 s. One puddle wasted per set: 46 to 48. That is why "stay off the puddles" is bold. In the kills, 42 of 190 washes were wasted on fewer than 10 stacks.
-- **Why the second tank steps away:** he stands where they die, and the puddle takes 2 s to work. A walk of 11 yd is needed because the puddle is about 5 yd and Tears stand around him.
-- **Why 25%:** a 2:00 raid needs about 35 s for the last 25%, a 3:00 raid about 45 s. Someone with 20 stacks then ends at 32 to 35. Ordinary raids stopped washing at about 15% (median).
+- **Why the second tank walks away:** he stands where they die, and the puddle takes 2 s to work. The puddle reaches 5 yd and Tears stand around him, so 11 yd gets him clear. The living Tears follow him. Away from the boss tank, because the other direction ends next to that tank.
+- **Who washes when stacks are equal:** 3 people always start together, so the raid lead calls it.
+- **Why 25%:** the last 25% took 25 s in the 21 fast kills (28 at most) and 39 s in the 16 ordinary ones (median, slowest 65). Someone who stops at 20 stacks then ends at 28 to 33. Someone at 25 or more would pass 38, so they still wash. Ordinary raids stopped washing at about 15% boss health (median).
 - **From the logs:** boss tank at the edge all fight, Tears on the second tank, Tears dying at the edge, raid on the open west side, range 32 yd and healers 28 yd from the boss middle (median).
 - **Changed from the logs:** spacing. Melee stand 8.7 to 10.4 yd from the next person (median), range 12.5 to 12.8. The layout uses 11.4 to 12.9 for all.
 - **From the operator's rules:** second tank not next to the first, one healer on each side, 3 range on the raid side, middle range goes first.
-- **Mine (calc):** the second tank changes between two places (11 yd apart), so new puddles never lie under his feet. "20 stacks" as the number. Healers 26 yd from the middle: 38 yd to the farthest person.
-- **Fail check:** one late: 26 stacks, costs healing. One stands wrong: one more person takes splash. One dead: more puddles for the rest. Boss tank dead: second tank takes over, melee keep Swell away.
+- **Mine (calc):** the second tank changes between two places (11 yd apart), so new puddles never lie under his feet. "20 stacks" as the number. Healers 23 yd from the middle: everybody has a healer within 28 yd, both healers reach the boss tank (16 and 33 yd), 35 yd to the farthest person.
+- **Fail check:** one late: 26 stacks, costs healing. One stands wrong: one more person takes splash. One dead: more puddles for the rest. Boss tank dead: second tank takes over, melee keep Swell away. Second tank dead: range is on the Tears already. No puddle left: stay apart, the next set comes within 40 s.
 
 ## Fight length
 

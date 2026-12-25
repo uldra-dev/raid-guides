@@ -1,33 +1,33 @@
 # WELL OF SORROW
 The boss never moves. Enrage at 5:00. **Stacks make you strong, then they kill you. Wash them off in time.**
-**Buffs: Frost Resistance Aura or Totem, Mark of the Wild.** ||Almost everything here is frost damage.||
+**Buffs: Frost Resistance Aura or Totem, Mark of the Wild.** ||Almost all damage is frost. No aura or totem? Magic Resistance Potion.||
 
 ## STACKS
-**0:14, then every 30 sec: 3 people without stacks get them.** +1 every 3 sec, and it never stops.
-- They make you faster. ||About +50% damage at 20-30 stacks. Healers: your spells are free.||
+**0:14, then every 30 sec: 3 people without stacks get them.** +1 every 3 sec, it never stops.
+- They make you faster. ||About +50% damage at 20-30. Healers: free spells.||
 - They also hit everybody within 8 yards. **Always stay 12 yards apart.**
-- **20 stacks (1 minute): walk into a green puddle.** One puddle washes one person. Most stacks goes first, one after the other.
-- **Under 20: stay off the puddles.** ||Only 3 new ones every 40 sec. Waste one each time and somebody ends up at 45. 30+ is where people die.||
-- **Boss under 25%: stop washing, burn him.**
+- **20 stacks (1 minute): walk into a green puddle.** One puddle washes one person. Raid lead calls who goes, most stacks first.
+- **Under 20: stay off the puddles.** ||Only 3 new ones every 40 sec. Waste them and somebody ends up at 45. People start dying at 25.||
+- **Boss under 25%: burn him.** Only 25+ still washes.
 
 ## TEARS
-**0:31, then every 40 sec: 3 adds.** Each one leaves a puddle when it dies.
-- **Range kills them right away.** Boss under 25%: ignore them.
+**0:31, then every 40 sec: 3 adds, on the range side.** A dead one leaves a puddle.
+- **Range kills them right away.** Boss under 25%: range stays on the boss.
 
 ## TANKS
-- **Boss tank never leaves the pool edge.** ||Or he hits a melee.|| Walk along the edge to a puddle.
-- **Second tank: grab all 3 Tears immediately.** ||Loose Tears kill healers.|| Hold them at the edge, on the range side.
-- Tear dead? The puddle works after 2 sec. **Under 20 stacks: step 11 yards along the edge.** The next set dies there.
-- **Hydraulic Press:** around 0:17, then every 18 sec, 3,300 damage.
-- Boss tank dies: second tank takes the boss.
+- **Boss tank never leaves the pool edge.** ||Or the boss hits a melee.|| Walk along the edge to a puddle.
+- **Second tank: grab all 3 Tears immediately, always.** ||Loose Tears kill healers.|| Hold them at the edge, range side.
+- **First Tear dead: walk 11 yards along the edge, away from the boss tank.** ||The puddle works after 2 sec. Don't waste it.|| Next set: walk back.
+- **Hydraulic Press:** 0:17, then about every 18 sec, 3,300 damage.
+- Boss tank dead: second tank takes the boss.
 
 ## MELEE
-- Around the pool, 12 yards apart. Stay on the boss.
-- **Somebody must always be in melee.** ||Nobody there = the whole raid dies in seconds.||
+- Around the far side of the pool, 12 yards apart. Stay on the boss.
+- **Somebody must always be in melee**, or the whole raid dies.
 
 ## RANGE
-- Middle range: about 20 yards behind the second tank. The other two 12 yards left and right.
+- Middle range first: 18 yards behind the pool edge. The others 12 yards left and right.
 
 ## HEALERS
-- Next to the outer range, 12 yards, a bit closer to the boss.
-- **Merciless Flood hits everybody for 1,400: around 0:25, then every 28 sec.** Everybody full before it.
+- One on each side, between the outer range and the pool. Heal your side first.
+- **Merciless Flood hits everybody for 1,400: 0:25, then about every 28 sec.** Everybody full before it.

@@ -1,6 +1,6 @@
 // Checks the Well of Sorrow layout: spacing (stacks hit 8 yd), reach, room edge, walk to a puddle, damage by stacks. Usage: node tools/sorrow_check.mjs
 // Yards from the boss middle. Degrees like the log map: 0 = east (behind the pool), 180 = west (raid side). Raid looks east, so 90 = the raid's left.
-export const P={Tank:[12,90],Melee1:[12,30],Melee2:[12,325],Melee3:[12,265],Tank2:[12,150],HealerL:[26,135],HealerR:[26,225],RangeL:[30,158],RangeM:[30,180],RangeR:[30,202]};
+export const P={Tank:[12,90],Melee1:[12,30],Melee2:[12,325],Melee3:[12,265],Tank2:[12,150],HealerL:[23,130],HealerR:[23,230],RangeL:[30,158],RangeM:[30,180],RangeR:[30,202]};
 export const SPOT2=[12,205]; // second tank's other spot, for the next set of tears
 export const pol=([r,a])=>[r*Math.cos(a*Math.PI/180),r*Math.sin(a*Math.PI/180)],d=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
 if(process.argv[1].endsWith('sorrow_check.mjs')){

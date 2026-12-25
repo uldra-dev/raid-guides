@@ -59,6 +59,8 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
    **Count shared resources.** If a mechanic gives a limited number of cures, soaks or puddles, calculate supply against need for the whole fight, also with one wasted each time. (Well of Sorrow: 3 puddles every 40 sec.)
 6. **Write.** Output contract below. The boss file is part of the output: save it, then check that it exists. (Chillhowl was called done, but `chillhowl.md` never existed.)
 7. **Done gate (op 2026-12-24).** List what is not proven. Anything logs, guides or a calculation can still settle is unfinished work: send subagents to find it, then fix the guide. A layout that breaks a core constraint is not done either. Only "not tested in game" may be left when the operator sees it. (Khalith was handed over with a taunt plan seen in 1 kill and 1.4 yd of slack.)
+   **Write down what you would tell the raid to watch on the first pull, then answer it from the logs (op 2026-12-24).** Compare kills with wipes. (Well of Sorrow: "does the second tank get all 3 adds right away?" had an answer in the logs, and it changed the guide.)
+   **Say why each role stands where it stands (op 2026-12-24).** You have to understand the fight to draw the map. No reason for a position = not understood yet.
 
 Stop rule: two operator corrections on the same layout = the frame is wrong. Go back to step 3, don't patch.
 

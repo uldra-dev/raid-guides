@@ -20,6 +20,8 @@ The standard raid is 2 tanks, 2 healers, 3 melee and 3 range. Umbrinoth needs 1 
 
 The guides are written for Discord. Text between `||` is a spoiler there: click to read the detail.
 
+**Consumables:** [what each class brings](Barrows%20Deeps/consumables_guide.md), counted in 144 kills, hunters in detail. [Research](Barrows%20Deeps/consumables.md).
+
 ## Other files
 - `_RAID_GUIDE_ARCH.md`: how a guide gets made, and which ideas were rejected.
 - `tools/`: scripts that read the logs, draw the maps and check the positions.

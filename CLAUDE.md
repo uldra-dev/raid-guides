@@ -35,6 +35,7 @@ Goal: one boss guide per session, made without the operator. The done gate decid
 - `tools/ravus_logs.js`: paste it alone. Kills, charms, marks, damage taken, wipes. The saved file passed a syntax check only. Map and check: `node tools/draw_ravus.mjs out.html`, `node tools/ravus_check.mjs` (positions in `tools/ravus_layout.mjs`).
 - `tools/sonya_logs.js`: paste it alone. Timers, pattern test, totem, beams, tank swaps, first deaths. The saved file passed a syntax check only. Map and check: `node tools/draw_sonya.mjs out.html`, `node tools/sonya_check.mjs` (positions in `tools/sonya_layout.mjs`).
 - `tools/umbrinoth_logs.js`: paste it alone. Slashes, marks, adds, explosions, first deaths. The saved file passed a syntax check only. Map and check: `node tools/draw_umbrinoth.mjs out.html` (screenshot 1740x920), `node tools/umbrinoth_check.mjs` (positions in `tools/umbrinoth_layout.mjs`).
+- `tools/consumables_logs.js`: paste it alone. Consumables per class on all nine bosses. The saved file passed a syntax check only. Result: `Barrows Deeps/consumables_guide.md` and `consumables.md`.
 - Room picture: `assets.rpglogs.com/img/warcraft/maps/<mapID>-map.png`, 600x400. The replay `maps` entry gives the mapID and the bounds, so also the scale.
 - Python is not installed here. Use Node.
 

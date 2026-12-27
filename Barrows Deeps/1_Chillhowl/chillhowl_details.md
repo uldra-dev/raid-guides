@@ -1,5 +1,5 @@
 # CHILLHOWL
-**Our raid (2026-12-27): easy since the nerf. The exact positions below did not work out. "Don't stand in front, range spread out a bit" was enough.**
+**Our raid (2026-12-27): easy since the nerf. The exact positions below did not work out. "Don't stand in front, range spread out a bit" was enough. Boss stops are now by landmark: back wall, then right wall halfway to the pillars, then between the 2 pillars. They replace B1, B2 and B3.**
 **Kill him fast.** Under 1:40 you only see one smash.
 
 ## THE PULL (around 0:40)

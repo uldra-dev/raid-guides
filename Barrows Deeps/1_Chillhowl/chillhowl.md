@@ -8,6 +8,13 @@ Killed. Operator's report, no combat log.
 - Snowball: about 70% of a hunter's health and a small knockback. Not a one-shot, still worth a sidestep.
 - **Failed: exact positions.** The raid did not use them. Enough was: nobody in front of him, range spread out a bit.
 
+## Boss stops by landmark (calc, 2026-12-27)
+The operator sees 2 pillars, the back wall and the right wall in game. "B1" on a map can't be found there.
+- **1: back wall. 2: right wall, halfway to the pillars. 3: between the 2 pillars.** Right = when you look at the back wall.
+- Distances: 1 to 2 is 45 yd, 2 to 3 is 57 yd. The snow reaches 20 yd, so both clear it. The old stops were 34 yd apart.
+- Back wall to the level of the nearer pillar: 75 yd. The pillars stand 60 yd apart, stop 3 is 30 yd from each.
+- The boss moves 10 yd more than with the old stops. Not tested in game.
+
 ## Facts
 
 (log) = 11 kills on Warcraft Logs, read 2026-12-24, 66 to 97 sec long. All are 10-man, killed 2026-12-18 to 12-24, after the last nerf (12-16/17). Most numbers below use 7 to 9 of them.

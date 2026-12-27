@@ -1,4 +1,5 @@
 # CHILLHOWL
+**Our raid (2026-12-27): easy since the nerf. The exact positions below did not work out. "Don't stand in front, range spread out a bit" was enough.**
 **Kill him fast.** Under 1:40 you only see one smash.
 
 ## THE PULL (around 0:40)

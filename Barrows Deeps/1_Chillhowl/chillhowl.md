@@ -2,6 +2,12 @@
 
 Research only: numbers, sources, reasons. What the raid reads is `chillhowl_guide.md` with `chillhowl_map.png`.
 
+## Raid result (game, 2026-12-27)
+Killed. Operator's report, no combat log.
+- Damage is much lower since the nerf. Easy fight.
+- Snowball: about 70% of a hunter's health and a small knockback. Not a one-shot, still worth a sidestep.
+- **Failed: exact positions.** The raid did not use them. Enough was: nobody in front of him, range spread out a bit.
+
 ## Facts
 
 (log) = 11 kills on Warcraft Logs, read 2026-12-24, 66 to 97 sec long. All are 10-man, killed 2026-12-18 to 12-24, after the last nerf (12-16/17). Most numbers below use 7 to 9 of them.

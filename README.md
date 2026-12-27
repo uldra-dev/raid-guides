@@ -2,7 +2,7 @@
 
 Cliff notes, full details and one map for each of the nine bosses. The cliff notes are what you use in the raid, together with DBM. They are made by Claude from Warcraft Logs kills and wipes.
 
-**Only Well of Sorrow is proven in our own raid so far (killed 2026-12-27).** The others come from logs, spell data and calculations. Raid results get added as they come in.
+**Proven in our own raid so far: Chillhowl and Well of Sorrow (killed 2026-12-27).** The others come from logs, spell data and calculations. Raid results get added as they come in.
 
 The standard raid is 2 tanks, 2 healers, 3 melee and 3 range. Umbrinoth needs 1 tank and 3 healers.
 

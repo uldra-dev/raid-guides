@@ -1,13 +1,11 @@
 # CHILLHOWL
-DPS check. Kill him before the second pull.
+Easy fight since the nerf.
 
-## EVERYONE
-- **He pulls you in: run straight away from him at once.** Don't stop before the smash.
-- Stay out of the snow. It never goes away.
+- **Don't stand in front of him.** Only the tank does.
+- Range: spread out a bit.
+- **He pulls you in: run straight away from him** until the smash is over.
+- Snowball: sidestep it. It takes about 70% of your health.
+- Stay out of the snow.
 
 ## TANK
-- Only one tank in front of him. **Swap at 10 stacks.**
-- After the smash: drag him out of the snow to the next spot on the map.
-
-## RANGE/HEALERS
-- 5 yards apart.
+- Swap at 10 stacks. After the smash, drag him out of the snow.

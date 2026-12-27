@@ -9,7 +9,7 @@ Two spiders. Arrax gets tanked. **Khalith can't be tanked: she hunts one of us, 
 - Drink a Magic Resistance Potion.
 
 ## MELEE
-- **One melee slows Khalith all fight.** It must never drop.
+- **One melee keeps Khalith slowed all fight.**
 
 ## TANK
 - Tank on Arrax gets hunted: the other tank takes Arrax.

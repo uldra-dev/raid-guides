@@ -4,7 +4,7 @@ Totems decide this fight. **Kill order: Fire > Water > Wind. Ignore Earth.**
 ## EVERYONE
 - **Fire dead within 15 sec.** It hits the raid harder every 3 sec.
 - Healer in a bubble? Free them before any totem.
-- AoE does not hit totems. Target them.
+- AoE does not hit totems.
 
 ## TANK
 - **Never turn the boss.** Then each totem almost always comes in its own corner (map).

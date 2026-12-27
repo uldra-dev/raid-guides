@@ -1,10 +1,8 @@
 # CHILLHOWL
-Easy fight since the nerf.
-
-- **Don't stand in front of him.** Only the tank does.
+- **Don't stand in front of him.**
 - Range: spread out a bit.
 - **He pulls you in: run straight away from him** until the smash is over.
-- Snowball: sidestep it. It takes about 70% of your health.
+- Sidestep the snowball.
 - Stay out of the snow.
 
 ## TANK

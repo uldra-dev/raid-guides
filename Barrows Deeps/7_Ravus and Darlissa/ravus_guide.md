@@ -5,7 +5,7 @@ Melee on Ravus, range on Darlissa, healers in the middle.
 ## CHARM: THIS WIPES RAIDS
 - **2 people walk to a boss. If they arrive, they die.**
 - **Hit them, not the boss, until they are free.** Your own group first. Stun and slow them.
-- Don't get sloppy late in the fight. The late charms kill the most.
+- The late charms kill the most.
 
 ## MARK
 - **Marked: run 20 yards toward the door wall, then back.** It bursts and leaves a pool for good.

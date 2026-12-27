@@ -14,7 +14,7 @@ Secret boss, enrage at 8:30. **1 tank, 3 healers.** DBM only has the enrage time
 3. All dead: move the boss to stop 2.
 
 ## 60%: FELGUARD
-- **One hunter or warlock takes him and keeps running.** Never let him hit anybody. Range and melee kill him first.
+- **One hunter or warlock takes him and keeps running.** Range and melee kill him first.
 
 ## 40%: 4 FELHUNTERS
 - **Stun all 4 when they arrive,** or they shield the boss. Kill them together with the boss.

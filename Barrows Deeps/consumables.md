@@ -39,7 +39,18 @@ Users of all 160 players per boss.
 - **Beast Slaying:** Khalith 5, Chillhowl 2. Too few for the guide.
 - **Umbrinoth:** Juju Ember 62, Magic Resistance Potion 21.
 - **Khalith:** nobody used a resistance potion. The operator's own experience says that it helps (op).
-- **Fire, frost, nature, shadow and arcane protection potions:** one use in 144 kills.
+- **Protection potions:** one fire potion in the first crawl. The second crawl (below) also looked for the other schools.
+
+## Staying alive (second crawl, 2026-12-27)
+54 kills, 6 per boss (3 from the hunter ranking, 3 ordinary), 540 players. Users:
+- **Healing:** Major Healthstone 18 (7 on Umbrinoth, 4 on Sonya), Major Healing Potion 6. Only the 1,800 health stone was counted, so stones are undercounted.
+- **Greater Stoneshield Potion:** 15.
+- **Magic Resistance Potion:** Sonya 5, Umbrinoth 3, other bosses 0. **Greater Shadow Protection:** Sonya 3, all in one kill, at 3:04 to 3:51 of 4:25. **Greater Fire Protection:** Umbrinoth 2. Frost, nature, arcane: 0.
+- **Juju Ember:** Umbrinoth 19. **Juju Chill:** Well of Sorrow 1.
+- **Cooldowns:** healthstone and rune never less than 121 sec apart in the same player (8 pairs), healthstone and potion as close as 9 sec. So stone and rune share a cooldown, stone and potion do not.
+- **Juju Flurry:** 1 of 540 players, 0 of 49 hunters. 3% attack speed for 20 sec, 1 minute cooldown (db): 1% on average.
+- **Juju Guile:** 4 of 49 hunters. 2 of them also had Juju Might, so both work together.
+- Healing and resistance items are rare because these raids kill fast and are well geared. That is a guess. A raid that dies needs them more.
 
 ## Other classes
 Share of players in percent.

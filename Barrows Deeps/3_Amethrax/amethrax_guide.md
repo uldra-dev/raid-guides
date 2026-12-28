@@ -3,6 +3,7 @@ Every 30 sec he leaves a crystal circle that never goes away, so we keep moving.
 
 ## EVERYONE
 - Don't stand in front of him, Crystal Breaker hits in a cone.
+- After Crystal Breaker: stop damage until a tank has him. The next one can kill half the raid.
 - Crystal circle: 25 yards around him. Be out before it burns, 4 sec after the cast ends.
 
 ## TANK

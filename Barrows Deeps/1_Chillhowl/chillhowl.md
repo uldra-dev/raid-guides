@@ -10,6 +10,7 @@ Killed. Operator's report, no combat log.
 - **Failed: exact positions.** The raid did not use them. Enough was: nobody in front of him, range spread out a bit.
 
 ## Boss stops by landmark (calc, 2026-12-27)
+**Replaced the same day by the operator's version:** back wall, then after each smash to the edge of the frost circle, along the right wall. The stops below are the rejected idea.
 The operator sees 2 pillars, the back wall and the right wall in game. "B1" on a map can't be found there.
 - **1: back wall. 2: right wall, halfway to the pillars. 3: between the 2 pillars.** Right = when you look at the back wall.
 - Distances: 1 to 2 is 45 yd, 2 to 3 is 57 yd. The snow reaches 20 yd, so both clear it. The old stops were 34 yd apart.

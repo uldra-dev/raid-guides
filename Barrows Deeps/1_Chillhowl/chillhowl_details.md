@@ -24,5 +24,5 @@ What to do is in the cliff notes. Here is only the why and the numbers.
 - Rime Slam: 2.3k, up to 3.9k with stacks.
 
 ## BOSS STOPS
-- Right wall = when you look at the back wall.
-- Back wall to right wall is 45 yards, right wall to the pillars 57. The snow reaches 20, so every stop is clean.
+- Start at the back wall. After each smash the boss goes to the edge of the frost circle, along the right wall. Right = when you look at the back wall.
+- The circle reaches 20 yards. A short move keeps damage on the boss.

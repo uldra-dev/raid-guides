@@ -3,11 +3,10 @@ Totems: Fire > Water > Wind > Earth
 
 ## EVERYONE
 - Fire: dead within 15 sec. Raid damage, grows every 3 sec.
-- Water: traps players in a bubble, 500 damage every 1.5 sec. Break it.
+- Water: traps players in a bubble. Break it.
 
 ## TANK
 - Boss: middle of the room, don't turn him. Each totem lands in its own corner (see map).
-- Wind: boss attacks faster. Tank damage x2 after 20 sec, x3 after 40 sec.
 - Off-tank: adds from the Earth totem.
 
 ## RANGE/HEALERS
@@ -15,8 +14,8 @@ Totems: Fire > Water > Wind > Earth
 
 ## 30% HEALTH
 - All 4 totems at once, same order.
-- Wind: dead within 30 sec.
-- Raid and tank cooldowns: here.
+- Wind: dead within 30 sec, or the tank dies.
+- Save raid and tank cooldowns for this.
 
 ## WE CAN HEAL THROUGH
 - Chain Lightning on stacked melee: 1.6k.

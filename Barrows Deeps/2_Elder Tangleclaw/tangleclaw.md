@@ -26,8 +26,26 @@ Research only: numbers, sources, reasons. What the raid reads is `tangleclaw_gui
 
 ### Where sources disagree
 - **Kill order.** Method and Warcraft Tavern put Wind before Water. When both were up in the logs, Water died first in 14 of 15 cases. The guide follows the logs.
-- **Earth.** 13 of 24 Earth totems were still up when the boss died.
+- **Earth.** 13 of 24 Earth totems were still up when the boss died in fast kills. Ordinary raids kill it.
 - The wiki prints 0% for Totemic Resurgence. The logs and three guides say 30%.
+
+## Ordinary raids (20 kills and 3 wipes, read 2026-12-27)
+
+Our exact setup, after the nerf, from small rankings (US roleplay server 15010, Taiwan region 19, Korea region 18). 160 to 333 s, the 20 slowest of 24. The 3 wipes are all the failed pulls in the same reports. Reader: `tools/tangleclaw_khalith_logs.js`.
+
+- **Deaths in kills:** 2, both in one kill (243 s and 266 s): a tank to boss melee plus adds, a tank to Nova, Lightning and Waters together.
+- **All 3 wipes happen after 30%.** 4 totems at 201, 180 and 134 s. First tank death at 233, 230 and 165 s, with Wind still up each time. In one wipe a healer died to adds 3 s before the tank.
+- **Wind on the tank** (boss melee per second, all pulls): no Wind 286. Wind up 0-10 s 294, 10-20 s 507, 20-30 s 608, 30-40 s 652, over 40 s 826.
+- **Adds** in the last minute of the wipes: healers took 6.2k, 6.1k, 7.1k, 5.7k. In kills 82% of add damage lands on tanks, and most of it on the tank that does not have the boss.
+- **Totem life, median:** Fire 12, Water 20, Wind 24, Earth 27 s. At 30%: Wind 38, Earth 46.
+- **Kill order in pairs:** F>W 10, F>Wind 13, F>E 11, W>Wind 10, W>E 12, Wind>E 8, E>Wind 1. Earth is killed: 38 of 44. This replaces "ignore Earth".
+- **Wind before Water at 30%?** 4 kills did it. Lowest tank health 36-56%, the others 0-70%. No clear difference, so the order stays.
+- **Totem sets:** 0:14, 0:58, about 1:45, then about every 45 s. At 30% the missing types come: 6 of 6 times an old totem was still up, only the others appeared. About 60 s later 2 more.
+- **Chain Lightning, nearest person to the target:** 0-8 yd 34 bolts, 0 single. 8-12 yd 40 bolts, 1 single. 12-15 yd 78 bolts, 66 single. 15+ yd 131 of 131 single.
+- **Corners:** 172 of 197 within 30 degrees.
+- **Water bubble** (npc 268428, about 3,500 health): 78 times, median 7.3 s, longest 23.5 s.
+- **Area damage on totems:** Consecration 0 of 1,579 hits, Fire Nova 0 of 104. Swipe, Cleave, Multi-Shot do hit them. The old line "AoE does not hit totems" was only half right.
+- **ENTRANCE on the map** is read from where the raids stand at the pull (south-west of him) and the tunnel in the picture.
 
 ## Per role
 
@@ -48,7 +66,7 @@ Research only: numbers, sources, reasons. What the raid reads is `tangleclaw_gui
 | Stack up, heal the lightning | none | none | bolts hit up to 5; lightning was part of 3 of the 6 deaths in the first 10 kills | the fastest kill did this |
 | Spread 5 yd, as guides say | -7 yd | little | the chain still jumps | rejected |
 | **Half circle, 15 yd apart, kill Fire, Water, Wind** | 3.1 yd | none | one person wrong = one extra person hit | **picked** |
-| Kill all 4 totems | 3.1 yd | none | 19,643 damage into Earth while Wind and Water work | rejected |
+| Kill all 4 totems, Earth last | 3.1 yd | none | late kill of Wind at 30% | what ordinary raids do, in the guide since 2026-12-27 |
 
 - **From the logs:** boss barely moves, melee behind him, range and healers about 24 yd out (median).
 - **Changed from the logs:** spacing. Raids stand about 12 yd apart (median), just inside the jump. The layout uses 15.4 yd.
@@ -64,9 +82,8 @@ Research only: numbers, sources, reasons. What the raid reads is `tangleclaw_gui
 | Top 1,000 kills now | 1:16 to 2:20 |
 
 ## Not verified
-- Nobody has tested this layout in game.
+- Killed in our raid on 2026-12-27, without a log. Whether the raid used this layout is not known.
 - Quick test for the corners: at 0:14, look which totem is front left. It should be Fire if Fire came.
-- Slow kills: a third normal set should come about 45 s after the second, if he is still above 30% (estimate).
 - 6 of 38 fresh totems were not in the expected corner. Likely the boss was turned at that moment (guess).
 - Berserk exists in the spell data. No kill lasted long enough to see it.
 

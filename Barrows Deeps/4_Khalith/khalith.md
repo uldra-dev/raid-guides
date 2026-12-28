@@ -26,7 +26,7 @@ Research only: numbers, sources, reasons. What the raid reads is `khalith_guide.
 - Berserk delay: three guides say 10 s. In the logs Arrax does not hit faster in the first 8.5 s after Khalith dies, and no kill took longer. The guide says 8 s, so it holds either way.
 - Nobody died in 37 kills. The 5 "deaths" in the logs are hunters who used Feign Death. That and Vanish make Khalith pick a new target.
 
-- **Resistance makes the fight much easier (op 2026-12-24).** The raid damage is what makes this boss hard. Resistance potions (+50), Aspect of the Wild and Mark of the Wild. Operator experience in game, not measured in the logs.
+- **Resistance makes the fight much easier (op 2026-12-24).** The raid damage is what makes this boss hard. Resistance potions (+50), Aspect of the Wild and Mark of the Wild. Operator experience in game. Aspect of the Wild is now measured too (see "Ordinary raids").
 - **Hunter traps are the wrong way to slow her (op 2026-12-24).**
 
 ## What the casts show
@@ -117,6 +117,24 @@ A tighter circle brings her 1 yd closer and adds no double hits. 20 yd stays. Wi
 
 Fixate comes early only after a web, a Feign Death or a Vanish.
 
+## Ordinary raids (15 kills and 5 wipes, read 2026-12-27)
+
+Our exact setup, after the nerf, from small rankings (US roleplay server 15010, Taiwan region 19, Korea region 18): every such kill on their first two pages, 175 to 289 s. The 5 wipes come from 2 of the same reports. Reader: `tools/tangleclaw_khalith_logs.js`.
+
+- **Webs kill.** 3 deaths in 15 kills, all webbed 4 to 14 s before (melee, range, tank). First death in 5 of 5 wipes: a webbed person. A wipe goes on with a dead tank and Arrax on the raid.
+- **Webs per hunt:** kills 10 of 162, wipes 15 of 57. (Top raids: 14 of 259.)
+- **Distance at the pick:** under 8 yd 6 of 8 webbed, 8-15 yd 7 of 30, 15 yd or more 11 of 175.
+- **Late webs (over 8 s after the pick), 13:** in 7 she moved 3.9 yd/s or more, so no working slow. In 3 of the others the runner was 28 yd or more from Arrax, near the edge webs.
+- **By role:** tanks 9 of 41 hunts, melee 5 of 48, range 7 of 74, healers 4 of 56.
+- **Khalith's speed per pull, median:** 1.6 in 2 of 20, 2.2 to 3.1 in 18. So ordinary raids run a 50% slow.
+- **Runner to Arrax:** median 28 yd, not 20.
+- **Web health** about 11,300. Web broken after 8-12 s in 7 of 8 measured cases, once after 24 s.
+- **Aspect of the Wild (20190), measured.** First hit of Blight taken, as a share of 1,922, non-tanks: 4 kills with it 0.80, 0.83, 0.83, 0.84. 11 kills without 0.88 to 0.94. Gift of the Wild in all 15. So about 9 points less damage. This backs the operator's experience.
+- **Resistance potion:** one player used Nature Protection in one kill, nobody Magic Resistance. Not measurable.
+- **Blight:** raid at about 67% health after it (median of the kill medians, non-tanks). Pierce: median 2,437, 95% under 3,081 (254 hits).
+- Both spiders died within 9 s of each other in all 15 kills.
+- **ENTRANCE on the map** is read from where the raids stand at the pull (south of Arrax).
+
 ## Per role
 
 | Mechanic | Tank | Second tank | Khalith's melee | Other melee | Range | Healers |
@@ -167,7 +185,7 @@ One phase from pull to kill, so one layout.
 A slower raid sees the same thing for longer. There is no second phase.
 
 ## Not verified
-- Nobody has tested this layout in game.
+- Killed in our raid on 2026-12-27, without a log. Whether the raid used this layout is not known.
 - No kill in the logs shows a warrior who cleaves and steps out before every pick. The cost of stepping out is a calculation.
 - One Arms warrior only (3.6% of their damage), so the numbers are for Fury.
 

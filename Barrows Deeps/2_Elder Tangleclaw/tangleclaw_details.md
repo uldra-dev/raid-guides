@@ -1,32 +1,30 @@
-# ELDER TANGLECLAW
-Left and right = when you look at the boss from behind.
-**Kill the right totem fast.** That is the whole fight.
+# ELDER TANGLECLAW: FULL DETAILS
+What to do is in the cliff notes. Here is only the why and the numbers.
+
+## TIMING
+DBM shows all of it.
+- 0:14: 2 random totems. Then 2 more about every 45 sec.
+- 30% health: all 4. If an old totem is still up, only the missing ones come.
+- About 1 minute later 2 more come. Ordinary raids need 49 to 98 sec from 30% to the kill.
+
+## WHAT KILLS PEOPLE
+20 kills by ordinary raids (2:40 to 5:33): 2 deaths, both in the same kill.
+3 wipes, all three the same way:
+- He was under 30%, and the Wind totem was still up.
+- The tank died 31 to 50 sec after the 4 totems came.
+- Then the boss and the loose adds killed the rest. Healers took 5k to 7k from the adds.
 
 ## TOTEMS
-2 random ones at 0:14, 2 more around 1:00. **At 30% all 4 come at once.**
-Each one has its own corner, as long as the tank never turns him:
-1. **Fire: front left.** ||Hits the whole raid every 3 sec, harder each time. Dead within 15 sec.||
-2. **Water: back right.** ||Traps someone in a bubble every 12 sec.||
-3. **Wind: back left.** ||The boss hits the tank faster and faster until it dies.||
-4. **Earth: front right. Last, or ignore it.**
-- **Healer in a bubble: free them first**, before any totem.
-- **AoE does not hit totems.** Target them.
+- How long each one lived in ordinary raids: Fire 12 sec, Water 20, Wind 24, Earth 27. After 30%: Wind 38, Earth 46.
+- When two came together, the raids almost always used our order: 64 of 65 times.
+- **Fire:** 515 on everybody, about 100 more every 3 sec. First hit after 7 sec.
+- **Water:** the person can't act. The bubble has about 3.5k health and lives 7 sec. The longest one was 23 sec, 7.7k damage.
+- **Wind:** his damage on the tank is 290 per sec without it, 610 after 20 sec, 830 after 40.
+- **Earth:** a new add about every 5 sec, 15 to 40 in a fight.
+- **Corners:** 172 of 197 totems came in the corner on the map. The others probably came while he was turned.
+- Consecration and Fire Nova don't hit totems. Swipe, Cleave and Multi-Shot do.
 
-## AT 30%
-- **Save cooldowns for this.** Same spots, same order: Fire, Water, Wind.
-- Old totems heal to full. Kill Fire and Wind before you push him to 30%.
-
-## TANKS
-- Boss in the middle of the room. **Never turn him.**
-- Second tank at his right side: pick up the adds from Earth.
-- Defensive when Wind stays up.
-
-## MELEE
-- Behind him. Stacking is fine.
-
-## RANGE & HEALERS
-**15 yards from everybody.** ||Chain Lightning jumps 12 yards, not 5. It almost always starts on you. Alone, it hits only you.||
-- **Middle range goes first:** straight behind him, 22 yards out. ||From there you reach every totem.||
-- **Other two range:** 15 yards to his left and right.
-- **Healers:** next in line, one on each side of the boss.
-- Range frees people from bubbles.
+## CHAIN LIGHTNING
+- It starts on range and healers 9 of 10 times.
+- Nobody within 15 yards: 131 of 131 hit one person. Somebody within 8 yards: it hits 4 people.
+- Some written guides say 5 yards. That is too close.

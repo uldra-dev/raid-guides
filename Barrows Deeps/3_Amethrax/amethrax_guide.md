@@ -1,11 +1,22 @@
 # AMETHRAX
-Every 30 sec crystals grow where he stands. They burn and never go away. **So we walk him along the wall.**
+Every 30 sec he leaves a crystal circle that never goes away, so we keep moving.
 
-## THE WALK
-- **He starts the cast: tank walks 30 yards to the next spot on the map, everybody follows.**
-- The floor burns 4 sec after the cast.
+## EVERYONE
+- Don't stand in front of him, Crystal Breaker hits in a cone.
+- Crystal circle: 25 yards around him. Be out before it burns, 4 sec after the cast ends.
 
-## THE PUNCH
-- **Other tank taunts after every Punch.** The Punch wipes threat.
-- **Everyone else: stop damage until he has the boss.**
-- Nobody but the tank in front of the boss.
+## TANK
+- Start: north wall, your back against it. Crystal Breaker knocks you back.
+- Taunt swap after every Crystal Breaker: it wipes threat, and the next one hits the same tank 50% harder.
+
+## RANGE/HEALERS
+- Stand more than 25 yards away from him, on the side we move to next. The other side is old crystals.
+
+## CRYSTAL CAST
+- Tank moves when the cast starts, or the melee get burned.
+- Move the boss along the outer wall until he is 5 yards outside the crystals.
+- Always the same way: the tank's left, the raid's right (see map).
+
+## WE CAN HEAL THROUGH
+- Geode Pulse: 1k on everybody, then 140 per sec for 5 sec.
+- 2-3 sec in the crystals: 450 per sec.

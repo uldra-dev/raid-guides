@@ -1,31 +1,33 @@
-# AMETHRAX
-Every 30 sec crystals grow where he stood, 25 yards around. They burn you and **never go away.**
-**We walk him along the outer wall, always the same way: old crystals on your left, clean floor on your right.** ||Left and right = when you look at the boss from behind.||
+# AMETHRAX: FULL DETAILS
+What to do is in the cliff notes. Here is only the why and the numbers.
 
-## THE LOOP (61 sec, then again)
-- **0:08, 0:20, 1:12, 1:24: Pulse** hits everybody. Stand still. ||Sometimes a third one at 0:32. Then the cast starts at 0:32 too: walk anyway. Only two punches, 0:43 and 0:53.||
-- **0:30: 3 sec cast. WALK 30 yards.** ||Better 35 than 25.||
-- **0:41, 0:50, 1:00: Punch** on the tank.
-- **1:01: 3 sec cast. WALK 30 yards.**
+## TIMING
+One loop is 61 sec, then it starts again. DBM shows all of it.
+- 0:08 and 0:20: Geode Pulse.
+- 0:30: first crystal cast, 3 sec long.
+- 0:41, 0:50 and 1:00: Crystal Breaker.
+- 1:01: second crystal cast.
+- In 1 of 5 kills a third Pulse comes at 0:32. Then there are only two Breakers.
 
-**Walk when the cast STARTS, tank first.** ||The floor burns 4 sec after the cast. When the tank leaves late, most melee burn.||
-**Pulses too hard?** Everybody drinks a **Greater Arcane Protection Potion** at 1:05. ||It eats one full Pulse. It shares the cooldown with damage potions.||
-**After every punch: stop damage until the other tank has him.** ||Without a fast taunt he goes for one of you, 1 time in 3. The next punch can then hit people 40 yards away.||
+## WHAT KILLS PEOPLE
+Almost nothing: 1 death in 54 kills. The crystals take the floor away, that is the real danger.
+- The path on the map has room for 7 circles, about 3:35. After that the clean floor is on the west side.
+- One raid we looked at wiped because a second pack of enemies joined the fight.
 
-## TANKS
-- Pull him to number 1 on the map. Back to the wall.
-- **Nobody else in front of him.** ||The punch is a cone and knocks you back.||
-- Second tank at his right side.
-- **After every punch the other tank taunts immediately, then takes the front spot.** ||He forgets who he was hitting. And your next punch hurts 50% more for 15 sec.||
-- Taunt missed and you get two in a row? Defensive.
+## CRYSTALS
+- He stands still during the cast. So the circle is always around the spot where he was when it started.
+- Tank gone early: all melee together take 3 ticks. Tank gone late: 15 ticks.
+- One melee took 24 ticks in a kill and lived.
+- The raids in the logs go left or right along the wall, about half each. What matters is that you never turn around.
 
-## MELEE
-- Behind him, a bit to the right.
+## CRYSTAL BREAKER
+- 3.8k on the tank, 5.3k when the same tank takes two in a row. The highest was 7.1k.
+- The extra damage lasts 15 sec. With a swap every time, it is gone before your next one.
+- The knockback is 3 to 12 yards in half of the hits, and more than 20 in 1 of 10.
+- The cone reaches 40 yards.
+- Other tank taunts within 1.5 sec: he turns to a damage dealer 6% of the time. Slower: 29%.
 
-## RANGE
-- 26 yards from the boss, in a line to the right of the first healer, 8 yards apart.
-
-## HEALERS
-- **First healer: straight behind him, 22 yards.** You take your spot first, the range line up from you.
-- Second healer: at his right side, 22 yards.
-- **1:12 and 1:24 are the hardest Pulses.** ||Everybody is still low from the walk.||
+## GEODE PULSE
+- It hits the whole raid at any distance.
+- 1:12 and 1:24 are the hardest ones. The lowest player is at about 65% health there.
+- Greater Arcane Protection Potion absorbs 2k to 3.2k, more than one full Pulse. The top kills don't use it.

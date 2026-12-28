@@ -29,6 +29,16 @@ Research only: numbers, sources, reasons. What the raid reads is `amethrax_guide
 - One player died in 40 kills (a mage at 1:44). The 9 other "deaths" are hunters who used Feign Death, most of them right after the second Breaker.
 - Raids pull him in different places: north, west and south side (log).
 
+## Who dies (14 more kills and 1 wipe, read 2026-12-27)
+
+14 kills of 129 to 130 s, the slow end of the ranking, killed 12-20 to 12-27.
+- **No deaths.** The 3 "deaths" were range players who acted again later (Feign Death). With the 40 kills above: 1 death in 54.
+- **Breaker:** every hit was on a tank. Median about 3,900, max 6,315.
+- **Crystals:** most melee take 1 to 7 ticks per fight. One took 24 ticks over the fight and lived.
+- **The wipe** (167 s): Frost Aura and Frost Nova from another enemy (npc 260154) from 2:12 on. That is another pack, not Amethrax. Before 2:18 nobody had died.
+- Raids that wipe on him are rare in these reports: 12 of 14 had no failed pull.
+- Limit: the ranking stops at 2:09, so no really slow raid is in here.
+
 ## What the casts and positions show
 
 **Tank swap.** Two Breakers in a row went to different tanks in 102 of 118 cases. Tank A takes 1 and 3, tank B takes 2. A is clean again after 15 s, the third Breaker comes after 19 s.
@@ -102,9 +112,9 @@ One phase. The same loop repeats until he dies, so one layout that moves.
 | **Along the wall, 30+ yd, same way** | 3.8 yd or more | one late person takes a few ticks | **picked** |
 
 Slack from `node tools/amethrax_check.mjs`, at all 7 stops:
-- Distance to old circles: 4.7 yd or more. The closest are the left melee and the healer behind the boss.
+- Distance to old circles: 4.7 yd or more. The closest is the left melee.
 - Edge of the floor players really used: 3.8 yd or more behind the tank spot, 13 yd or more behind the boss.
-- Pillars: 6.5 yd or more. Range 8.1 yd apart. A healer reaches everybody within 31 yd.
+- Pillars: 5.2 yd or more. Range 8.3 yd apart. The farthest player is 35 yd from a healer, and the other healer is closer.
 - Cone: 5.9 yd for the second tank, 8 yd for the nearest melee.
 - Walking out takes 4.9 s at 6 yd/s for the slowest person. There are 7.1 s from the start of the cast. From the end of the cast there are only 4.1 s. That is the reason for "walk when the cast starts".
 
@@ -117,7 +127,7 @@ Slack from `node tools/amethrax_check.mjs`, at all 7 stops:
 - **Everybody leaves at the start of the cast.** Most top kills leave at the end and take the burn. The tables above back it, most of all for the tank.
 - **Clockwise, starting at the north wall.** The logs use both ways. This start has no pillar behind the raid. Seven stops last until about 3:35.
 - **The exact stops.** Same path as the logs, but moved in a few yards so that every spot is on floor that players used.
-- The exact fan: range at 26 yd instead of 28, so 3 yd of slack stays inside 30 yd.
+- The exact fan: range and healers at 26 to 27 yd (changed 2026-12-27), so the next circle does not reach them. The logs have 28 and 26.
 - The Arcane potion at 1:05: the amount is spell data, the moment comes from the health numbers above.
 
 ### Where sources disagree

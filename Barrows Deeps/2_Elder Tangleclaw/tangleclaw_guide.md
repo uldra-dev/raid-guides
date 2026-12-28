@@ -1,22 +1,22 @@
 # ELDER TANGLECLAW
-He summons totems, we kill them in the right order. Raids wipe in the last 30%.
+Totems: Fire > Water > Wind > Earth
 
 ## EVERYONE
-- Totem kill order: Fire, Water, Wind, Earth.
-- Fire dead within 15 sec: it burns the whole raid, harder every 3 sec.
-- Water traps people in a bubble: break it. 500 damage every 1.5 sec inside.
+- Fire: dead within 15 sec. Raid damage, grows every 3 sec.
+- Water: traps players in a bubble, 500 damage every 1.5 sec. Break it.
 
 ## TANK
-- Start: middle of the room. Don't turn him, then every totem lands in its own corner (see map).
-- Wind totem: he hits faster and faster. Double damage on you after 20 sec, triple after 40. Keep defensives for the last 30%.
-- Off-tank: pick up the adds from the Earth totem, or they kill the healers.
+- Boss: middle of the room, don't turn him. Each totem lands in its own corner (see map).
+- Wind: boss attacks faster. Tank damage x2 after 20 sec, x3 after 40 sec.
+- Off-tank: adds from the Earth totem.
 
 ## RANGE/HEALERS
-- Spread out 15 yards, in a half circle behind him: Chain Lightning jumps 12 yards.
+- Half circle behind the boss, 15 yards apart. Chain Lightning jumps 12 yards.
 
 ## 30% HEALTH
-- All 4 totems at once, same kill order. Save cooldowns for this.
-- Wind dead within 30 sec. After that tanks die.
+- All 4 totems at once, same order.
+- Wind: dead within 30 sec.
+- Raid and tank cooldowns: here.
 
 ## WE CAN HEAL THROUGH
 - Chain Lightning on stacked melee: 1.6k.

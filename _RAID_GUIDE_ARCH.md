@@ -71,17 +71,35 @@ The order in short (op 2026-12-24): list the mechanics, split them into concerns
 
 Stop rule: two operator corrections on the same layout = the frame is wrong. Go back to step 3, don't patch.
 
-## OUTPUT CONTRACT
-- **Two files per boss (op 2026-12-24).** `<boss>_guide.md` is the presentation: what to do, plus a short reason where people need one. It never shows the work: no sources, no sample sizes, no rejected ideas. `<boss>.md` is the research: numbers, sources, reasons, what is not verified.
-- The guide file is raw Discord markdown, ready to paste. Over 2,000 characters: two messages, the second starts at `## TANKS`. A long fight can need three, split by phase. Never cut content to fit (op 2026-12-24).
-- Order: Everyone → main mechanic → Tanks → Melee → Range → Healers. A fight with phases gets one block per phase.
-- The one thing that matters about a mechanic is visible in bold. Detail sits in `||spoilers||`, tags after the bullet dash.
-- Say why when people usually ignore the rule. Keep the operator's voice.
-- One picture with two halves. Left: the formation around the boss, by role name. Right: the boss stops on the real map.
+## OUTPUT CONTRACT (op 2026-12-27, replaces the long format)
+**Four files per boss.** `<boss>_guide.md` = cliff notes, what to do. `<boss>_details.md` = why, with numbers. `<boss>.md` = research. `<boss>_map.png`. No fact stands in both guide and details.
+**The center: three approved cliff notes** (Chillhowl, Amethrax, Well of Sorrow). Read them before writing. Match their length and tone.
+
+**Every point can fail in two directions. Check all of them together, never only the last correction.** (Three corrections in a row each swung to the opposite mistake.)
+
+| Point | Too much | Too little | Right |
+|---|---|---|---|
+| Length | same fact twice, work shown, things every raider knows | a needed number is gone | one action per line |
+| Precision | a spot nobody can find | "a bit" | exact yards, stacks, seconds |
+| Control | how to move, what to press | no goal | end state plus deadline: "be 20 yards away by the time the pull ends" |
+| Reason | every line explained | a surprising rule without one | the reason holds the instruction: "Spread out: Ice spikes hit everybody within 5 yards" |
+
+- **Positions: only by what people see in the room.** Wall, pillar, boss, a circle on the floor. A rule that works every time beats a list of stops. Numbered stops belong on the map.
+- **Class ability: only if the raid is in trouble without it.** (Aspect of the Wild on Khalith.) If only that player suffers, leave it out.
+- **No timers that DBM shows.** Only Umbrinoth has none (enrage only).
+- **Per mechanic: who gets hit, and does anyone die?** Put it under the role it hits. Nobody dies: one short line under `## WE CAN HEAL THROUGH` at the bottom.
+- **Judge danger from ordinary raids, not from top kills.** The guild is average. (Amethrax: 1 death in 54 top kills, 16 in 20 ordinary kills.)
+- Order: title, one line on what the fight is, EVERYONE, roles, the phase, WE CAN HEAL THROUGH. `## ` headings, because the Discord bot reads them. No `||spoilers||`. Under 2,000 characters.
+- Write in a fresh session with the examples and this table. A session full of failed versions repeats them.
+- One picture with two halves. Left: the formation around the boss, by role name. Right: the real map, with the names of walls, pillars and doors on it.
 - Unverified numbers go in the research file and the reply to the operator, not in the raid's guide.
 
 ## REJECTED: PATTERN GRAVEYARD
 Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillhowl)
+
+**Exact boss stops on Chillhowl.** The raid did not use them (game). What worked: start at the back wall, then to the edge of the frost circle.
+
+**An addon that sets all markers with one button.** Blizzard's placing function takes no coordinates (Forever source). A smaller version that guides the raid lead to a spot is possible, not tested.
 
 **One perfect spot for the whole fight.** Everyone inside range and outside the blast at every boss stop. Works on paper with 0 to 0.5 yd of slack, so one step wrong gets hit.
 
@@ -135,4 +153,4 @@ Looked right, failed. Do not revisit without new evidence. (all 2026-12, Chillho
 - **Real range is longer than the tooltip.** Ranged minimum is 8 yd on the tooltip, 10.5 measured (game, RangeProbe). `[pending]` whether max range gets the same +2.5, and how much a boss-sized hitbox adds.
 
 ## NOT PROVEN YET
-Every boss after Chillhowl went through the process without the operator. No layout is tested in game yet.
+Killed in the operator's raid on 2026-12-27, without a log: five bosses. Cliff notes approved: Chillhowl, Amethrax, Well of Sorrow. The layouts of the others are not tested in game.

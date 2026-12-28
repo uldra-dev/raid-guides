@@ -4,6 +4,12 @@ Research only: numbers, sources, reasons. What the raid reads is `well_of_sorrow
 
 **Last nerf: 2026-12-16** (live 12-17). Source: Blizzard forum thread 2403040, post 27. Enrage 60 s later, Tears -10% health, Merciless Flood -25%, Power Overwhelming -25%. The posts for 12-17 and 12-18 (28 and 29, the last ones) do not touch this boss. Every log below is from after it.
 
+## Raid result (game, 2026-12-27)
+Killed in 3:48 with 2 tanks. Operator's report, no combat log.
+- The cliff notes are the operator's own text. Wash at 20 to 28 stacks (was: 20). Burn from 10% (was: 25%).
+- Stacked puddles are all used up by one person, so the second tank moves 10 yd after the first Tear. The logs below say 76 of 107 close pairs still washed two people. The operator's version wins.
+- Massive raid damage starts when the boss can't hit the person with the most threat. The logs show it when nobody is in melee.
+
 ## Facts
 
 (log) = Warcraft Logs, read 2026-12-24. 37 kills with exactly our setup (2 tanks, 2 healers, 3 melee, 3 range), 111 to 266 sec long, killed 2026-12-18 to 12-24. 21 are fast (top 1,000), 16 are ordinary raids (158 sec or longer). Plus the rank 1 kill (1 tank, 96 sec) and 9 wipes. (spell) = Wowhead spell data.
@@ -147,7 +153,7 @@ One phase from pull to kill, so one layout. The burn from 25% keeps the same pla
 | Small servers now (Taiwan, Korea, US roleplay) | 2:50 (median of 156 kills) |
 
 ## Not verified
-- Nobody has tested this layout in game.
+- Whether the raid used the exact places on the map.
 
 90 kills with our setup are in the top 1,000. 21 of them were read, not all, because two sessions shared the connection and the fresh ones showed nothing new.
 

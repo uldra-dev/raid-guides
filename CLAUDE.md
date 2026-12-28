@@ -4,9 +4,9 @@ Goal: one boss guide per session, made without the operator. The done gate decid
 
 **The evidence decides (operator 2026-12-25).** Ask two things: what does the evidence say, and does it agree with itself? If sources disagree, settle that first. A raid boss is a closed system with logs, so evidence works well here. It can still miss deep player tricks: those come from raid feedback.
 
-- Read `_RAID_GUIDE_ARCH.md` in full, then `chillhowl_guide.md`, `chillhowl.md` and `chillhowl_map.png` in `Barrows Deeps/1_Chillhowl/` as the example.
+- Read `_RAID_GUIDE_ARCH.md` in full, then the three approved cliff notes as the example: `chillhowl_guide.md`, `amethrax_guide.md`, `well_of_sorrow_guide.md`.
 - Ignore `Claude session map draft.png`: wrong scale.
-- Output per boss in `Barrows Deeps/<number>_<Boss>/` (numbered by the operator 2026-12-25, bosses in raid order): `<boss>_guide.md` (what the raid reads), `<boss>.md` (research), `<boss>_map.png`.
+- Output per boss in `Barrows Deeps/<number>_<Boss>/` (numbered by the operator 2026-12-25, bosses in raid order): `<boss>_guide.md` (cliff notes, what the raid reads), `<boss>_details.md` (why and numbers), `<boss>.md` (research), `<boss>_map.png`.
 
 ## Sessions (operator 2026-12-24)
 - **Main agent = router.** It starts one session per boss, passes the operator's corrections to the right boss session, and keeps Status below current. It does not research, verify or redo a boss. This keeps its context small.
@@ -40,12 +40,13 @@ Goal: one boss guide per session, made without the operator. The done gate decid
 - Python is not installed here. Use Node.
 
 ## Status
-Ready for raid = passed the done gate. Verified = it worked in the operator's raid. None is verified yet.
-- Chillhowl: approved by the operator 2026-12-24. Not tested in game.
+Ready for raid = passed the done gate. Verified = it worked in the operator's raid. The raid killed 5 bosses on 2026-12-27, without a combat log.
+- **Cliff notes approved by the operator 2026-12-27: Chillhowl, Amethrax, Well of Sorrow.** The other six cliff notes are a rejected, too short version. Each needs a rewrite after the output contract.
+- Chillhowl: verified, killed 2026-12-27.
 - Elder Tangleclaw: made without the operator, approved by the operator 2026-12-24. Not tested in game.
 - Khalith the Dreadspinner: made without the operator, rebuilt from the casts in 37 kills 2026-12-24. Approved by the operator 2026-12-24. Not tested in game. Corrections go to a fresh session (the first one is over 300k tokens).
-- Amethrax: made without the operator from 40 kills, approved by the operator 2026-12-24. Not tested in game.
-- Well of Sorrow: made without the operator 2026-12-24. The operator does not know the fight and takes it "with a grain of salt". Ready for raid. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/5_Well of Sorrow/handover.md`.
+- Amethrax: cliff notes approved after the raid 2026-12-27.
+- Well of Sorrow: made without the operator 2026-12-24. Verified, killed 2026-12-27 in 3:48. Corrections go to a fresh session, which starts with `Barrows Deeps/5_Well of Sorrow/handover.md`.
 - The raid has 9 bosses (Warcraft Logs zone 3003). The last four are locked: Del'lynar Songwood (3487), Ravus and Darlissa (3485), Sonya Darkhallow (3490), and the secret boss Umbrinoth (3488).
 - Del'lynar Songwood: made without the operator 2026-12-24. Ready for raid. Not tested in game.
 - Ravus and Darlissa: made without the operator 2026-12-24. Ready for raid. Not tested in game. Corrections go to a fresh session, which starts with `Barrows Deeps/7_Ravus and Darlissa/handover.md`.

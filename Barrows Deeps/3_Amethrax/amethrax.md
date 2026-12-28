@@ -37,7 +37,27 @@ Research only: numbers, sources, reasons. What the raid reads is `amethrax_guide
 - **Crystals:** most melee take 1 to 7 ticks per fight. One took 24 ticks over the fight and lived.
 - **The wipe** (167 s): Frost Aura and Frost Nova from another enemy (npc 260154) from 2:12 on. That is another pack, not Amethrax. Before 2:18 nobody had died.
 - Raids that wipe on him are rare in these reports: 12 of 14 had no failed pull.
-- Limit: the ranking stops at 2:09, so no really slow raid is in here.
+- Limit: the ranking stops at 2:09, so no really slow raid is in here. The next part closes this gap.
+
+## Ordinary raids (20 kills and 5 wipes, read 2026-12-27)
+
+The operator asked for this: the guild is closer to an average raid than to the top 1,000. Kills from small rankings (US roleplay server 15010, Taiwan region 19, Korea region 18), after the nerf, our exact setup, 2:31 or longer. Length 151 to 322 s, median 167. All kills in those three lists: median 2:34 to 2:59.
+
+| | Top 1,000 (54 kills) | Ordinary (20 kills) |
+|---|---|---|
+| Kills with a death | 1 | 5 |
+| Deaths | 1 | 16 |
+| Kills where a Breaker hit a non-tank | 1 of the 28 or more checked | 5 |
+| Crystal ticks per melee per fight | about 2 per walk | 7 (median) |
+| Circles | 3 to 4 | 5 (median), 10 in the slowest |
+
+- **What killed the 16:** 8 non-tanks by Crystal Breaker, 5 non-tanks by his melee, 2 tanks by Crystal Breaker, 1 by crystals.
+- **The cause is threat, not the cone alone.** Who he meleed last before the next Breaker (kills and wipes): a damage dealer or healer: 11 of 13 Breakers hit the raid. A tank: 2 of 98.
+- **Taunt speed alone does not show it here:** the raid was hit after 2 of 16 fast taunts, 2 of 9 late ones, 9 of 86 with no taunt logged. Often the old tank simply gets him back.
+- **The Breaker on a non-tank:** 3.7k to 7.3k when it kills. Biggest hits on the raid: 5 dead at once in a wipe (1:51), 4 at once in two kills.
+- **The frost enemy (npc 260154, Frost Aura, Frost Nova)** joined in 3 of 6 wipes and in none of the 20 kills. The boss stood at (-72,759), (-72,730) and (-75,733) then: the west side. Four kills went about as far west without it, so it may be a patrol or a pack some raids had already killed (guess). Our stop 7 is at (-46,732), 26 yd or more away.
+- **Direction:** 15 clockwise, 5 counter-clockwise, nobody turned around. This fits our path.
+- Crystals: 874 ticks came from the newest circle, 230 from older ones. Late leaving is the main cause.
 
 ## What the casts and positions show
 
@@ -143,7 +163,7 @@ Slack from `node tools/amethrax_check.mjs`, at all 7 stops:
 | First 100 guild kills, 2026-12-09/10 | median 3:41, half between 3:20 and 4:06 |
 | First 950 kills in the speed ranking now | 1:29 to 2:12 |
 
-At 2:12 he makes four circles, so five stops. A slower raid needs stops 6 and 7. After that the clean floor is on the west side.
+At 2:12 he makes four circles, so five stops. A slower raid needs stops 6 and 7. After that the clean floor is on the west side, but the frost enemy is there too (see "Ordinary raids").
 
 ## Not verified
 - Nobody has tested this layout in game.

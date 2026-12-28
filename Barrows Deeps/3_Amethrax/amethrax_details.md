@@ -10,9 +10,13 @@ One loop is 61 sec, then it starts again. DBM shows all of it.
 - In 1 of 5 kills a third Pulse comes at 0:32. Then there are only two Breakers.
 
 ## WHAT KILLS PEOPLE
-Almost nothing: 1 death in 54 kills. The crystals take the floor away, that is the real danger.
-- The path on the map has room for 7 circles, about 3:35. After that the clean floor is on the west side.
-- One raid we looked at wiped because a second pack of enemies joined the fight.
+Top raids lose nobody. In 20 kills by ordinary raids (2:31 to 5:22), 16 people died:
+- 13 were damage dealers and healers, killed by Crystal Breaker or his normal hits. He was not on a tank, or the tank had him turned to the raid.
+- 2 were tanks, both to Crystal Breaker.
+- 1 burned in the crystals.
+- Crystal Breaker does 4k to 7k to a damage dealer or healer. In one wipe it killed 5 people at once.
+
+**The west side:** in 3 of 6 wipes a frost enemy joined the fight, each time when the boss was far on the west side. It hits everybody for 450 every 3 sec. The path on the map has room for 7 circles, about 3:35, and stays away from there.
 
 ## CRYSTALS
 - He stands still during the cast. So the circle is always around the spot where he was when it started.
@@ -25,6 +29,7 @@ Almost nothing: 1 death in 54 kills. The crystals take the floor away, that is t
 - The extra damage lasts 15 sec. With a swap every time, it is gone before your next one.
 - The knockback is 3 to 12 yards in half of the hits, and more than 20 in 1 of 10.
 - The cone reaches 40 yards.
+- Is he hitting a damage dealer or healer when the next one comes? Then it hits the raid 11 of 13 times. Is he on a tank? 2 of 98.
 - Other tank taunts within 1.5 sec: he turns to a damage dealer 6% of the time. Slower: 29%.
 
 ## GEODE PULSE

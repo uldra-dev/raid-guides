@@ -41,10 +41,10 @@ Goal: one boss guide per session, made without the operator. The done gate decid
 
 ## Status
 Ready for raid = passed the done gate. Verified = it worked in the operator's raid. The raid killed 5 bosses on 2026-12-27, without a combat log.
-- **Cliff notes approved by the operator 2026-12-27: Chillhowl, Amethrax, Well of Sorrow.** The other six cliff notes are a rejected, too short version. Each needs a rewrite after the output contract.
+- **Cliff notes approved by the operator 2026-12-27: Chillhowl, Amethrax, Well of Sorrow.** Tangleclaw and Khalith are rewritten, not approved yet. Del'lynar, Ravus and Darlissa, Sonya and Umbrinoth: rewrite ordered 2027-01-01.
 - Chillhowl: verified, killed 2026-12-27.
-- Elder Tangleclaw: made without the operator, approved by the operator 2026-12-24. Not tested in game.
-- Khalith the Dreadspinner: made without the operator, rebuilt from the casts in 37 kills 2026-12-24. Approved by the operator 2026-12-24. Not tested in game. Corrections go to a fresh session (the first one is over 300k tokens).
+- Elder Tangleclaw: killed 2026-12-27. New cliff notes written after the raid, not approved yet.
+- Khalith the Dreadspinner: killed 2026-12-27. New cliff notes written after the raid, not approved yet. Corrections go to a fresh session.
 - Amethrax: cliff notes approved after the raid 2026-12-27.
 - Well of Sorrow: made without the operator 2026-12-24. Verified, killed 2026-12-27 in 3:48. Corrections go to a fresh session, which starts with `Barrows Deeps/5_Well of Sorrow/handover.md`.
 - The raid has 9 bosses (Warcraft Logs zone 3003). The last four are locked: Del'lynar Songwood (3487), Ravus and Darlissa (3485), Sonya Darkhallow (3490), and the secret boss Umbrinoth (3488).

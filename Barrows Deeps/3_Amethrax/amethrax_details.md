@@ -21,6 +21,7 @@ Top raids lose nobody. In 20 kills by ordinary raids (2:31 to 5:22), 16 people d
 ## CRYSTALS
 - He stands still during the cast. So the circle is always around the spot where he was when it started.
 - Tank gone early: all melee together take 3 ticks. Tank gone late: 15 ticks.
+- Range and healers stand on the side we move to, because the other side is old crystals.
 - One melee took 24 ticks in a kill and lived.
 - The raids in the logs go left or right along the wall, about half each. What matters is that you never turn around.
 
@@ -33,6 +34,6 @@ Top raids lose nobody. In 20 kills by ordinary raids (2:31 to 5:22), 16 people d
 - Other tank taunts within 1.5 sec: he turns to a damage dealer 6% of the time. Slower: 29%.
 
 ## GEODE PULSE
-- It hits the whole raid at any distance.
+- It hits the whole raid at any distance. After the first hit it does 140 per sec for 5 sec.
 - 1:12 and 1:24 are the hardest ones. The lowest player is at about 65% health there.
 - Greater Arcane Protection Potion absorbs 2k to 3.2k, more than one full Pulse. The top kills don't use it.

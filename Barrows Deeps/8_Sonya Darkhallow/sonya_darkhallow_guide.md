@@ -1,28 +1,36 @@
 # SONYA DARKHALLOW
-At 75, 50 and 25% it gets dark. **After the third dark the Avatar comes. Most raids wipe there: save everything for him.**
+At 75, 50 and 25% it gets dark. After the third dark the Avatar comes: most wipes happen there.
 
 ## EVERYONE
-- **Beam on you: run in a wide circle, away from people, 10 sec.**
+- Statue beam on you: out of the group within 3 sec, then run in a wide circle for 10 sec. It hits everybody between you and the statue.
 
 ## TANK
-- Back to the wall.
-- **After every Strike the other tank taunts.** It takes your armor for 14 sec.
-- Beam on you? The other tank takes your boss.
-- Shaman: Grounding Totem next to the tank before every Kick. It eats the Strike.
+- Start: left of the two statues, your back against the wall. Kick knocks you back 18 yards without it.
+- Shadow Strike: taunt swap after every one. It takes your armor for 14 sec.
+- Beam on you: the other tank takes your boss.
+
+## MELEE
+- Fan of Knives: she jumps away. Don't follow, she is back in 3 sec.
 
 ## RANGE/HEALERS
-- **13 yards apart.** She jumps on one of you.
-- Heal that person at once, or they die.
+- Half circle behind her, 13 yards apart: Fan of Knives hits everybody within 10 yards of its target.
+- Healers: heal that target right away, 7.8k damage in 15 sec.
 
 ## THE DARK
-1. **All 10 stack on her.** Everybody full.
-2. **3 blasts. Raid lead counts down: run 16 yards behind tank 1, then stack again.**
-3. Don't step on the runes. They root you in the blast.
-4. Light again: tank 1 moves her along the wall to clean floor. The pools never go away.
+- All 10 stack on her: she jumps to random players, and every blast leaves a pool that never goes away.
+- 3 blasts, 10 yards around her: each time follow the tank 16 yards, then stack again.
+- Beam still on you: stack when it ends.
+- Raid lead counts down each blast. 2 sec late = hit for 3.5k.
+- Direction: along the wall, wall on your left, past both statues (see map). Third dark, from the second run on: turn into the room, the floor ends before the wall.
+- Runes on the floor: run around them, they root you in the blast.
+- Healers: everybody full before it starts, heal between the runs. The dark plus one blast kills.
+- Light is back: tank moves her 13 yards further, then spread out.
 
 ## THE AVATAR
-1. **Everything on him. Dead in 60 sec.** She takes almost no damage before that.
-2. Tank 2 takes him. **After every Strike the tanks swap both bosses.**
-3. **Spirits shoot whoever is closest: that must be a tank.** Don't attack them.
-4. Melee: stun him.
-5. He dies: she is stunned for 10 sec. Kill her.
+- Save cooldowns and potions for him. Dead within 60 sec, Sonya takes almost no damage until then.
+- Tank 2 takes him. After every Shadow Strike swap both bosses: the tank without armor gets the Avatar, he hits softer.
+- Spirits shoot whoever is closest: tanks stay closest, range and healers stay back.
+- Melee: stun him, one after the other. Stunned, he hits nobody.
+
+## WE CAN HEAL THROUGH
+- Running through a pool: 500 per sec.

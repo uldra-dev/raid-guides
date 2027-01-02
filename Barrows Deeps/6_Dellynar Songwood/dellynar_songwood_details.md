@@ -15,10 +15,15 @@ One round is about 61 sec, then it starts again. DBM shows all of it.
 - 13 people took a second orb within 30 sec. 10 of them died.
 - 4 had somebody die early to the Advance or the burning floor.
 
+## POSITIONS
+- Healers 10 yards from him, in line with their group. Range 14 yards, 5 yards apart between orbs. Other tank 6 yards beside him.
+- The tank holds him on the range side (dashed circle on the map), so the melee are behind him.
+
 ## ARCANE ORB
+- It hits each person in line for 900, plus the damage on everybody: 2.4k together. The second one within 30 sec hits for 5.5k.
 - It has 4 charges. Each person in line takes one away, and at least one is always left.
 - Damage on everybody: 1.5k with 3 people in line, 3k with 2, 4.5k with 1, 6k with only the tank.
-- A fourth person changes nothing, but covers a miss. So one dead per group still works.
+- The healer is the fourth person. That changes nothing, but covers a miss. So one dead per group still works.
 - The line is only 2 yards wide to each side.
 - The debuff lasts 30 sec, and the orbs are 21 sec apart. So one group can't help the other.
 - The orb goes to the tank who has him when the cast starts. An early taunt does not change that.
@@ -29,6 +34,7 @@ One round is about 61 sec, then it starts again. DBM shows all of it.
 ## INEXORABLE ADVANCE
 - Any of the 4 walls. He and 4 images stand in one row, 22 yards apart. Each one blows up 10 yards around it.
 - 4 rows: at the start, after 5, 7.5 and 10 sec. The last row ends 12 yards before the safe spot.
+- 3.2k per hit. The middle blows up after 7.5 sec, so run at once.
 - The floor burns for about 5 sec after each row, 660 per tick.
 - Boss 9 yards or more off the middle, toward the wrong wall: range gets hit if they react after 2 sec.
 - Tank 1 has him afterwards, because he taunted during the second orb.

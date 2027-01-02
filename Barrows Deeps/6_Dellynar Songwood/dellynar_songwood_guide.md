@@ -1,29 +1,24 @@
 # DEL'LYNAR SONGWOOD
-Two groups take turns soaking Arcane Orb. Fight ends at 10% health.
+Two groups take turns on Arcane Orb: melee + healer 1, range + healer 2. Positions: see map.
 
 ## EVERYONE
-- Groups: melee + healer 1, range + healer 2. Boss between them (see map).
-- Arcane Orb: 3 people in line between boss and tank. Each one missing is 1.5k more on the whole raid.
-- First orb: melee group. Second orb: range group. Then repeat.
-- Never soak two in a row: the second one hits for 5.5k.
-- Images jump next to us: tank moves him 12 yards away from all of them, everybody follows.
+- Arcane Orb: 3 people in line between boss and tank. Fewer wipes the raid.
+- First orb melee group, second orb range group, repeat. Never take two in a row, the second one kills.
+- Images jump next to us: move 12 yards away, together with the boss.
 
 ## TANK
 - Tank 1 pulls and takes the melee orbs, tank 2 the range orbs.
-- Hold him on the range side, so the melee are behind him (dashed circle on the map).
-- Orb cast on you: run through your group, 5 yards past the last one.
-- Orb flies: other tank taunts. Until then he stands beside the boss, out of the line.
-- Boss in the middle of the room before every Inexorable Advance, or people can't reach the wall in time.
+- Orb cast on you: run out through your group, 5 yards past the last one.
+- Orb flies: other tank taunts. Stay out of the line until then.
 
 ## RANGE/HEALERS
-- Range: 14 yards from him, 5 yards apart. Range orb: stack on the middle one.
-- Healers: 10 yards from him, in line with your group. You soak too, so one person can miss.
+- Range orb: range stacks on the middle one.
+- Healers stand in the line too.
 
 ## INEXORABLE ADVANCE
-- He appears at one wall with his images and blows up the room row by row, 3.2k per hit.
-- Run to the opposite wall immediately, stop 10 yards before it. The middle blows up after 7 sec.
-- Floor clean: tank 1 takes him back to the middle.
+- Before it: boss in the middle, or people reach the wall too late.
+- He appears at a wall: run to the opposite one immediately, stop 10 yards before it. Stay until the floor is clean.
 
 ## WE CAN HEAL THROUGH
-- Arcane Orb with 3 people in line: 1.5k on everybody, 2.4k on soakers.
+- Arcane Orb with 3 in line: 1.5k on everybody.
 - Runic Tempest: one hit, under 500. Don't move out.

@@ -4,11 +4,11 @@ Start: resurrect Sonya, talk to her.
 
 ## EVERYONE
 - Infernal Slash: all 10 stand in front of him and share the hit (see map). Alone, the tank dies.
-- Rain of Chaos: be full at 0:31, then every 31 sec.
-- Mark of Chaos on you: run to the next free spot on the map within 10 sec. An Infernal lands there and stays.
+- Rain of Chaos: full HP at 0:31, then every 31 sec.
+- Mark of Chaos on you: run to the next free map spot within 10 sec. An Infernal lands there and stays.
 
 ## TANK
-- Stand closest to him, all fight: Doom must hit you.
+- Stand closest to him all fight, Doom must hit you.
 
 ## HEALERS
 - Doom (curse): remove it right away, or the tank dies.

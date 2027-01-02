@@ -25,6 +25,7 @@ DBM shows all of it.
 - Consecration and Fire Nova don't hit totems. Swipe, Cleave and Multi-Shot do.
 
 ## CHAIN LIGHTNING
+- It jumps about 12 yards. 15 leaves a little room.
 - It starts on range and healers 9 of 10 times.
 - Nobody within 15 yards: 131 of 131 hit one person. Somebody within 8 yards: it hits 4 people.
 - Some written guides say 5 yards. That is too close.

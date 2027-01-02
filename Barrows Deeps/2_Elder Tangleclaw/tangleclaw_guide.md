@@ -2,7 +2,7 @@
 Totems: Fire > Water > Wind > Earth
 
 ## EVERYONE
-- Fire: dead within 15 sec. Raid damage, grows every 3 sec.
+- Fire: dead within 15 sec.
 - Water: traps players in a bubble. Break it.
 
 ## TANK
@@ -10,12 +10,11 @@ Totems: Fire > Water > Wind > Earth
 - Off-tank: adds from the Earth totem.
 
 ## RANGE/HEALERS
-- Half circle behind the boss, 15 yards apart. Chain Lightning jumps 12 yards.
+- Half circle behind the boss, 15 yards apart: Chain Lightning jumps.
 
 ## 30% HEALTH
-- All 4 totems at once, same order.
+- All 4 totems at once: save raid and tank cooldowns for this.
 - Wind: dead within 30 sec, or the tank dies.
-- Save raid and tank cooldowns for this.
 
 ## WE CAN HEAL THROUGH
 - Chain Lightning on stacked melee: 1.6k.

@@ -5,7 +5,7 @@ What to do is in the cliff notes. Here is only the why and the numbers.
 DBM shows all of it.
 - First hunt at the pull, then every 21 sec. Never the same person twice in a row.
 - 0:21, then every 26 sec: Ruinous Blight.
-- 0:13, then about every 15 sec: Dreadful Pierce.
+- 0:13, then about every 15 sec: Dreadful Pierce. 2.4k on the tank, we can heal through it.
 
 ## WHAT KILLS PEOPLE
 Top raids lose nobody. In 15 kills by ordinary raids (2:55 to 4:48), 3 people died. All 3 had just been webbed.
@@ -22,7 +22,7 @@ Top raids lose nobody. In 15 kills by ordinary raids (2:55 to 4:48), 3 people di
 - She almost never hunts the melee who stays on her: 2 of 107 times. If she does, somebody else slows her.
 
 ## RAID DAMAGE
-- Ruinous Blight: 1.9k before resistance, then 263 every 3 sec for 15 sec. After it, the raid is at about two thirds of its health.
+- Ruinous Blight: 1.9k before resistance, about 1.7k after it. Then 263 every 3 sec for 15 sec. After it, the raid is at about two thirds of its health.
 - **Aspect of the Wild:** 4 of the 15 kills had it. Their raid took 16% to 20% less from Blight. The others took 6% to 12% less. All of them had Mark of the Wild.
 - Nobody in these logs used a Magic Resistance Potion. That one is our own experience.
 

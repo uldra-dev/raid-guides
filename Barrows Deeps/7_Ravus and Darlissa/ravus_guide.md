@@ -1,19 +1,35 @@
 # RAVUS & DARLISSA
-One shared health bar. **Keep them 60 yards apart, all fight.** Close together they hit much harder.
-Melee on Ravus, range on Darlissa, healers in the middle.
+Two bosses, one shared health bar. Keep them 60 yards apart, all fight.
 
-## CHARM: THIS WIPES RAIDS
-- **2 people walk to a boss. If they arrive, they die.**
-- **Hit them, not the boss, until they are free.** Your own group first. Stun and slow them.
-- The late charms kill the most.
+## EVERYONE
+- Melee on Ravus, range on Darlissa, healers in the middle.
+
+## CHARM
+- 2 players walk to the boss across the room. They die when they arrive.
+- Stop damage on the bosses, hit the charmed players until they are free. Your own group first, then the other.
+- Stun and slow them.
+- 4th Charm and later: most deaths happen here, switch right away.
 
 ## MARK
-- **Marked: run 20 yards toward the door wall, then back.** It bursts and leaves a pool for good.
-- Never drop it between the bosses.
+- Bursts after 6 sec, hits everybody within 10 yards and leaves a pool for the whole fight.
+- Marked: run 20 yards toward the door wall, drop it next to the old pools, run back.
+- Range and healer closest to the far wall: run to the far wall.
+- Never between the bosses, charmed players walk there.
 
 ## TANK
-- No swap. Don't chase charmed people.
-- Marked: stay, the melee step out. Then move the boss out of the pool.
+- Start: from the door, Ravus to the left wall, Darlissa to the right wall. Your back against it.
+- No taunt swap. Don't chase charmed players.
+- Marked: stay, melee step out 13 yards. After the burst, move the boss 17 yards toward the far wall.
+
+## RANGE
+- 14 yards behind Darlissa, 14 yards apart.
+- Boss moved: go half the way with him.
 
 ## HEALERS
-- **Tanks full before every charm.** The big hit comes at the same time.
+- Halfway between the bosses: one 12 yards toward the door, one 12 yards toward the far wall.
+- Boss moved: go 4 yards with him.
+- Tanks full before every Charm: Ravish hits them for 2.6k at the same time.
+
+## WE CAN HEAL THROUGH
+- Passion Nova: 1.2k on everybody within 30 yards of a boss.
+- 1-2 sec in a pool: 800 per sec.

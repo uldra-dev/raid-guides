@@ -1,36 +1,47 @@
-# RAVUS & DARLISSA
-One shared health bar: hit the boss next to you.
-**Keep them 60 yards apart, all fight.** ||Close, they hit much harder.||
-**Melee on Ravus, range on Darlissa, healers in the middle.**
-Buff: **Prayer of Shadow Protection.**
+# RAVUS & DARLISSA: FULL DETAILS
+What to do is in the cliff notes. Here is only the why and the numbers.
 
-## THE CHARM: this wipes raids
-**0:25, then every 40 sec: each boss charms one of you.** You walk to him. **When you arrive, you die.**
-- **Hit the charmed player, not the boss, until they are free.** ||At half health, about 9 sec.|| **Your own group first.** Stun and slow them.
-- A boss takes one of the 3 people **farthest from him.** ||So we split melee and range: longest walk.||
-- Tank charmed? Everybody frees the tank first.
-- **Late charms kill the most.**
+## TIMING
+DBM shows all of it.
+- 0:13: Ravish, then every 13 sec.
+- 0:16: Mark, then every 30 sec.
+- 0:20: Passion Nova, then every 20 sec.
+- 0:25: Charm, then every 40 sec.
+- 1:46: Charm and Mark together. Marked players run, the rest breaks the Charm.
+- Ordinary raids kill them in 2:31 to 4:48.
 
-## THE MARK
-**0:16, then every 30 sec: 2 people. After 6 sec it bursts, 10 yards around you, and leaves a pool for good.**
-- **Run 20-25 yards toward the door wall, on your boss's half.** Next to old pools, not through them. Then straight back.
-- Healer and range on the far side: far wall. ||Middle range: run between range and healer.||
-- **Never between the bosses.**
-- **1:46: charm and mark together.** Marked run, the rest breaks the charm.
+## WHAT KILLS PEOPLE
+12 wipes:
+- A charmed player who reached the boss is among the first 4 deaths in 10 of them.
+- A tank died first in 5 of them, mostly to Ravish plus normal hits within a few seconds.
+- After that: bursts and pools inside a group.
+
+## WHY 60 YARDS APART
+- Within 15 yards of each other they hit 50% faster.
+- Charmed players get a long walk. Start under 30 yards from the boss: 8 of 34 died. Start at 40 or more: 6 of 186.
+- Raids that stacked them took 35% more damage on the tanks and 63% more on everybody else.
+
+## CHARM
+- Each boss takes one of the 3 players farthest from him. With melee and range split, that is always the other group, never a healer.
+- Charmed range walk to Ravus, charmed melee walk to Darlissa, about 2 yards per sec.
+- They are free at half health, after about 7.7k damage. That takes 9 sec, slow ones 14.
+- Freed players have half health: heal them.
+- From 40 yards or more, 1 of 154 died in the first three Charms, 5 of 32 after that. The raid had barely hit them.
+- **A tank is charmed (rare, from the 4th Charm on):** everybody frees the tank first.
+- **All melee or all range dead:** the healer on the far side joins that group before each Charm. Else a healer gets charmed.
+
+## MARK
+- Each boss marks one player, tanks too. The burst does 1.8k.
+- Each group keeps its pools on its own boss's half. The middle range runs between the door-side range and the healer.
+- No room left next to old pools: drop it at their near edge, don't run through.
+- A 2:20 kill makes 10 pools, a 3:00 kill 12.
+- **Tank marked:** about 1 in 5 Marks. Marked again: same way, 15 yards more.
 
 ## TANKS
-- From the door: **Ravus left, Darlissa right.** Your back to the side wall. No swap. **Never chase charmed people.**
-- **0:13, then every 13 sec: Ravish,** big hit. ||Low? Defensive.||
-- **Marked: stay,** melee step out. After the burst walk the boss 17 yards away from the door. Melee go along, range half the way.
+- Ravish: 2.6k, at most about 3k. Normal hits: 600 every 2 sec, up to 1.1k. Tanks have about 10.4k health.
+- Low before a Ravish: use a defensive.
+- At the start both healers reach both tanks (36 yards). After a boss moved, at least one healer reaches each tank.
 
-## MELEE
-- Behind Ravus.
-
-## RANGE
-- Middle one first: 14 yards behind Darlissa. The others 14 yards left and right.
-
-## HEALERS
-- **Halfway between the bosses, 12 yards left and right of the middle.** ||Boss moved? Only a few steps with him.||
-- **0:20, then every 20 sec: Nova** hits everybody near a boss.
-- **Tanks full before every charm:** Ravish comes too. Then heal the freed.
-- **Melee or range dead? Only the far healer** joins that group before each charm. ||Else a healer gets charmed.||
+## PASSION NOVA
+- 1.2k. Healers stand at the edge of it, so it sometimes hits them too.
+- Prayer of Shadow Protection: 13% less damage.

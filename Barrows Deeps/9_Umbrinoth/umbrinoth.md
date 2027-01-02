@@ -51,7 +51,7 @@ How sure: high for the resurrection, good for the rest. One guide says that it i
 | fresh kills (10), median | 1:27 | 3:19 | 5:02 | 6:29 | 8:14 |
 | latest in any kill | 1:34 | 3:29 | 5:18 | 6:57 | 8:34 |
 
-The last 20% take 81 to 127 s, mostly about 90. So 20% must come before 6:55. In the guide: at the latest 6:50.
+The last 20% take 81 to 127 s, mostly about 90. So 20% must come before 6:55. In the details: 6:50 is too late.
 
 ## Patterns, and the test on fresh kills
 
@@ -174,7 +174,7 @@ Slack from `node tools/umbrinoth_check.mjs` ("all fine"):
 - **1 tank and 3 healers instead of 2 and 2.** 143 of about 147 kills. Nothing forces a tank swap. The second tank plays damage or healer here.
 - **Everybody in front of him**, not melee and range behind. The Slash must be shared.
 - Third healer in the middle, because left and right are taken.
-- The guide is three messages: the second starts at the portals, the third at the tank. The fight has phases, and two messages were too short.
+- The guide follows the output contract of 12-27: one short message. The numbers are in `umbrinoth_details.md`.
 - "Hunter or warlock" instead of "range" for the runner: 16 of 20 kills use one of these two.
 
 ## Mine, not from the logs

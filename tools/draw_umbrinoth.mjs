@@ -21,7 +21,7 @@ L+=t(20,60,'Red = Infernal Slash.','n','start','#fca5a5')+t(20,86,'All 10 stand 
 const z=5.9,X0=376,Y1=1396,V=([x,y])=>[(x-X0)*z,(Y1-y)*z],f=z/3.147;
 let R=defs+`<image href="${img}" x="${(351.04-X0)*z}" y="${(Y1-1397.92)*z}" width="${600*f}" height="${400*f}"/><rect width="${W}" height="${H}" fill="#000" opacity=".5"/>`;
 const inf=(p,s)=>c(V(p),10*z,'#ea580c30','#fb923c',2,'stroke-dasharray="6 6"')+t(V(p)[0],V(p)[1]+7,s,'n','middle','#fdba74');
-R+=INF[1].map((p,i)=>inf(p,i+1)).join('')+INF[2].slice(0,4).map((p,i)=>inf(p,i+5)).join('')+t(V([413,0])[0],V([0,1362])[1],'Left side full?','s','middle','#fdba74')+t(V([413,0])[0],V([0,1362])[1]+21,'Then here.','s','middle','#fdba74');
+R+=INF[1].map((p,i)=>inf(p,i+1)).join('')+INF[2].slice(0,4).map((p,i)=>inf(p,i+5)).join('')+t(V([413,0])[0],V([0,1362])[1],'Spots 5-8 full?','s','middle','#fdba74')+t(V([413,0])[0],V([0,1362])[1]+21,'Then here.','s','middle','#fdba74');
 for(const s of STOPS)R+=PL.map(p=>c(V(place(s,p)),p[0]=='M'?6.5:7.5,col[p[0]],'#111',2)).join('')+c(V([s.x,s.y]),25,'#7f1d1d','#fff',3)+t(V([s.x,s.y])[0],V([s.x,s.y])[1]+9,s.n,'k');
 R+=ar(V([443,1364]),V([424,1339]),'y','#facc15',6);
 R+=ar(V([458,1355.5]),V([469,1358]),'p','#fb7185',5,'9 6')+ar(V([436,1322]),V([436,1312]),'p','#fb7185',5,'9 6');

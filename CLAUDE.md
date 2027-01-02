@@ -41,7 +41,7 @@ Goal: one boss guide per session, made without the operator. The done gate decid
 
 ## Status
 Ready for raid = passed the done gate. Verified = it worked in the operator's raid. The raid killed 5 bosses on 2026-12-27, without a combat log.
-- **Cliff notes approved by the operator 2026-12-27: Chillhowl, Amethrax, Well of Sorrow.** Tangleclaw and Khalith are rewritten, not approved yet. Del'lynar, Ravus and Darlissa, Sonya and Umbrinoth: rewrite ordered 2027-01-01.
+- **Cliff notes approved by the operator 2026-12-27: Chillhowl, Amethrax, Well of Sorrow.** The other six are rewritten (2027-01-01), not approved yet.
 - Chillhowl: verified, killed 2026-12-27.
 - Elder Tangleclaw: killed 2026-12-27. New cliff notes written after the raid, not approved yet.
 - Khalith the Dreadspinner: killed 2026-12-27. New cliff notes written after the raid, not approved yet. Corrections go to a fresh session.
